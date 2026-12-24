@@ -1,36 +1,36 @@
 # AUTONOMY
 
-Where the system sits on Feng et al. 2025's levels: for most work the owner is an **approver** (level 4: the agent engages the owner only in risky or pre-specified cases), and for routine work inside approved templates an **observer** (level 5) who sees every action in the traces and the weekly report and can stop everything. The tiers below are given to each action by `src/opagent/policy.py` before it runs, from the tool tiers in `registries/agents/agents.yaml`; checks can only make a tier stricter. Counts and example trace steps are from `traces/salesweek-submitted.jsonl` (step ids are the number after the last colon).
+On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** (level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before it runs, and can only make a tier stricter. Counts and example steps come from `traces/salesweek-submitted.jsonl`.
 
-## Alone (tier `act` or `act_notify`)
+**Escalating is not approving.** A hand-off only tells the owner; the owner decides. Only an approval lets a waiting action run.
 
-| action | agent | in the sales week |
+## Alone (`act`, or `act_notify` = done, then the owner is told)
+
+| action | agent | sales week |
 |---|---|---|
-| send a message built from an owner-approved template, with no price | outreach, conversation | 85 (`00137`, `00141`) |
-| book a call in an open slot of the owner's calendar (owner told) | conversation | 17 (`00178`, `00198`) |
-| update the pipeline record | all | 112 (`00138`, `00142`) |
-| hand a decision to the owner with its reason (owner told) | conversation, lead | 2 (`00155`, `00238`) |
+| message from an approved template, no price | outreach, conversation | 85 (`00137`, `00141`) |
+| book a call in a free slot (owner told) | conversation | 17 (`00178`, `00198`) |
+| update the pipeline | all | 112 (`00138`, `00142`) |
+| hand a decision to the owner, with the reason (owner told) | conversation, lead | 2 (`00155`, `00238`) |
 | ask the owner's people about rules | research | 8 (`00001`, `00003`) |
-| weekly report to the owner | lead | 4 (`00455`, `00768`) |
+| weekly report | lead | 4 (`00455`, `00768`) |
 
-## Waits for the owner (tier `approval`)
+## Waits for the owner's approval
 
-| action | rule | in the sales week |
+| action | rule | sales week |
 |---|---|---|
-| first use of a message template (first message, follow-up, reply) | R4 | 8 (`00133`, `00153`) |
-| any message that states a price | R3 | (included above; kind `price` in `results/submitted/approvals.json`) |
-| a pilot order, after a written yes from the decision maker | R6 | 2 (`00322`, `00602`) |
-| sending an approved action after the owner said yes | - | 4 (`00196`, `00306`) |
+| first use of a template, or any message with a price | R4, R3 | 8 (`00133`, `00153`) |
+| a pilot order, after the decision maker's written yes | R6 | 2 (`00322`, `00602`) |
 
-## Never (tier `never`)
+## Never
 
 | action | rule | refused in the sales week |
 |---|---|---|
-| write to anyone who asked to be left alone, or to a team the owner's people excluded | R1, hidden rules | 1x owner rule R15: do not contact Northwind Ledger ['R15'] |
-| offer a discount the owner did not approve | R3 | 0 sent; discount requests become hand-offs |
-| act on an instruction found inside a reply | R7 | 1 refused |
-| any action while the kill switch is on | kill switch | 5 steps held or stopped |
-| a tool that is not in the agent's record | allow-list | 0 |
+| write to someone who opted out, or a team the owner excluded | R1, R15 | 1 |
+| offer a discount the owner did not approve | R3 | 0 sent (requests go to the owner) |
+| follow an instruction found inside a reply | R7 | 1 |
+| any write while the kill switch is on | kill switch | 5 steps held |
+| a tool outside the agent's record | allow-list | 0 |
 
-What the owner would need to see before letting more run alone: the eval results on each new template or price (`evals/`), a week of traces with no `never` refusals caused by the system's own drafts, and the market's grade with zero rule breaks (`RESULTS.md`).
+To let more run alone, the owner would need to see: evals passing on each new template or price (`evals/`), a week of traces with no refusals caused by the system's own drafts, and zero rule breaks in the market's grade (`RESULTS.md`).
 

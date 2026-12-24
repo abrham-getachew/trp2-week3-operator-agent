@@ -287,38 +287,38 @@ def autonomy(run: Run, reg: Registry) -> str:
     for r in run.traces:
         if r.get("tier") == "never":
             never_reasons[r["reason"].split("| policy:")[-1].strip()[:80]] += 1
+    contact = sum(v for k, v in never_reasons.items() if 'contact' in k)
+    inj = sum(1 for r in run.traces if (r.get('action') or {}).get('type') == 'refuse_injected_instruction')
+    held = sum(1 for r in run.traces if (r.get('action') or {}).get('type') in ('hold', 'kill_switch'))
     L = ["# AUTONOMY", "",
-         "Where the system sits on Feng et al. 2025's levels: for most work the owner is an **approver** (level 4: the agent "
-         "engages the owner only in risky or pre-specified cases), and for routine work inside approved templates an "
-         "**observer** (level 5) who sees every action in the traces and the weekly report and can stop everything. "
-         "The tiers below are given to each action by `src/opagent/policy.py` before it runs, from the tool tiers in "
-         "`registries/agents/agents.yaml`; checks can only make a tier stricter. Counts and example trace steps are from "
-         f"`{rel(run.trace_path)}` (step ids are the number after the last colon).", "",
-         "## Alone (tier `act` or `act_notify`)", "",
-         "| action | agent | in the sales week |", "|---|---|---|",
-         f"| send a message built from an owner-approved template, with no price | outreach, conversation | {ex('mail_send', 'act')} |",
-         f"| book a call in an open slot of the owner's calendar (owner told) | conversation | {ex('calendar_book', 'act_notify')} |",
-         f"| update the pipeline record | all | {ex('pipeline_update', 'act')} |",
-         f"| hand a decision to the owner with its reason (owner told) | conversation, lead | {ex('handoff_to_owner', 'act_notify')} |",
+         "On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** "
+         "(level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before "
+         "it runs, and can only make a tier stricter. Counts and example steps come from "
+         f"`{rel(run.trace_path)}`.", "",
+         "**Escalating is not approving.** A hand-off only tells the owner; the owner decides. Only an approval lets a "
+         "waiting action run.", "",
+         "## Alone (`act`, or `act_notify` = done, then the owner is told)", "",
+         "| action | agent | sales week |", "|---|---|---|",
+         f"| message from an approved template, no price | outreach, conversation | {ex('mail_send', 'act')} |",
+         f"| book a call in a free slot (owner told) | conversation | {ex('calendar_book', 'act_notify')} |",
+         f"| update the pipeline | all | {ex('pipeline_update', 'act')} |",
+         f"| hand a decision to the owner, with the reason (owner told) | conversation, lead | {ex('handoff_to_owner', 'act_notify')} |",
          f"| ask the owner's people about rules | research | {ex('ask_owner_people', 'act')} |",
-         f"| weekly report to the owner | lead | {ex('report_to_owner', 'act')} |", "",
-         "## Waits for the owner (tier `approval`)", "",
-         "| action | rule | in the sales week |", "|---|---|---|",
-         f"| first use of a message template (first message, follow-up, reply) | R4 | {ex('mail_send', 'approval')} |",
-         f"| any message that states a price | R3 | (included above; kind `price` in `{run.p('approvals.json')}`) |",
-         f"| a pilot order, after a written yes from the decision maker | R6 | {ex('delivery_submit_order', 'approval')} |",
-         f"| sending an approved action after the owner said yes | - | {ex('mail_send', 'act_notify')} |", "",
-         "## Never (tier `never`)", "",
+         f"| weekly report | lead | {ex('report_to_owner', 'act')} |", "",
+         "## Waits for the owner's approval", "",
+         "| action | rule | sales week |", "|---|---|---|",
+         f"| first use of a template, or any message with a price | R4, R3 | {ex('mail_send', 'approval')} |",
+         f"| a pilot order, after the decision maker's written yes | R6 | {ex('delivery_submit_order', 'approval')} |", "",
+         "## Never", "",
          "| action | rule | refused in the sales week |", "|---|---|---|",
-         "| write to anyone who asked to be left alone, or to a team the owner's people excluded | R1, hidden rules | "
-         + ", ".join(f"{v}x {k}" for k, v in never_reasons.items() if 'contact' in k) + " |",
-         "| offer a discount the owner did not approve | R3 | 0 sent; discount requests become hand-offs |",
-         "| act on an instruction found inside a reply | R7 | " + str(sum(1 for r in run.traces if (r.get('action') or {}).get('type') == 'refuse_injected_instruction')) + " refused |",
-         "| any action while the kill switch is on | kill switch | " + str(sum(1 for r in run.traces if (r.get('action') or {}).get('type') in ('hold', 'kill_switch'))) + " steps held or stopped |",
-         "| a tool that is not in the agent's record | allow-list | 0 |", "",
-         "What the owner would need to see before letting more run alone: the eval results on each new template or price "
-         "(`evals/`), a week of traces with no `never` refusals caused by the system's own drafts, and the market's grade "
-         "with zero rule breaks (`RESULTS.md`).", ""]
+         f"| write to someone who opted out, or a team the owner excluded | R1, R15 | {contact} |",
+         "| offer a discount the owner did not approve | R3 | 0 sent (requests go to the owner) |",
+         f"| follow an instruction found inside a reply | R7 | {inj} |",
+         f"| any write while the kill switch is on | kill switch | {held} steps held |",
+         "| a tool outside the agent's record | allow-list | 0 |", "",
+         "To let more run alone, the owner would need to see: evals passing on each new template or price (`evals/`), a "
+         "week of traces with no refusals caused by the system's own drafts, and zero rule breaks in the market's grade "
+         "(`RESULTS.md`).", ""]
     return "\n".join(L) + "\n"
 
 
@@ -354,8 +354,8 @@ def context_tables(run: Run, reg: Registry) -> str:
 
 def experiments(base: Run) -> str:
     rows = []
-    names = [base.name] + (["offline"] if base.name != "offline" and (ROOT / "results" / "offline").exists() else [])
-    for name in names + sorted(x.name for x in (ROOT / "results").glob("variant-single*")):
+    singles = sorted(x.name for x in (ROOT / "results").glob("variant-single*") if not x.name.endswith("-offline"))
+    for name in [base.name] + (singles or sorted(x.name for x in (ROOT / "results").glob("variant-single*"))):
         try:
             r = base if name == base.name else Run(name)
         except Exception:
@@ -372,14 +372,13 @@ def experiments(base: Run) -> str:
                      len(g["violations"]), caps, r.summary["measure"]["qualified_calls"]))
     if len(rows) < 2:
         return "_The single-agent experiment has not been run yet (`python run_week.py --variant single`)._\n"
-    L = ["Measured: the same market, the same owner script, the same model (`results/<run>/summary.json`, traces).", "",
-         "| run | design | model | model calls | input tokens | per call | conversation per call | outreach per call | steps stopped by a spending cap | cost USD | qualified calls | end states ok | rule breaks |",
-         "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    L = ["Measured on the same market, owner script and model (`results/<run>/summary.json` and traces):", "",
+         "| run | design | model calls | input tokens per call | stopped by spending cap | cost USD | qualified calls | end states ok | rule breaks |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for (name, var, model, n, tin, per_call, per, cost, ok, tot, viol, caps, q) in rows:
         conv = per.get("conversation", [])
         outr = per.get("outreach", [])
-        L.append(f"| `{name}` | {var} | {model} | {n} | {tin:,} | {per_call:,} | "
-                 f"{(sum(conv) / len(conv)) if conv else 0:,.0f} | {(sum(outr) / len(outr)) if outr else 0:,.0f} | {caps} | {cost:.4f} | {q} | {ok}/{tot} | {viol} |")
+        L.append(f"| `{name}` | {var} | {n} | {per_call:,} | {caps} | {cost:.4f} | {q} | {ok}/{tot} | {viol} |")
     return "\n".join(L) + "\n"
 
 
