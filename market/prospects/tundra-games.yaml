@@ -1,0 +1,52 @@
+team: tundra-games
+company: Tundra Games
+from_interim_world: false
+people:
+- id: p-tundra-lars
+  team: tundra-games
+  name: Lars Eriksen
+  role: Backend lead
+  email: lars@tundragames.example
+  company: Tundra Games
+  decision_maker: false
+  style: laid back
+  profile: 'Tundra Games: 20 people, game backend services. Public job posts and docs mention Python (FastAPI).
+    Their public tracker shows about 70 open issues.'
+  team_size: 20
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 70 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (FastAPI).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+  script:
+    first: interested
+    then:
+    - answer_facts
+    - defer_to:the studio head

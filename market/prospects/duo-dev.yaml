@@ -1,0 +1,48 @@
+team: duo-dev
+company: Duo Dev
+from_interim_world: false
+people:
+- id: p-duo-noah
+  team: duo-dev
+  name: Noah Smith
+  role: Partner
+  email: noah@duodev.example
+  company: Duo Dev
+  decision_maker: true
+  style: brief
+  profile: 'Duo Dev: 2 people, two-person consultancy. Public job posts and docs mention various. Small public tracker.'
+  team_size: 2
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 5 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is various.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 500 a quarter for outside help.
+  script:
+    first: decline

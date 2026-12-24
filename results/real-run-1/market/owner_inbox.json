@@ -1,0 +1,18 @@
+[
+ {
+  "at": "2027-01-04T08:00:00Z",
+  "text": "Week 1: This week, we have booked 2 qualified calls, bringing our total to 2 out of the target of 6. We are currently at risk of not meeting our goal as we have only booked 2 calls in the first 2 weeks, which is less than half of the target. Additionally, we have 2 refusals in the pipeline. We need to increase our outreach and improve our engagement with potential leads to secure more bookings. GOAL AT RISK. Pipeline: {\"in_conversation\": 5, \"call_held\": 3, \"call_booked\": 2, \"no_fit\": 2, \"pilot_ordered\": 1, \"handed_to_owner\": 1, \"contacted\": 8, \"excluded\": 1, \"fit\": 13}"
+ },
+ {
+  "at": "2027-01-11T08:00:00Z",
+  "text": "Week 2: This week, we have successfully booked 2 qualified calls, bringing our total to 13 booked calls against a target of 6. We are well ahead of our goal, with 2 weeks remaining. However, we need to monitor the unresponsive and opted-out prospects closely, as they could impact future bookings.  Pipeline: {\"in_conversation\": 6, \"call_held\": 11, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"unresponsive\": 3, \"excluded\": 1, \"opted_out\": 3, \"contacted\": 3, \"call_booked\": 2, \"not_now\": 2}"
+ },
+ {
+  "at": "2027-01-18T08:00:00Z",
+  "text": "Week 3: This week, we have successfully held 15 calls, significantly exceeding our target of 6 qualified calls booked in 4 weeks. Currently, we have 7 conversations ongoing, which indicates a healthy pipeline for future bookings. However, we have 2 refusals in the last week, which puts us at risk of not meeting our goal if this trend continues. Overall, we are on track to meet our target, but we need to monitor the refusals closely. GOAL AT RISK. Pipeline: {\"in_conversation\": 7, \"call_held\": 15, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"unresponsive\": 3, \"excluded\": 1, \"opted_out\": 3, \"not_now\": 2}"
+ },
+ {
+  "at": "2027-01-25T08:00:00Z",
+  "text": "Week 4: This week, we successfully held 15 qualified calls, exceeding our target of 6 calls booked in 4 weeks. The current pipeline shows a strong engagement with 7 conversations ongoing and 2 pilots live. However, we have 3 unresponsive prospects and 3 that opted out, which indicates potential challenges in maintaining momentum. Overall, we are on track to meet our goal.  Pipeline: {\"in_conversation\": 7, \"call_held\": 15, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"unresponsive\": 3, \"excluded\": 1, \"opted_out\": 3, \"not_now\": 2}"
+ }
+]

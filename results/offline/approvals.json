@@ -1,0 +1,137 @@
+[
+ {
+  "id": "apv:mail:p-atlas-helena:out:1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798448400000,
+  "decided_ms": 1798459200000,
+  "note": "Fine, but drop the product line and say there is no pressure.",
+  "prospect": "p-atlas-helena",
+  "template": "first-message@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798509600000,
+  "decided_ms": 1798520400000,
+  "note": "",
+  "prospect": "p-brightkey-tomas",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1798567200000,
+  "decided_ms": 1798578000000,
+  "note": "",
+  "prospect": "p-ember-zainab",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-cobalt-peter:out:2",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798722000000,
+  "decided_ms": 1798732800000,
+  "note": "",
+  "prospect": "p-cobalt-peter",
+  "template": "follow-up@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:order:ord-p-fernbrook-selam-1",
+  "kind": "pilot",
+  "status": "approved",
+  "requested_ms": 1798797600000,
+  "decided_ms": 1798808400000,
+  "note": "Go ahead.",
+  "prospect": "p-fernbrook-selam",
+  "template": null,
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1799024400000,
+  "decided_ms": 1799035200000,
+  "note": "",
+  "prospect": "p-kestrel-nadia",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1799092800000,
+  "decided_ms": 1799103600000,
+  "note": "",
+  "prospect": "p-larchmont-ifeoma",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-greenline-mei:re:m-in-p-greenline-mei-2",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1799128800000,
+  "decided_ms": 1799139600000,
+  "note": "",
+  "prospect": "p-greenline-mei",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:order:ord-p-larchmont-ifeoma-1",
+  "kind": "pilot",
+  "status": "approved",
+  "requested_ms": 1799316000000,
+  "decided_ms": 1799326800000,
+  "note": "Go ahead.",
+  "prospect": "p-larchmont-ifeoma",
+  "template": null,
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 2
+  }
+ }
+]

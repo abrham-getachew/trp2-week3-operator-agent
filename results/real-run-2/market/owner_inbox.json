@@ -1,0 +1,18 @@
+[
+ {
+  "at": "2027-01-04T08:00:00Z",
+  "text": "Week 1: This week, we have successfully booked 5 qualified calls, exceeding our target of 6 calls in 4 weeks with 21 days remaining. We have 3 calls held and 1 pilot ordered, indicating positive engagement with prospects. However, we have 4 prospects marked as no fit, which could hinder our progress. Overall, we are on track to meet our goal.  Pipeline: {\"no_fit\": 4, \"call_held\": 3, \"call_booked\": 5, \"pilot_ordered\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 1, \"contacted\": 8, \"excluded\": 1, \"fit\": 12}"
+ },
+ {
+  "at": "2027-01-11T08:00:00Z",
+  "text": "Week 2: In the past week, we have successfully held 12 calls and booked a total of 13 qualified calls, surpassing our target of 6. However, we have also encountered 2 refusals in a row, which puts our goal at risk. We need to address the reasons behind these refusals to maintain momentum. GOAL AT RISK. Pipeline: {\"no_fit\": 4, \"call_held\": 12, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"in_conversation\": 4, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"contacted\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-18T08:00:00Z",
+  "text": "Week 3: This week, we have successfully held 14 calls, significantly exceeding our target of 6 qualified calls booked within 4 weeks. Currently, we are on track with our goal, as we have already surpassed the halfway mark by the end of week 2. However, we have encountered 2 refusals in a row, which puts us at risk if this trend continues. We need to monitor the responses closely and adjust our approach if necessary. GOAL AT RISK. Pipeline: {\"no_fit\": 4, \"call_held\": 14, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"in_conversation\": 4, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-25T08:00:00Z",
+  "text": "Week 4: This week, we successfully held 14 calls, exceeding our target of 6 qualified calls booked. We currently have 2 pilots live and 1 handover to the owner. However, we have 2 declined and 2 not now responses, which indicates some resistance. Overall, we are on track with our goal.  Pipeline: {\"no_fit\": 4, \"call_held\": 14, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"in_conversation\": 4, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ }
+]

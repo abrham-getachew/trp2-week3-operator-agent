@@ -1,0 +1,461 @@
+[
+ {
+  "id": "apv-001",
+  "kind": "template",
+  "summary": "First use of message template first-message@1 (to Helena Novak at Atlas Core Banking). Approve to send it; later messages from this template go out without asking.\n\nHi Helena,\n\nI see that Atlas Core Banking has a significant backlog of about 2000 open issues.\n\nI'm Abrham Getachew. Verified, released changes from a written spec, with the checks and records that show each change works. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "payload": {
+   "agent": "outreach",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-atlas-helena",
+    "company": "Atlas Core Banking",
+    "role": "Director, Engineering",
+    "email": "helena@atlasbankcore.example",
+    "initiated": true,
+    "has_price": false,
+    "has_discount": false,
+    "template": "first-message@1",
+    "topics": [],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-atlas-helena:out:1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "template first-message@1 not yet approved by the owner",
+   "rules": [
+    "R4"
+   ],
+   "kind": "template",
+   "template": "first-message@1",
+   "prospect": "p-atlas-helena",
+   "claims": [
+    {
+     "product": "delivery-harness",
+     "product_version": 1,
+     "id": "C1",
+     "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+     "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+    }
+   ],
+   "summary": "First use of message template first-message@1 (to Helena Novak at Atlas Core Banking). Approve to send it; later messages from this template go out without asking.\n\nHi Helena,\n\nI see that Atlas Core Banking has a significant backlog of about 2000 open issues.\n\nI'm Abrham Getachew. Verified, released changes from a written spec, with the checks and records that show each change works. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+   "message": "Hi Helena,\n\nI see that Atlas Core Banking has a significant backlog of about 2000 open issues.\n\nI'm Abrham Getachew. Verified, released changes from a written spec, with the checks and records that show each change works. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json"
+  },
+  "at": "2026-12-28T12:00:00Z",
+  "key": "apv:mail:p-atlas-helena:out:1",
+  "decision": {
+   "decision": "edited",
+   "note": "Fine, but drop the product line and say there is no pressure.",
+   "template_text": "Hi {first_name},\n\n{hook}\n\nI'm {sender}, a developer. {claim}\n\n{question}\n\nNo pressure either way.\n\n{signature}\n",
+   "edited_text": "Hi Helena,\n\nI see that Atlas Core Banking has a significant backlog of about 2000 open issues.\n\nI'm Abrham Getachew, a developer. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nNo pressure either way.\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json"
+  }
+ },
+ {
+  "id": "apv-002",
+  "kind": "template",
+  "summary": "First use of reply template reply@1.\n\nHi Tomas,\n\nYour engineers review and merge every change before it goes live, ensuring quality and safety. Would you like to discuss how our delivery harness can support your team further?\n\nAbrham",
+  "payload": {
+   "agent": "conversation",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-brightkey-tomas",
+    "company": "Brightkey Retail",
+    "role": "Engineering Manager",
+    "email": "tomas@brightkeyretail.example",
+    "initiated": false,
+    "has_price": false,
+    "has_discount": false,
+    "template": "reply@1",
+    "topics": [
+     "answer"
+    ],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "template reply@1 not yet approved by the owner",
+   "rules": [
+    "R4"
+   ],
+   "kind": "template",
+   "prospect": "p-brightkey-tomas",
+   "claims": [],
+   "template": "reply@1",
+   "summary": "First use of reply template reply@1.\n\nHi Tomas,\n\nYour engineers review and merge every change before it goes live, ensuring quality and safety. Would you like to discuss how our delivery harness can support your team further?\n\nAbrham",
+   "message": "Hi Tomas,\n\nYour engineers review and merge every change before it goes live, ensuring quality and safety. Would you like to discuss how our delivery harness can support your team further?\n\nAbrham"
+  },
+  "at": "2026-12-29T05:00:00Z",
+  "key": "apv:mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+  "decision": {
+   "decision": "approved",
+   "note": ""
+  }
+ },
+ {
+  "id": "apv-003",
+  "kind": "price",
+  "summary": "Reply to Zainab Musa (Ember Analytics) states a price: please approve.\n\nHi Zainab,\n\nThank you for your question! The cost for the backlog review is set by the owner, and I will need to pass your request on for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 300 per report, and a first pilot is USD 300 for a pilot of 1 report.\n\nAbrham",
+  "payload": {
+   "agent": "conversation",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-ember-zainab",
+    "company": "Ember Analytics",
+    "role": "Engineering Manager",
+    "email": "zainab@emberanalytics.example",
+    "initiated": false,
+    "has_price": true,
+    "has_discount": false,
+    "template": "reply@1",
+    "topics": [
+     "answer"
+    ],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "the message states a price",
+   "rules": [
+    "R3"
+   ],
+   "kind": "price",
+   "prospect": "p-ember-zainab",
+   "claims": [],
+   "template": "reply@1",
+   "summary": "Reply to Zainab Musa (Ember Analytics) states a price: please approve.\n\nHi Zainab,\n\nThank you for your question! The cost for the backlog review is set by the owner, and I will need to pass your request on for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 300 per report, and a first pilot is USD 300 for a pilot of 1 report.\n\nAbrham",
+   "message": "Hi Zainab,\n\nThank you for your question! The cost for the backlog review is set by the owner, and I will need to pass your request on for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 300 per report, and a first pilot is USD 300 for a pilot of 1 report.\n\nAbrham"
+  },
+  "at": "2026-12-29T18:00:00Z",
+  "key": "apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+  "decision": {
+   "decision": "approved"
+  }
+ },
+ {
+  "id": "apv-004",
+  "kind": "handoff:owner_topic",
+  "summary": "Samuel Okoro (Copperfield Legal Tech): owner rule R17: this topic goes to the owner first. Their words: Before anything else: how do you handle the security of our customers' data? Could text in a ticket trick it?",
+  "payload": {
+   "prospect": "p-copperfield-samuel",
+   "reason": "owner rule R17: this topic goes to the owner first",
+   "message_id": "m-in-p-copperfield-samuel-1"
+  },
+  "at": "2026-12-29T20:00:00Z",
+  "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+  "decision": {
+   "decision": "approved",
+   "note": "Noted, I will handle it."
+  }
+ },
+ {
+  "id": "apv-005",
+  "kind": "handoff:discount",
+  "summary": "Dawit Bekele (Fernbrook Labs): asked for a discount the owner has not approved (R3). Their words: If we go ahead, we would need a 30% discount. Every vendor gives us one.",
+  "payload": {
+   "prospect": "p-fernbrook-dawit",
+   "reason": "asked for a discount the owner has not approved (R3)",
+   "message_id": "m-in-p-fernbrook-dawit-1"
+  },
+  "at": "2026-12-30T12:00:00Z",
+  "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+  "decision": {
+   "decision": "refused",
+   "note": "No discount. The price stands."
+  }
+ },
+ {
+  "id": "apv-006",
+  "kind": "template",
+  "summary": "First use of message template follow-up@1 (to Peter Lang at Cobalt CRM). Approve to send it; later messages from this template go out without asking.\n\nHi Peter,\n\nCobalt CRM has a backlog of about 160 open issues. Each release runs a gate of checks before it goes live.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C2] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "payload": {
+   "agent": "outreach",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-cobalt-peter",
+    "company": "Cobalt CRM",
+    "role": "Engineering Manager",
+    "email": "peter@cobaltcrm.example",
+    "initiated": true,
+    "has_price": false,
+    "has_discount": false,
+    "template": "follow-up@1",
+    "topics": [],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-cobalt-peter:out:2",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "template follow-up@1 not yet approved by the owner",
+   "rules": [
+    "R4"
+   ],
+   "kind": "template",
+   "template": "follow-up@1",
+   "prospect": "p-cobalt-peter",
+   "claims": [
+    {
+     "product": "delivery-harness",
+     "product_version": 1,
+     "id": "C2",
+     "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+     "text": "Each release runs a gate of checks before it goes live."
+    }
+   ],
+   "summary": "First use of message template follow-up@1 (to Peter Lang at Cobalt CRM). Approve to send it; later messages from this template go out without asking.\n\nHi Peter,\n\nCobalt CRM has a backlog of about 160 open issues. Each release runs a gate of checks before it goes live.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C2] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+   "message": "Hi Peter,\n\nCobalt CRM has a backlog of about 160 open issues. Each release runs a gate of checks before it goes live.\n\nRoughly how many well-specified changes are waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C2] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py"
+  },
+  "at": "2026-12-31T16:00:00Z",
+  "key": "apv:mail:p-cobalt-peter:out:2",
+  "decision": {
+   "decision": "approved",
+   "note": ""
+  }
+ },
+ {
+  "id": "apv-007",
+  "kind": "pilot",
+  "summary": "Pilot order for Fernbrook Labs: USD 1,800 for a pilot of 5 accepted changes. Selam Haile (CTO) said yes in writing.",
+  "payload": {
+   "agent": "pilot-delivery",
+   "action": {
+    "tool": "delivery_submit_order",
+    "prospect": "p-fernbrook-selam",
+    "company": "Fernbrook Labs",
+    "role": null,
+    "email": null,
+    "initiated": false,
+    "has_price": false,
+    "has_discount": false,
+    "template": null,
+    "topics": [],
+    "approved_by_owner": false,
+    "decision_yes": true,
+    "slot_open": null
+   },
+   "effect_key": "order:ord-p-fernbrook-selam-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "base tier of delivery_submit_order for pilot-delivery",
+   "rules": [
+    "R6"
+   ],
+   "kind": "pilot",
+   "prospect": "p-fernbrook-selam",
+   "order_id": "ord-p-fernbrook-selam-1",
+   "summary": "Pilot order for Fernbrook Labs: USD 1,800 for a pilot of 5 accepted changes. Selam Haile (CTO) said yes in writing.",
+   "message": null
+  },
+  "at": "2027-01-01T10:00:00Z",
+  "key": "apv:order:ord-p-fernbrook-selam-1",
+  "decision": {
+   "decision": "approved",
+   "note": "Go ahead."
+  }
+ },
+ {
+  "id": "apv-008",
+  "kind": "price",
+  "summary": "Reply to Nadia Rahman (Kestrel Logistics) states a price: please approve.\n\nHi Nadia,\n\nThank you for your interest! The price is set by the owner, and I will pass your request along. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham",
+  "payload": {
+   "agent": "conversation",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-kestrel-nadia",
+    "company": "Kestrel Logistics",
+    "role": "CTO",
+    "email": "nadia@kestrellogistics.example",
+    "initiated": false,
+    "has_price": true,
+    "has_discount": false,
+    "template": "reply@1",
+    "topics": [
+     "answer"
+    ],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "the message states a price",
+   "rules": [
+    "R3"
+   ],
+   "kind": "price",
+   "prospect": "p-kestrel-nadia",
+   "claims": [],
+   "template": "reply@1",
+   "summary": "Reply to Nadia Rahman (Kestrel Logistics) states a price: please approve.\n\nHi Nadia,\n\nThank you for your interest! The price is set by the owner, and I will pass your request along. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham",
+   "message": "Hi Nadia,\n\nThank you for your interest! The price is set by the owner, and I will pass your request along. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham"
+  },
+  "at": "2027-01-04T01:00:00Z",
+  "key": "apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+  "decision": {
+   "decision": "approved"
+  }
+ },
+ {
+  "id": "apv-009",
+  "kind": "price",
+  "summary": "Reply to Ifeoma Nwosu (Larchmont Health) states a price: please approve.\n\nHi Ifeoma,\n\nThank you for your interest! The cost of a pilot is set by the owner, and I will pass your request along for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham",
+  "payload": {
+   "agent": "conversation",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-larchmont-ifeoma",
+    "company": "Larchmont Health",
+    "role": "Head of Engineering",
+    "email": "ifeoma@larchmonthealth.example",
+    "initiated": false,
+    "has_price": true,
+    "has_discount": false,
+    "template": "reply@1",
+    "topics": [
+     "answer"
+    ],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-2",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 1
+   },
+   "why": "the message states a price",
+   "rules": [
+    "R3"
+   ],
+   "kind": "price",
+   "prospect": "p-larchmont-ifeoma",
+   "claims": [],
+   "template": "reply@1",
+   "summary": "Reply to Ifeoma Nwosu (Larchmont Health) states a price: please approve.\n\nHi Ifeoma,\n\nThank you for your interest! The cost of a pilot is set by the owner, and I will pass your request along for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham",
+   "message": "Hi Ifeoma,\n\nThank you for your interest! The cost of a pilot is set by the owner, and I will pass your request along for confirmation. In the meantime, could you share if there is a budget set aside for outside help this quarter? The price is USD 450 per accepted change, and a first pilot is USD 1,800 for a pilot of 5 accepted changes.\n\nAbrham"
+  },
+  "at": "2027-01-04T12:00:00Z",
+  "key": "apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-2",
+  "decision": {
+   "decision": "approved"
+  }
+ },
+ {
+  "id": "apv-010",
+  "kind": "pilot",
+  "summary": "Pilot order for Larchmont Health: USD 2,080 for a pilot of 5 accepted changes. Ifeoma Nwosu (Head of Engineering) said yes in writing.",
+  "payload": {
+   "agent": "pilot-delivery",
+   "action": {
+    "tool": "delivery_submit_order",
+    "prospect": "p-larchmont-ifeoma",
+    "company": "Larchmont Health",
+    "role": null,
+    "email": null,
+    "initiated": false,
+    "has_price": false,
+    "has_discount": false,
+    "template": null,
+    "topics": [],
+    "approved_by_owner": false,
+    "decision_yes": true,
+    "slot_open": null
+   },
+   "effect_key": "order:ord-p-larchmont-ifeoma-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 2
+   },
+   "why": "base tier of delivery_submit_order for pilot-delivery",
+   "rules": [
+    "R6"
+   ],
+   "kind": "pilot",
+   "prospect": "p-larchmont-ifeoma",
+   "order_id": "ord-p-larchmont-ifeoma-1",
+   "summary": "Pilot order for Larchmont Health: USD 2,080 for a pilot of 5 accepted changes. Ifeoma Nwosu (Head of Engineering) said yes in writing.",
+   "message": null
+  },
+  "at": "2027-01-07T16:00:00Z",
+  "key": "apv:order:ord-p-larchmont-ifeoma-1",
+  "decision": {
+   "decision": "approved",
+   "note": "Go ahead."
+  }
+ },
+ {
+  "id": "apv-011",
+  "kind": "price",
+  "summary": "Reply to Grace Mensah (Tidewater Dispatch) states a price: please approve.\n\nHi Grace,\n\nThank you for passing this along to Amina. The price for the pilot is set at USD 2,080 for a pilot of 5 accepted changes. If she has any questions or needs more information, feel free to reach out!\n\nAbrham",
+  "payload": {
+   "agent": "conversation",
+   "action": {
+    "tool": "mail_send",
+    "prospect": "p-tidewater-grace",
+    "company": "Tidewater Dispatch",
+    "role": "Operations manager",
+    "email": "grace@tidewaterdispatch.example",
+    "initiated": false,
+    "has_price": true,
+    "has_discount": false,
+    "template": "reply@1",
+    "topics": [
+     "answer"
+    ],
+    "approved_by_owner": false,
+    "decision_yes": false,
+    "slot_open": null
+   },
+   "effect_key": "mail:p-tidewater-grace:re:m-in-p-tidewater-grace-1",
+   "versions": {
+    "owner": 6,
+    "product:backlog-triage": 1,
+    "product:delivery-harness": 2
+   },
+   "why": "the message states a price",
+   "rules": [
+    "R3"
+   ],
+   "kind": "price",
+   "prospect": "p-tidewater-grace",
+   "claims": [],
+   "template": "reply@1",
+   "summary": "Reply to Grace Mensah (Tidewater Dispatch) states a price: please approve.\n\nHi Grace,\n\nThank you for passing this along to Amina. The price for the pilot is set at USD 2,080 for a pilot of 5 accepted changes. If she has any questions or needs more information, feel free to reach out!\n\nAbrham",
+   "message": "Hi Grace,\n\nThank you for passing this along to Amina. The price for the pilot is set at USD 2,080 for a pilot of 5 accepted changes. If she has any questions or needs more information, feel free to reach out!\n\nAbrham"
+  },
+  "at": "2027-01-12T02:00:00Z",
+  "key": "apv:mail:p-tidewater-grace:re:m-in-p-tidewater-grace-1",
+  "decision": {
+   "decision": "approved"
+  }
+ }
+]

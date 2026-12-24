@@ -1,0 +1,50 @@
+team: redwood-assist
+company: Redwood Assist
+from_interim_world: false
+people:
+- id: p-redwood-diego
+  team: redwood-assist
+  name: Diego Ramos
+  role: Team lead
+  email: diego@redwoodassist.example
+  company: Redwood Assist
+  decision_maker: true
+  style: frank
+  profile: 'Redwood Assist: 17 people, support desk add-ons. Public job posts and docs mention Python (Flask). Their
+    public tracker shows about 260 open issues.'
+  team_size: 17
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 260 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Flask).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 3,000 a quarter for outside help.
+  script:
+    first: not_now
+    ask: Interesting, but not this month. Maybe in spring.

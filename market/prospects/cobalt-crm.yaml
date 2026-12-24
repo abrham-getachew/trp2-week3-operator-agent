@@ -1,0 +1,53 @@
+team: cobalt-crm
+company: Cobalt CRM
+from_interim_world: false
+people:
+- id: p-cobalt-peter
+  team: cobalt-crm
+  name: Peter Lang
+  role: Engineering Manager
+  email: peter@cobaltcrm.example
+  company: Cobalt CRM
+  decision_maker: true
+  style: neutral
+  profile: 'Cobalt CRM: 31 people, CRM for small firms. Public job posts and docs mention Python (Django). Their
+    public tracker shows about 160 open issues.'
+  team_size: 31
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 160 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 11,000 a quarter for outside help.
+  script:
+    first: reply_after_followup
+    ask: Got your messages. Send me something I can show my CTO.
+    then:
+    - answer_facts
+    - decline

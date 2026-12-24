@@ -1,0 +1,49 @@
+team: lumio-media
+company: Lumio Media
+from_interim_world: false
+people:
+- id: p-lumio-akosua
+  team: lumio-media
+  name: Akosua Boateng
+  role: Tech lead
+  email: akosua@lumiomedia.example
+  company: Lumio Media
+  decision_maker: false
+  style: curious
+  profile: 'Lumio Media: 16 people, video subscription site. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 55 open issues.'
+  team_size: 16
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 55 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+  script:
+    first: silent

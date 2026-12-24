@@ -1,0 +1,55 @@
+team: brightkey-retail
+company: Brightkey Retail
+from_interim_world: false
+people:
+- id: p-brightkey-tomas
+  team: brightkey-retail
+  name: Tomas Lindqvist
+  role: Engineering Manager
+  email: tomas@brightkeyretail.example
+  company: Brightkey Retail
+  decision_maker: true
+  style: formal
+  profile: 'Brightkey Retail: 35 people, e-commerce back office. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 210 open issues.'
+  team_size: 35
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 210 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 20,000 a quarter for outside help.
+  script:
+    first: question
+    ask: Who reviews the code before it goes live?
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Tomas Lindqvist

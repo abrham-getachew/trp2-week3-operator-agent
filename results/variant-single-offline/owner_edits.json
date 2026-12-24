@@ -1,0 +1,8 @@
+[
+ {
+  "template": "first-message@1",
+  "before": "Hi Helena,\n\nI read that Atlas Core Banking builds core banking system.\n\nI'm Abrham Getachew. A written review of a team's open backlog that marks which changes are ready for a spec-driven harness, with the questions each unclear change still needs answered. In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision.\n\nRoughly how many well-specified changes (bugs or small features) are waiting in your backlog right now?\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe556",
+  "after": "Hi Helena,\n\nI read that Atlas Core Banking builds core banking system.\n\nI'm Abrham Getachew, a developer. In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision.\n\nRoughly how many well-specified changes (bugs or small features) are waiting in your backlog right now?\n\nNo pressure either way.\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "at_ms": 1798459200000
+ }
+]

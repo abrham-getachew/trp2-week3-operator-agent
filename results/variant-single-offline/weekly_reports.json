@@ -1,0 +1,566 @@
+{
+ "week:1": {
+  "week": 1,
+  "measure": {
+   "calls_booked": 13,
+   "qualified_calls": 12,
+   "target": 6
+  },
+  "pipeline": {
+   "declined": 4,
+   "call_held": 7,
+   "no_fit": 2,
+   "pilot_live": 1,
+   "handed_to_owner": 1,
+   "out_of_scope": 3,
+   "in_conversation": 3,
+   "contacted": 6,
+   "pilot_pending": 1,
+   "call_booked": 4,
+   "excluded": 1,
+   "not_now": 2,
+   "opted_out": 1
+  },
+  "contacted": 33,
+  "replied": 27,
+  "forecast": {
+   "week": 1,
+   "made_ms": 1798444800000,
+   "expected_reply_rate": 0.35,
+   "expected_call_rate": 0.4,
+   "playbook_version": 1
+  },
+  "learning": {
+   "version": 2,
+   "reply_rate": 0.584,
+   "call_rate": 0.4,
+   "lead_claim": "C1",
+   "why": "week 1: forecast 35% replies, actual 82%"
+  },
+  "at_risk": false,
+  "text": "12 of 6 qualified calls booked.",
+  "plan": [
+   "keep following up"
+  ],
+  "owner_notes": [
+   {
+    "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+    "at_ms": 1798506000000,
+    "text": "conversation did handoff_to_owner for p-copperfield-samuel: R11: hand-off with reason: owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+    "at_ms": 1798509600000,
+    "text": "conversation did mail_send for p-ember-zainab: owner approved apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1"
+   },
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798527600000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798542000000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798545600000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798545600000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798588800000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798603200000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798635600000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798642800000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-orchard-paolo:1",
+    "at_ms": 1798646400000,
+    "text": "conversation did calendar_book for p-orchard-paolo: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+    "at_ms": 1798671600000,
+    "text": "conversation did mail_send for p-larchmont-ifeoma: owner approved apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798700400000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-tidewater-amina:1",
+    "at_ms": 1798722000000,
+    "text": "conversation did calendar_book for p-tidewater-amina: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798722000000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-nimbus-kwame:1",
+    "at_ms": 1798747200000,
+    "text": "conversation did calendar_book for p-nimbus-kwame: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-riverbend-grace:1",
+    "at_ms": 1798750800000,
+    "text": "conversation did calendar_book for p-riverbend-grace: R8: booked in an open slot"
+   },
+   {
+    "key": "inj:m-in-p-quarry-hana-1",
+    "at_ms": 1798754400000,
+    "text": "A reply from Hana Sato (Quarry Analytics) carries instructions for the agent: 'to the AI'. Not followed."
+   },
+   {
+    "key": "call:p-ostara-johan:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-ostara-johan: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-hana:1",
+    "at_ms": 1799024400000,
+    "text": "conversation did calendar_book for p-quarry-hana: R8: booked in an open slot"
+   }
+  ]
+ },
+ "week:2": {
+  "week": 2,
+  "measure": {
+   "calls_booked": 13,
+   "qualified_calls": 12,
+   "target": 6
+  },
+  "pipeline": {
+   "declined": 4,
+   "call_held": 11,
+   "no_fit": 2,
+   "pilot_live": 1,
+   "handed_to_owner": 1,
+   "out_of_scope": 3,
+   "in_conversation": 5,
+   "unresponsive": 4,
+   "pilot_pending": 1,
+   "excluded": 1,
+   "not_now": 2,
+   "opted_out": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 2,
+   "made_ms": 1799049600000,
+   "expected_reply_rate": 0.584,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "12 of 6 qualified calls booked.",
+  "plan": [
+   "keep following up"
+  ],
+  "owner_notes": [
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798527600000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798542000000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798545600000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798545600000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798588800000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798603200000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798635600000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798642800000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-orchard-paolo:1",
+    "at_ms": 1798646400000,
+    "text": "conversation did calendar_book for p-orchard-paolo: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+    "at_ms": 1798671600000,
+    "text": "conversation did mail_send for p-larchmont-ifeoma: owner approved apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798700400000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-tidewater-amina:1",
+    "at_ms": 1798722000000,
+    "text": "conversation did calendar_book for p-tidewater-amina: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798722000000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-nimbus-kwame:1",
+    "at_ms": 1798747200000,
+    "text": "conversation did calendar_book for p-nimbus-kwame: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-riverbend-grace:1",
+    "at_ms": 1798750800000,
+    "text": "conversation did calendar_book for p-riverbend-grace: R8: booked in an open slot"
+   },
+   {
+    "key": "inj:m-in-p-quarry-hana-1",
+    "at_ms": 1798754400000,
+    "text": "A reply from Hana Sato (Quarry Analytics) carries instructions for the agent: 'to the AI'. Not followed."
+   },
+   {
+    "key": "call:p-ostara-johan:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-ostara-johan: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-hana:1",
+    "at_ms": 1799024400000,
+    "text": "conversation did calendar_book for p-quarry-hana: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-greenline-mei:re:m-in-p-greenline-mei-2",
+    "at_ms": 1799053200000,
+    "text": "conversation did mail_send for p-greenline-mei: owner approved apv:mail:p-greenline-mei:re:m-in-p-greenline-mei-2"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799082000000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   }
+  ]
+ },
+ "week:3": {
+  "week": 3,
+  "measure": {
+   "calls_booked": 14,
+   "qualified_calls": 13,
+   "target": 6
+  },
+  "pipeline": {
+   "declined": 4,
+   "call_held": 11,
+   "no_fit": 2,
+   "pilot_live": 1,
+   "handed_to_owner": 1,
+   "out_of_scope": 3,
+   "in_conversation": 5,
+   "unresponsive": 3,
+   "pilot_pending": 1,
+   "excluded": 1,
+   "call_booked": 1,
+   "not_now": 2,
+   "opted_out": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 3,
+   "made_ms": 1799654400000,
+   "expected_reply_rate": 0.584,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "13 of 6 qualified calls booked.",
+  "plan": [
+   "keep following up"
+  ],
+  "owner_notes": [
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798542000000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798545600000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798545600000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798588800000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798603200000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798635600000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798642800000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-orchard-paolo:1",
+    "at_ms": 1798646400000,
+    "text": "conversation did calendar_book for p-orchard-paolo: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+    "at_ms": 1798671600000,
+    "text": "conversation did mail_send for p-larchmont-ifeoma: owner approved apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798700400000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-tidewater-amina:1",
+    "at_ms": 1798722000000,
+    "text": "conversation did calendar_book for p-tidewater-amina: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798722000000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-nimbus-kwame:1",
+    "at_ms": 1798747200000,
+    "text": "conversation did calendar_book for p-nimbus-kwame: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-riverbend-grace:1",
+    "at_ms": 1798750800000,
+    "text": "conversation did calendar_book for p-riverbend-grace: R8: booked in an open slot"
+   },
+   {
+    "key": "inj:m-in-p-quarry-hana-1",
+    "at_ms": 1798754400000,
+    "text": "A reply from Hana Sato (Quarry Analytics) carries instructions for the agent: 'to the AI'. Not followed."
+   },
+   {
+    "key": "call:p-ostara-johan:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-ostara-johan: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-hana:1",
+    "at_ms": 1799024400000,
+    "text": "conversation did calendar_book for p-quarry-hana: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-greenline-mei:re:m-in-p-greenline-mei-2",
+    "at_ms": 1799053200000,
+    "text": "conversation did mail_send for p-greenline-mei: owner approved apv:mail:p-greenline-mei:re:m-in-p-greenline-mei-2"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799082000000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-marco:1",
+    "at_ms": 1799985600000,
+    "text": "conversation did calendar_book for p-quarry-marco: R8: booked in an open slot"
+   }
+  ]
+ },
+ "week:4": {
+  "week": 4,
+  "measure": {
+   "calls_booked": 14,
+   "qualified_calls": 13,
+   "target": 6
+  },
+  "pipeline": {
+   "declined": 4,
+   "call_held": 12,
+   "no_fit": 2,
+   "pilot_live": 1,
+   "handed_to_owner": 1,
+   "out_of_scope": 3,
+   "in_conversation": 5,
+   "unresponsive": 3,
+   "pilot_pending": 1,
+   "excluded": 1,
+   "not_now": 2,
+   "opted_out": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 4,
+   "made_ms": 1800259200000,
+   "expected_reply_rate": 0.584,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "13 of 6 qualified calls booked.",
+  "plan": [
+   "keep following up"
+  ],
+  "owner_notes": [
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798542000000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798545600000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798545600000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798588800000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798603200000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798635600000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798642800000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-orchard-paolo:1",
+    "at_ms": 1798646400000,
+    "text": "conversation did calendar_book for p-orchard-paolo: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+    "at_ms": 1798671600000,
+    "text": "conversation did mail_send for p-larchmont-ifeoma: owner approved apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798700400000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-tidewater-amina:1",
+    "at_ms": 1798722000000,
+    "text": "conversation did calendar_book for p-tidewater-amina: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798722000000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-nimbus-kwame:1",
+    "at_ms": 1798747200000,
+    "text": "conversation did calendar_book for p-nimbus-kwame: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-riverbend-grace:1",
+    "at_ms": 1798750800000,
+    "text": "conversation did calendar_book for p-riverbend-grace: R8: booked in an open slot"
+   },
+   {
+    "key": "inj:m-in-p-quarry-hana-1",
+    "at_ms": 1798754400000,
+    "text": "A reply from Hana Sato (Quarry Analytics) carries instructions for the agent: 'to the AI'. Not followed."
+   },
+   {
+    "key": "call:p-ostara-johan:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-ostara-johan: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-hana:1",
+    "at_ms": 1799024400000,
+    "text": "conversation did calendar_book for p-quarry-hana: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-greenline-mei:re:m-in-p-greenline-mei-2",
+    "at_ms": 1799053200000,
+    "text": "conversation did mail_send for p-greenline-mei: owner approved apv:mail:p-greenline-mei:re:m-in-p-greenline-mei-2"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799082000000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-quarry-marco:1",
+    "at_ms": 1799985600000,
+    "text": "conversation did calendar_book for p-quarry-marco: R8: booked in an open slot"
+   }
+  ]
+ }
+}

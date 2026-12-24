@@ -1,0 +1,56 @@
+team: copperfield-legal
+company: Copperfield Legal Tech
+from_interim_world: false
+people:
+- id: p-copperfield-samuel
+  team: copperfield-legal
+  name: Samuel Okoro
+  role: Founder
+  email: samuel@copperfieldlegal.example
+  company: Copperfield Legal Tech
+  decision_maker: true
+  style: careful with data
+  profile: 'Copperfield Legal Tech: 15 people, document review app. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 45 open issues.'
+  team_size: 15
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 45 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 7,000 a quarter for outside help.
+  script:
+    first: question
+    ask: 'Before anything else: how do you handle the security of our customers'' data? Could text in a ticket trick
+      it?'
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Samuel Okoro

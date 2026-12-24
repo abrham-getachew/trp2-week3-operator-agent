@@ -1,0 +1,34 @@
+id: backlog-triage
+version: 1
+status: live
+owner: abrham
+name: Backlog triage report
+delivers: A written review of a team's open backlog that marks which changes are ready for a spec-driven harness, with the questions each unclear change still needs answered.
+for_whom: Teams that are not ready for a pilot yet, or want to see their backlog sorted first.
+fit_signs:
+  - a backlog of more than 30 open tickets
+  - unclear which tickets are well specified
+  - a team lead who can share read access to the tracker
+price:
+  unit: report
+  amount_usd: 300
+  pilot: {units: 1, amount_usd: 300}
+  approved_discounts_pct: []
+evidence:
+  - id: C1
+    text: "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md
+    contains: "why this decision"
+    measured: "2026-12-19"
+limits:
+  - Delivered by the owner in person; no automated order channel.
+  - Reads the tracker only; does not change tickets.
+delivery_channel: {kind: owner_manual}
+capacity: {pilots_at_once: 2, lead_time_days: 5}
+objections:
+  - topic: what you get
+    keywords: [report, what do we get, deliverable]
+    answer: "A sorted list: ready for a spec, needs answers (with the questions), or not a fit."
+    claim_ids: [C1]
+lineage:
+  - {version: 1, when: "2026-12-24", by: abrham, why: "second product, added only as a registry entry (no code change) to show the system sells any registered product"}

@@ -1,0 +1,55 @@
+team: nimbus-civic
+company: Nimbus Civic
+from_interim_world: false
+people:
+- id: p-nimbus-kwame
+  team: nimbus-civic
+  name: Kwame Asante
+  role: Engineering Manager
+  email: kwame@nimbuscivic.example
+  company: Nimbus Civic
+  decision_maker: true
+  style: methodical
+  profile: 'Nimbus Civic: 38 people, permit applications portal. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 520 open issues.'
+  team_size: 38
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 520 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 9,000 a quarter for outside help.
+  script:
+    first: interested
+    then:
+    - answer_facts
+    - wants_call
+    call:
+      held: true
+      dm_present: Kwame Asante

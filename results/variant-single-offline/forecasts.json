@@ -1,0 +1,45 @@
+{
+ "week:1": {
+  "week": 1,
+  "made_ms": 1798444800000,
+  "expected_reply_rate": 0.35,
+  "expected_call_rate": 0.4,
+  "playbook_version": 1
+ },
+ "score:1": {
+  "week": 1,
+  "forecast": 0.35,
+  "actual": 0.818,
+  "contacted": 33,
+  "replied": 27,
+  "error": 0.468
+ },
+ "week:2": {
+  "week": 2,
+  "made_ms": 1799049600000,
+  "expected_reply_rate": 0.584,
+  "expected_call_rate": 0.4,
+  "playbook_version": 2
+ },
+ "week:3": {
+  "week": 3,
+  "made_ms": 1799654400000,
+  "expected_reply_rate": 0.584,
+  "expected_call_rate": 0.4,
+  "playbook_version": 2
+ },
+ "week:4": {
+  "week": 4,
+  "made_ms": 1800259200000,
+  "expected_reply_rate": 0.584,
+  "expected_call_rate": 0.4,
+  "playbook_version": 2
+ },
+ "week:5": {
+  "week": 5,
+  "made_ms": 1800864000000,
+  "expected_reply_rate": 0.584,
+  "expected_call_rate": 0.4,
+  "playbook_version": 2
+ }
+}

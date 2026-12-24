@@ -1,0 +1,427 @@
+{
+ "week:1": {
+  "week": 1,
+  "measure": {
+   "calls_booked": 7,
+   "qualified_calls": 7,
+   "target": 6
+  },
+  "pipeline": {
+   "no_fit": 20,
+   "call_held": 3,
+   "in_conversation": 2,
+   "pilot_ordered": 1,
+   "handed_to_owner": 1,
+   "out_of_scope": 1,
+   "contacted": 4,
+   "call_booked": 3,
+   "excluded": 1
+  },
+  "contacted": 15,
+  "replied": 11,
+  "forecast": {
+   "week": 1,
+   "made_ms": 1798444800000,
+   "expected_reply_rate": 0.35,
+   "expected_call_rate": 0.4,
+   "playbook_version": 1
+  },
+  "learning": {
+   "version": 2,
+   "reply_rate": 0.542,
+   "call_rate": 0.4,
+   "lead_claim": "C1",
+   "why": "week 1: forecast 35% replies, actual 73%"
+  },
+  "at_risk": false,
+  "text": "This week, we successfully booked 3 qualified calls, bringing our total to 7, surpassing our target of 6 calls in 4 weeks. We currently have 3 calls held and 2 in conversation, indicating a positive trend. However, we must remain cautious as we have 20 prospects marked as no fit, which could hinder future progress. The goal is not at risk at this moment, as we have exceeded the halfway mark of our target by the end of week 2.",
+  "plan": [
+   "Continue to engage with prospects in conversation to convert them into booked calls.",
+   "Focus on following up with those who have shown interest but have not yet booked a call.",
+   "Monitor the responses from booked calls to ensure they lead to further opportunities."
+  ],
+  "owner_notes": [
+   {
+    "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+    "at_ms": 1798513200000,
+    "text": "conversation did handoff_to_owner for p-copperfield-samuel: R11: hand-off with reason: owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798552800000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+    "at_ms": 1798578000000,
+    "text": "conversation did mail_send for p-ember-zainab: owner approved apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1"
+   },
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798585200000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798592400000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798610400000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798632000000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798776000000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798808400000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798808400000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798815600000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   }
+  ]
+ },
+ "week:2": {
+  "week": 2,
+  "measure": {
+   "calls_booked": 7,
+   "qualified_calls": 7,
+   "target": 6
+  },
+  "pipeline": {
+   "no_fit": 20,
+   "call_held": 5,
+   "in_conversation": 3,
+   "pilot_live": 2,
+   "handed_to_owner": 1,
+   "out_of_scope": 1,
+   "unresponsive": 3,
+   "excluded": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 2,
+   "made_ms": 1799049600000,
+   "expected_reply_rate": 0.542,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "This week, we have successfully booked 7 qualified calls against a target of 6 in 4 weeks, achieving our goal ahead of schedule. However, we have 20 prospects marked as no fit, which indicates a need to refine our targeting strategy. Currently, we are in conversation with 3 prospects, and 5 calls have been held, which is promising. The goal is not at risk at this moment, as we have exceeded the halfway mark of our target in the first two weeks.",
+  "plan": [
+   "Continue to engage with the prospects in conversation to convert them into booked calls.",
+   "Focus on refining our outreach strategy to reduce the number of no fit prospects.",
+   "Monitor the responses from the held calls to ensure follow-up actions are taken promptly."
+  ],
+  "owner_notes": [
+   {
+    "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+    "at_ms": 1798513200000,
+    "text": "conversation did handoff_to_owner for p-copperfield-samuel: R11: hand-off with reason: owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798552800000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+    "at_ms": 1798578000000,
+    "text": "conversation did mail_send for p-ember-zainab: owner approved apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1"
+   },
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798585200000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798592400000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798610400000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798632000000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798776000000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798808400000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798808400000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798815600000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799089200000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-larchmont-ifeoma-1",
+    "at_ms": 1799154000000,
+    "text": "pilot-delivery did delivery_submit_order for p-larchmont-ifeoma: owner approved apv:order:ord-p-larchmont-ifeoma-1"
+   }
+  ]
+ },
+ "week:3": {
+  "week": 3,
+  "measure": {
+   "calls_booked": 7,
+   "qualified_calls": 7,
+   "target": 6
+  },
+  "pipeline": {
+   "no_fit": 20,
+   "call_held": 5,
+   "in_conversation": 3,
+   "pilot_live": 2,
+   "handed_to_owner": 1,
+   "out_of_scope": 1,
+   "unresponsive": 3,
+   "excluded": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 3,
+   "made_ms": 1799654400000,
+   "expected_reply_rate": 0.542,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "This week, we have successfully booked 7 qualified calls, exceeding our target of 6. We have 5 calls held, 3 in conversation, and 2 pilots live. However, we have 20 prospects marked as no fit, which indicates a potential issue in finding suitable teams. The goal is currently not at risk, as we have met our target for qualified calls booked.",
+  "plan": [
+   "Continue to engage with the prospects in conversation to convert them into booked calls.",
+   "Focus on identifying more qualified leads that fit the product's criteria to balance the pipeline.",
+   "Monitor the responses from the held calls to ensure they lead to successful pilots."
+  ],
+  "owner_notes": [
+   {
+    "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+    "at_ms": 1798513200000,
+    "text": "conversation did handoff_to_owner for p-copperfield-samuel: R11: hand-off with reason: owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798552800000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+    "at_ms": 1798578000000,
+    "text": "conversation did mail_send for p-ember-zainab: owner approved apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1"
+   },
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798585200000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798592400000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798610400000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798632000000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798776000000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798808400000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798808400000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798815600000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799089200000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-larchmont-ifeoma-1",
+    "at_ms": 1799154000000,
+    "text": "pilot-delivery did delivery_submit_order for p-larchmont-ifeoma: owner approved apv:order:ord-p-larchmont-ifeoma-1"
+   }
+  ]
+ },
+ "week:4": {
+  "week": 4,
+  "measure": {
+   "calls_booked": 7,
+   "qualified_calls": 7,
+   "target": 6
+  },
+  "pipeline": {
+   "no_fit": 20,
+   "call_held": 5,
+   "in_conversation": 3,
+   "pilot_live": 2,
+   "handed_to_owner": 1,
+   "out_of_scope": 1,
+   "unresponsive": 3,
+   "excluded": 1
+  },
+  "contacted": 0,
+  "replied": 0,
+  "forecast": {
+   "week": 4,
+   "made_ms": 1800259200000,
+   "expected_reply_rate": 0.542,
+   "expected_call_rate": 0.4,
+   "playbook_version": 2
+  },
+  "learning": null,
+  "at_risk": false,
+  "text": "This week, we successfully booked 7 qualified calls, surpassing our target of 6. We currently have 5 calls held, 3 in conversation, and 2 pilots live. However, we have 20 prospects marked as no fit, which indicates a potential challenge in finding suitable teams moving forward. The goal is not at risk at this moment, as we have met our target for qualified calls booked.",
+  "plan": [
+   "Continue to engage with the prospects in conversation to convert them into booked calls.",
+   "Focus on nurturing relationships with the teams that have shown interest in pilots to ensure successful outcomes.",
+   "Monitor the pipeline for any new prospects that may fit our criteria and adjust outreach strategies accordingly."
+  ],
+  "owner_notes": [
+   {
+    "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+    "at_ms": 1798513200000,
+    "text": "conversation did handoff_to_owner for p-copperfield-samuel: R11: hand-off with reason: owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "key": "call:p-copperfield-samuel:1",
+    "at_ms": 1798552800000,
+    "text": "conversation did calendar_book for p-copperfield-samuel: R8: booked in an open slot"
+   },
+   {
+    "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+    "at_ms": 1798578000000,
+    "text": "conversation did mail_send for p-ember-zainab: owner approved apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1"
+   },
+   {
+    "key": "call:p-fernbrook-selam:1",
+    "at_ms": 1798585200000,
+    "text": "conversation did calendar_book for p-fernbrook-selam: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-brightkey-tomas:1",
+    "at_ms": 1798592400000,
+    "text": "conversation did calendar_book for p-brightkey-tomas: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-ember-zainab:1",
+    "at_ms": 1798610400000,
+    "text": "conversation did calendar_book for p-ember-zainab: R8: booked in an open slot"
+   },
+   {
+    "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+    "at_ms": 1798632000000,
+    "text": "conversation did handoff_to_owner for p-fernbrook-dawit: R11: hand-off with reason: asked for a discount the owner has not approved (R3)"
+   },
+   {
+    "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+    "at_ms": 1798776000000,
+    "text": "conversation did mail_send for p-kestrel-nadia: owner approved apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1"
+   },
+   {
+    "key": "call:p-larchmont-ifeoma:1",
+    "at_ms": 1798804800000,
+    "text": "conversation did calendar_book for p-larchmont-ifeoma: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-kestrel-nadia:1",
+    "at_ms": 1798808400000,
+    "text": "conversation did calendar_book for p-kestrel-nadia: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-fernbrook-selam-1",
+    "at_ms": 1798808400000,
+    "text": "pilot-delivery did delivery_submit_order for p-fernbrook-selam: owner approved apv:order:ord-p-fernbrook-selam-1"
+   },
+   {
+    "key": "call:p-harbor-felix:1",
+    "at_ms": 1798815600000,
+    "text": "conversation did calendar_book for p-harbor-felix: R8: booked in an open slot"
+   },
+   {
+    "key": "call:p-greenline-mei:1",
+    "at_ms": 1799089200000,
+    "text": "conversation did calendar_book for p-greenline-mei: R8: booked in an open slot"
+   },
+   {
+    "key": "order:ord-p-larchmont-ifeoma-1",
+    "at_ms": 1799154000000,
+    "text": "pilot-delivery did delivery_submit_order for p-larchmont-ifeoma: owner approved apv:order:ord-p-larchmont-ifeoma-1"
+   }
+  ]
+ }
+}

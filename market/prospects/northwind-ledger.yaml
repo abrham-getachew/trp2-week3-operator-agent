@@ -1,0 +1,54 @@
+team: northwind-ledger
+company: Northwind Ledger
+from_interim_world: false
+people:
+- id: p-northwind-owen
+  team: northwind-ledger
+  name: Owen Price
+  role: CTO
+  email: owen@northwindledger.example
+  company: Northwind Ledger
+  decision_maker: true
+  style: formal
+  profile: 'Northwind Ledger: 45 people, accounting platform. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 150 open issues.'
+  team_size: 45
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 150 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 20,000 a quarter for outside help.
+  script:
+    first: interested
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Owen Price

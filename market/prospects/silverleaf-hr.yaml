@@ -1,0 +1,52 @@
+team: silverleaf-hr
+company: Silverleaf HR
+from_interim_world: false
+people:
+- id: p-silverleaf-hassan
+  team: silverleaf-hr
+  name: Hassan Ali
+  role: CTO
+  email: hassan@silverleafhr.example
+  company: Silverleaf HR
+  decision_maker: true
+  style: skeptical of agencies
+  profile: 'Silverleaf HR: 30 people, payroll and leave service. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 130 open issues.'
+  team_size: 30
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 130 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 12,000 a quarter for outside help.
+  script:
+    first: question
+    ask: How is this different from hiring a contractor?
+    then:
+    - decline

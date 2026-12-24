@@ -1,0 +1,55 @@
+team: greenline-transit
+company: Greenline Transit
+from_interim_world: false
+people:
+- id: p-greenline-mei
+  team: greenline-transit
+  name: Mei Chen
+  role: Engineering Manager
+  email: mei@greenlinetransit.example
+  company: Greenline Transit
+  decision_maker: true
+  style: busy
+  profile: 'Greenline Transit: 33 people, ticketing API for buses. Public job posts and docs mention Python (Flask).
+    Their public tracker shows about 80 open issues.'
+  team_size: 33
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 80 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Flask).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 9,000 a quarter for outside help.
+  script:
+    first: reply_after_followup
+    ask: Sorry, busy week. What would a pilot look like?
+    then:
+    - price
+    - wants_call
+    call:
+      held: false

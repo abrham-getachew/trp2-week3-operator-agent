@@ -1,0 +1,50 @@
+team: swiftcart-mobile
+company: Swiftcart Mobile
+from_interim_world: false
+people:
+- id: p-swiftcart-elif
+  team: swiftcart-mobile
+  name: Elif Kaya
+  role: Mobile lead
+  email: elif@swiftcartmobile.example
+  company: Swiftcart Mobile
+  decision_maker: true
+  style: fast
+  profile: 'Swiftcart Mobile: 11 people, shopping app. Public job posts and docs mention Swift (iOS) and Kotlin
+    (Android). Their public tracker shows about 40 open issues.'
+  team_size: 11
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 40 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Swift (iOS) and Kotlin (Android).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 4,000 a quarter for outside help.
+  script:
+    first: out_of_scope
+    ask: Can it do our iOS app changes?

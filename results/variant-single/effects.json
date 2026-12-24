@@ -1,0 +1,1402 @@
+[
+ {
+  "key": "ask:meron-ops:0",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:meron-ops:1",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:meron-ops:2",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:meron-ops:3",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:yonas-finance:0",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:yonas-finance:1",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:yonas-finance:2",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "ask:yonas-finance:3",
+  "kind": "ask_person",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-atlas-helena:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798444800000,
+  "done_ms": 1798444800000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-brightkey-tomas:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-cobalt-peter:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-duo-noah:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-ember-zainab:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-fernbrook-dawit:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-fernbrook-lena:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798448400000,
+  "done_ms": 1798448400000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-greenline-mei:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-halcyon-ingrid:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-harbor-felix:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-ironclad-maria:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-kestrel-nadia:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-lumio-akosua:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798452000000,
+  "done_ms": 1798452000000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-mapleway-chiara:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-nimbus-kwame:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-northwind-owen:1:fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-orchard-paolo:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-ostara-johan:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-pinecrest-victor:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-pixelnest-ravi:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-quarry-marco:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-quarry-hana:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-quarry-tom:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-quillstone-ana:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-redwood-diego:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-riverbend-grace:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-saltmarsh-ruth:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-silverleaf-hassan:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-swiftcart-elif:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-tidewater-amina:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-tidewater-pieter:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-tidewater-grace:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "pipe:p-tundra-lars:1:no_fit",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "research"
+ },
+ {
+  "key": "apv:mail:p-brightkey-tomas:out:1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798455600000,
+  "done_ms": 1798455600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-brightkey-tomas:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798466400000,
+  "done_ms": 1798466400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-brightkey-tomas:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798466400000,
+  "done_ms": 1798466400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-cobalt-peter:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798470000000,
+  "done_ms": 1798470000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-cobalt-peter:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798470000000,
+  "done_ms": 1798470000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-copperfield-samuel:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798470000000,
+  "done_ms": 1798470000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798470000000,
+  "done_ms": 1798470000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-brightkey-tomas:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "apv:mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:4:handed_to_owner",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "apv:mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798513200000,
+  "done_ms": 1798513200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798524000000,
+  "done_ms": 1798524000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798524000000,
+  "done_ms": 1798524000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-ember-zainab:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798531200000,
+  "done_ms": 1798531200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-ember-zainab:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798531200000,
+  "done_ms": 1798531200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798531200000,
+  "done_ms": 1798531200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798531200000,
+  "done_ms": 1798531200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "call:p-copperfield-samuel:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798552800000,
+  "done_ms": 1798552800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:5:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798552800000,
+  "done_ms": 1798552800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798552800000,
+  "done_ms": 1798552800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-ember-zainab:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798567200000,
+  "done_ms": 1798567200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798567200000,
+  "done_ms": 1798567200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798567200000,
+  "done_ms": 1798567200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798567200000,
+  "done_ms": 1798567200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798578000000,
+  "done_ms": 1798578000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-fernbrook-selam:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798585200000,
+  "done_ms": 1798585200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798585200000,
+  "done_ms": 1798585200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798585200000,
+  "done_ms": 1798585200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-brightkey-tomas:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798592400000,
+  "done_ms": 1798592400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-brightkey-tomas:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798592400000,
+  "done_ms": 1798592400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798592400000,
+  "done_ms": 1798592400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-ember-zainab:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798610400000,
+  "done_ms": 1798610400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-ember-zainab:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798610400000,
+  "done_ms": 1798610400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-ember-zainab:re:m-in-p-ember-zainab-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798610400000,
+  "done_ms": 1798610400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-dawit:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-fernbrook-dawit:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-greenline-mei:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-greenline-mei:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-halcyon-ingrid:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-halcyon-ingrid:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798617600000,
+  "done_ms": 1798617600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-fernbrook-dawit:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798632000000,
+  "done_ms": 1798632000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798632000000,
+  "done_ms": 1798632000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-dawit:4:handed_to_owner",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798632000000,
+  "done_ms": 1798632000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-dawit:re:m-in-p-fernbrook-dawit-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798632000000,
+  "done_ms": 1798632000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-copperfield-samuel:6:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798642800000,
+  "done_ms": 1798642800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-dawit:re:m-in-p-fernbrook-dawit-1:owner",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798642800000,
+  "done_ms": 1798642800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-lena:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-fernbrook-lena:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-harbor-felix:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-harbor-felix:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-kestrel-nadia:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-kestrel-nadia:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798704000000,
+  "done_ms": 1798704000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798714800000,
+  "done_ms": 1798714800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "apv:mail:p-cobalt-peter:out:2",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798729200000,
+  "done_ms": 1798729200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-brightkey-tomas:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798729200000,
+  "done_ms": 1798729200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-lena:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798729200000,
+  "done_ms": 1798729200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-lena:4:out_of_scope",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798729200000,
+  "done_ms": 1798729200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-fernbrook-lena:re:m-in-p-fernbrook-lena-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798729200000,
+  "done_ms": 1798729200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-ember-zainab:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798736400000,
+  "done_ms": 1798736400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-cobalt-peter:out:2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798740000000,
+  "done_ms": 1798740000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-harbor-felix:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798754400000,
+  "done_ms": 1798754400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-harbor-felix:re:m-in-p-harbor-felix-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798754400000,
+  "done_ms": 1798754400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-cobalt-peter:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798754400000,
+  "done_ms": 1798754400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-kestrel-nadia:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798765200000,
+  "done_ms": 1798765200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798765200000,
+  "done_ms": 1798765200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798768800000,
+  "done_ms": 1798768800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798768800000,
+  "done_ms": 1798768800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798776000000,
+  "done_ms": 1798776000000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-lumio-akosua:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-lumio-akosua:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-mapleway-chiara:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-mapleway-chiara:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-nimbus-kwame:out:1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-nimbus-kwame:2:contacted",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798790400000,
+  "done_ms": 1798790400000,
+  "agent": "outreach"
+ },
+ {
+  "key": "apv:order:ord-p-fernbrook-selam-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1798797600000,
+  "done_ms": 1798797600000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:6:pilot_pending",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798797600000,
+  "done_ms": 1798797600000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798797600000,
+  "done_ms": 1798797600000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-harbor-felix:re:m-in-p-harbor-felix-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798801200000,
+  "done_ms": 1798801200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-larchmont-ifeoma:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798804800000,
+  "done_ms": 1798804800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798804800000,
+  "done_ms": 1798804800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798804800000,
+  "done_ms": 1798804800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-kestrel-nadia:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-kestrel-nadia:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-nimbus-kwame:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-nimbus-kwame:re:m-in-p-nimbus-kwame-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "order:ord-p-fernbrook-selam-1",
+  "kind": "submit_order",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:7:pilot_ordered",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:order:ord-p-fernbrook-selam-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798808400000,
+  "done_ms": 1798808400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "call:p-harbor-felix:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1798815600000,
+  "done_ms": 1798815600000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-harbor-felix:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798815600000,
+  "done_ms": 1798815600000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-harbor-felix:re:m-in-p-harbor-felix-3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798815600000,
+  "done_ms": 1798815600000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-greenline-mei:out:2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798876800000,
+  "done_ms": 1798876800000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-halcyon-ingrid:out:2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798876800000,
+  "done_ms": 1798876800000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-northwind-owen:2:excluded",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1798876800000,
+  "done_ms": 1798876800000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:status:ord-p-fernbrook-selam-1:building",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1798894800000,
+  "done_ms": 1798894800000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-lumio-akosua:out:2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799049600000,
+  "done_ms": 1799049600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-mapleway-chiara:out:2",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799049600000,
+  "done_ms": 1799049600000,
+  "agent": "outreach"
+ },
+ {
+  "key": "report:week:1",
+  "kind": "notify_owner",
+  "status": "done",
+  "created_ms": 1799049600000,
+  "done_ms": 1799049600000,
+  "agent": "lead"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799060400000,
+  "done_ms": 1799060400000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-kestrel-nadia:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799074800000,
+  "done_ms": 1799074800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-greenline-mei:3:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799089200000,
+  "done_ms": 1799089200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "call:p-greenline-mei:1",
+  "kind": "calendar_book",
+  "status": "done",
+  "created_ms": 1799089200000,
+  "done_ms": 1799089200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-greenline-mei:4:call_booked",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799089200000,
+  "done_ms": 1799089200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-greenline-mei:re:m-in-p-greenline-mei-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799089200000,
+  "done_ms": 1799089200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-fernbrook-selam:8:pilot_live",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799110800000,
+  "done_ms": 1799110800000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-fernbrook-selam:status:ord-p-fernbrook-selam-1:live",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799110800000,
+  "done_ms": 1799110800000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-halcyon-ingrid:out:3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799136000000,
+  "done_ms": 1799136000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "apv:order:ord-p-larchmont-ifeoma-1",
+  "kind": "request_approval",
+  "status": "done",
+  "created_ms": 1799143200000,
+  "done_ms": 1799143200000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:6:pilot_pending",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799143200000,
+  "done_ms": 1799143200000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799143200000,
+  "done_ms": 1799143200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "pipe:p-harbor-felix:5:call_held",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799146800000,
+  "done_ms": 1799146800000,
+  "agent": "conversation"
+ },
+ {
+  "key": "order:ord-p-larchmont-ifeoma-1",
+  "kind": "submit_order",
+  "status": "done",
+  "created_ms": 1799154000000,
+  "done_ms": 1799154000000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:7:pilot_ordered",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799154000000,
+  "done_ms": 1799154000000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:order:ord-p-larchmont-ifeoma-1",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799154000000,
+  "done_ms": 1799154000000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-greenline-mei:5:in_conversation",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799233200000,
+  "done_ms": 1799233200000,
+  "agent": "conversation"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:status:ord-p-larchmont-ifeoma-1:building",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799240400000,
+  "done_ms": 1799240400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-lumio-akosua:out:3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799308800000,
+  "done_ms": 1799308800000,
+  "agent": "outreach"
+ },
+ {
+  "key": "mail:p-mapleway-chiara:out:3",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799308800000,
+  "done_ms": 1799308800000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-halcyon-ingrid:3:unresponsive",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799395200000,
+  "done_ms": 1799395200000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-larchmont-ifeoma:8:pilot_live",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799456400000,
+  "done_ms": 1799456400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "mail:p-larchmont-ifeoma:status:ord-p-larchmont-ifeoma-1:live",
+  "kind": "send_mail",
+  "status": "done",
+  "created_ms": 1799456400000,
+  "done_ms": 1799456400000,
+  "agent": "pilot-delivery"
+ },
+ {
+  "key": "pipe:p-lumio-akosua:3:unresponsive",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799568000000,
+  "done_ms": 1799568000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "pipe:p-mapleway-chiara:3:unresponsive",
+  "kind": "pipeline_set",
+  "status": "done",
+  "created_ms": 1799568000000,
+  "done_ms": 1799568000000,
+  "agent": "outreach"
+ },
+ {
+  "key": "report:week:2",
+  "kind": "notify_owner",
+  "status": "done",
+  "created_ms": 1799654400000,
+  "done_ms": 1799654400000,
+  "agent": "lead"
+ },
+ {
+  "key": "report:week:3",
+  "kind": "notify_owner",
+  "status": "done",
+  "created_ms": 1800259200000,
+  "done_ms": 1800259200000,
+  "agent": "lead"
+ },
+ {
+  "key": "report:week:4",
+  "kind": "notify_owner",
+  "status": "done",
+  "created_ms": 1800864000000,
+  "done_ms": 1800864000000,
+  "agent": "lead"
+ }
+]

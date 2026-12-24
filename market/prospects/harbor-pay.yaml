@@ -1,0 +1,56 @@
+team: harbor-pay
+company: Harbor Pay
+from_interim_world: false
+people:
+- id: p-harbor-felix
+  team: harbor-pay
+  name: Felix Brandt
+  role: CTO
+  email: felix@harborpay.example
+  company: Harbor Pay
+  decision_maker: true
+  style: evidence first
+  profile: 'Harbor Pay: 26 people, payment reconciliation tool. Public job posts and docs mention Python (FastAPI).
+    Their public tracker shows about 110 open issues.'
+  team_size: 26
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 110 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (FastAPI).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 14,000 a quarter for outside help.
+  script:
+    first: question
+    ask: Has it been run anywhere real? Results?
+    then:
+    - question:what happens if a request is sent twice?
+    - wants_call
+    call:
+      held: true
+      dm_present: Felix Brandt

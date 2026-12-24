@@ -1,0 +1,53 @@
+team: orchard-learning
+company: Orchard Learning
+from_interim_world: false
+people:
+- id: p-orchard-paolo
+  team: orchard-learning
+  name: Paolo Ferri
+  role: Co-founder
+  email: paolo@orchardlearning.example
+  company: Orchard Learning
+  decision_maker: true
+  style: enthusiastic
+  profile: 'Orchard Learning: 12 people, course platform for schools. Public job posts and docs mention Python (Django).
+    Their public tracker shows about 75 open issues.'
+  team_size: 12
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 75 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 5,000 a quarter for outside help.
+  script:
+    first: wants_call
+    ask: Yes, let's talk this week if you can.
+    call:
+      held: true
+      dm_present: Paolo Ferri

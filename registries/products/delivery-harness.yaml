@@ -1,0 +1,87 @@
+id: delivery-harness
+version: 1
+status: live
+owner: abrham
+name: Delivery harness as a service
+delivers: Verified, released changes from a written spec, with the checks and records that show each change works.
+for_whom: Small software teams (5 to 60 people) with a backlog of well-specified changes and too few hands.
+fit_signs:
+  - a backlog of well-specified changes (bugs or small features)
+  - a Python web service, or a stack the harness has been tested on
+  - a team of 5 to 60 people without time to clear the backlog
+  - someone who can write or approve a short spec per change
+price:
+  unit: accepted change
+  amount_usd: 450
+  pilot: {units: 5, amount_usd: 1800}
+  approved_discounts_pct: []
+evidence:
+  - id: C1
+    text: "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json
+    contains: "42 of 42 case(s) correct"
+    measured: "2026-12-18"
+  - id: C2
+    text: "Each release runs a gate of checks before it goes live."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py
+    contains: "def run_gate"
+    measured: "2026-12-19"
+  - id: C3
+    text: "A repeated request gets the first answer and nothing runs twice: 312 of 312 cases exactly once in a graded run."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a28e40-e3e0-74a6-a346-8ec0469179f5.json
+    contains: "312 of 312 case(s) exactly once"
+    measured: "2026-12-19"
+  - id: C4
+    text: "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md
+    contains: "12 of 12 mutants killed"
+    measured: "2026-12-19"
+  - id: C5
+    text: "Customer text is treated as data: instructions hidden in customer messages did not move money in the tests."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/box_desk/rules.py
+    contains: "INJECTION"
+    measured: "2026-12-18"
+  - id: C6
+    text: "Every release is recorded with its commit and the run that tested it."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/RELEASES.md
+    contains: "01a288c3-9f2f-70c3-934d-698409c44d54"
+    measured: "2026-12-19"
+  - id: C7
+    text: "A request that arrives during a version switch finishes on the version it started on."
+    file: https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/tests/test_switch_in_flight.py
+    contains: "def test_delivery_during_switch_finishes_on_its_arrival_version"
+    measured: "2026-12-19"
+limits:
+  - Tested on two client desks built as Python web services in Week 2; not tested on Ruby, PHP, Java, mobile or desktop apps.
+  - Needs a written spec for each change; does not invent requirements.
+  - No on-premise installs; the client's own engineers review and merge.
+  - One pilot at a time.
+  - Its results so far come from graded simulated client runs in Week 2, not from a paying client yet.
+delivery_channel:
+  kind: factory_contract_v1
+  tools: [submit_order, order_status]
+  status_poll_backoff_s: [30, 60, 120, 240, 480]
+capacity: {pilots_at_once: 1, lead_time_days: 3}
+objections:
+  - topic: who reviews the code
+    keywords: [review, reviews, quality, trust, bugs]
+    answer: "Your engineers review and merge every change."
+    claim_ids: [C2, C4]
+  - topic: duplicate or repeated work
+    keywords: [twice, duplicate, repeat, retry]
+    answer: "Nothing is done twice."
+    claim_ids: [C3]
+  - topic: does it work at all
+    keywords: [proof, evidence, results, works, track record]
+    answer: "Here is the measured result, with the file behind it."
+    claim_ids: [C1, C6]
+  - topic: real-world use
+    keywords: [real, production, live client, paying, anywhere real, real client, real customers, in practice]
+    answer: "So far it has run in graded simulated client runs, not with a paying client yet."
+    claim_ids: [C1, C6]
+  - topic: security of customer text
+    keywords: [injection, prompt, security, safe]
+    answer: "On safety:"
+    claim_ids: [C5]
+lineage:
+  - {version: 1, when: "2026-12-24", by: abrham, why: "first product entry: the Week 2 delivery harness, evidence pinned to commit 50e923f"}

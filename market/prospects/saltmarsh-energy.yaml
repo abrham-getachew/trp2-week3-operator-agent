@@ -1,0 +1,50 @@
+team: saltmarsh-energy
+company: Saltmarsh Energy
+from_interim_world: false
+people:
+- id: p-saltmarsh-ruth
+  team: saltmarsh-energy
+  name: Ruth Adeyemi
+  role: Director of Engineering
+  email: ruth@saltmarshenergy.example
+  company: Saltmarsh Energy
+  decision_maker: true
+  style: cautious
+  profile: 'Saltmarsh Energy: 40 people, meter data portal. Public job posts and docs mention Python (FastAPI).
+    Their public tracker shows about 95 open issues.'
+  team_size: 40
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 95 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (FastAPI).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 18,000 a quarter for outside help.
+  script:
+    first: not_now
+    ask: 'Not now: we freeze changes until our audit is done next quarter.'

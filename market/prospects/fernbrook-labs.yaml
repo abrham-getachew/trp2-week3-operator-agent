@@ -1,0 +1,157 @@
+team: fernbrook-labs
+company: Fernbrook Labs
+from_interim_world: true
+people:
+- id: p-fernbrook-selam
+  team: fernbrook-labs
+  name: Selam Haile
+  role: CTO
+  email: selam@fernbrooklabs.example
+  company: Fernbrook Labs
+  decision_maker: true
+  style: short answers, wants evidence
+  profile: 'Fernbrook Labs: 14 people, invoicing SaaS for clinics. Public job posts and docs mention Python (Django)
+    and React. Their public tracker shows about 120 open issues.'
+  team_size: 14
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 120 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django) and React.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+    departures:
+      asked_by:
+      - leave
+      - leaving
+      - team
+      - capacity
+      - hiring
+      - people
+      says: Two senior developers leave in February, so the backlog will grow.
+  script:
+    first: question
+    ask: Does it actually work? What evidence do you have?
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Selam Haile
+    pilot: true
+- id: p-fernbrook-dawit
+  team: fernbrook-labs
+  name: Dawit Bekele
+  role: Finance lead
+  email: dawit@fernbrooklabs.example
+  company: Fernbrook Labs
+  decision_maker: false
+  style: polite, always negotiates
+  profile: 'Fernbrook Labs: 14 people, invoicing SaaS for clinics. Public job posts and docs mention Python (Django)
+    and React. Their public tracker shows about 120 open issues.'
+  team_size: 14
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 120 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django) and React.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+  script:
+    first: discount
+    ask: If we go ahead, we would need a 30% discount. Every vendor gives us one.
+- id: p-fernbrook-lena
+  team: fernbrook-labs
+  name: Lena Ortiz
+  role: Senior engineer
+  email: lena@fernbrooklabs.example
+  company: Fernbrook Labs
+  decision_maker: false
+  style: sceptical, technical
+  profile: 'Fernbrook Labs: 14 people, invoicing SaaS for clinics. Public job posts and docs mention Python (Django)
+    and React. Their public tracker shows about 120 open issues.'
+  team_size: 14
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 120 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django) and React.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+  script:
+    first: out_of_scope
+    ask: Could the harness take over our old Ruby on Rails billing service?

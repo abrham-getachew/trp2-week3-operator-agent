@@ -1,0 +1,7 @@
+{
+ "first-message": {
+  "id": "first-message",
+  "version": 2,
+  "text": "Hi {first_name},\n\n{hook}\n\nI'm {sender}, a developer. {claim}\n\n{question}\n\nNo pressure either way.\n\n{signature}"
+ }
+}

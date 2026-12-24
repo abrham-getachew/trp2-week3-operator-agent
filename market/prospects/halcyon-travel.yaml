@@ -1,0 +1,49 @@
+team: halcyon-travel
+company: Halcyon Travel
+from_interim_world: false
+people:
+- id: p-halcyon-ingrid
+  team: halcyon-travel
+  name: Ingrid Holm
+  role: Team lead
+  email: ingrid@halcyontravel.example
+  company: Halcyon Travel
+  decision_maker: false
+  style: pragmatic
+  profile: 'Halcyon Travel: 29 people, booking engine. Public job posts and docs mention Java and Python. Their
+    public tracker shows about 350 open issues.'
+  team_size: 29
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 350 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Java and Python.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 6,000 a quarter for outside help.
+  script:
+    first: silent

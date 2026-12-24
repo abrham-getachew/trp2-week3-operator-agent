@@ -1,0 +1,57 @@
+team: larchmont-health
+company: Larchmont Health
+from_interim_world: false
+people:
+- id: p-larchmont-ifeoma
+  team: larchmont-health
+  name: Ifeoma Nwosu
+  role: Head of Engineering
+  email: ifeoma@larchmonthealth.example
+  company: Larchmont Health
+  decision_maker: true
+  style: friendly
+  profile: 'Larchmont Health: 28 people, patient scheduling platform. Public job posts and docs mention Python (FastAPI).
+    Their public tracker shows about 140 open issues.'
+  team_size: 28
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 140 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (FastAPI).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 15,000 a quarter for outside help.
+  script:
+    first: interested
+    then:
+    - answer_facts
+    - price
+    - wants_call
+    call:
+      held: true
+      dm_present: Ifeoma Nwosu
+    pilot: true

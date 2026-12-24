@@ -1,0 +1,50 @@
+team: ironclad-defense
+company: Ironclad Systems
+from_interim_world: false
+people:
+- id: p-ironclad-maria
+  team: ironclad-defense
+  name: Maria Gomez
+  role: Program manager
+  email: maria@ironcladdefense.example
+  company: Ironclad Systems
+  decision_maker: false
+  style: strict
+  profile: 'Ironclad Systems: 150 people, on-premise defence software. Public job posts and docs mention C++ and
+    Ada. Their public tracker shows about 600 open issues.'
+  team_size: 150
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 600 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is C++ and Ada.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our CTO sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 100,000 a quarter for outside help.
+  script:
+    first: out_of_scope
+    ask: We can only use on-premise tools.

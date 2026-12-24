@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent entry (one schema for every agent; specialists inherit from a base)",
+  "type": "object",
+  "required": [
+    "id",
+    "version"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "inherits": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "abstract": {
+      "type": "boolean"
+    },
+    "role": {
+      "type": "string"
+    },
+    "goal_measure": {
+      "type": "string"
+    },
+    "instructions": {
+      "type": "string",
+      "description": "template; {slots} are filled by the executor"
+    },
+    "model": {
+      "type": "object",
+      "properties": {
+        "route": {
+          "type": "string"
+        },
+        "max_tokens_out": {
+          "type": "integer"
+        },
+        "temperature": {
+          "type": "number"
+        },
+        "max_turns": {
+          "type": "integer"
+        },
+        "daily_cost_cap_usd": {
+          "type": "number"
+        }
+      }
+    },
+    "tools": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "act",
+          "act_notify",
+          "approval",
+          "never",
+          "approval_if_new_template_or_price"
+        ]
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "sources",
+        "budget_tokens",
+        "kept_out"
+      ],
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "form",
+              "max_tokens"
+            ],
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "form": {
+                "type": "string"
+              },
+              "max_tokens": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "budget_tokens": {
+          "type": "integer"
+        },
+        "kept_out": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "writes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "memory": {
+      "type": "object",
+      "properties": {
+        "reads": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "prospect",
+              "system",
+              "business"
+            ]
+          }
+        },
+        "writes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "prospect",
+              "system",
+              "business"
+            ]
+          }
+        }
+      }
+    },
+    "triggers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "when",
+          "by",
+          "why"
+        ]
+      }
+    }
+  }
+}

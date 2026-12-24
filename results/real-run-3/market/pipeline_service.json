@@ -1,0 +1,814 @@
+{
+ "p-atlas-helena": [
+  {
+   "at": "2026-12-28T08:00:00Z",
+   "stage": "no_fit",
+   "note": "matches 1 fit signs (R10 needs 2): not contacted"
+  }
+ ],
+ "p-brightkey-tomas": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-28T15:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-29T04:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2026-12-30T02:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2026-12-31T14:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2026-12-31T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-cobalt-peter": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-28T16:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-31T23:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (other)"
+  }
+ ],
+ "p-copperfield-samuel": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-28T16:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-29T04:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied"
+  },
+  {
+   "at": "2026-12-29T04:00:00Z",
+   "stage": "handed_to_owner",
+   "note": "owner rule R17: this topic goes to the owner first"
+  },
+  {
+   "at": "2026-12-29T15:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2026-12-30T14:00:00Z (qualified)"
+  },
+  {
+   "at": "2026-12-30T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-duo-noah": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "no_fit",
+   "note": "matches 0 fit signs (R10 needs 2): not contacted"
+  }
+ ],
+ "p-ember-zainab": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-29T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-29T18:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (price-question)"
+  },
+  {
+   "at": "2026-12-30T06:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2026-12-31T16:00:00Z (qualified)"
+  },
+  {
+   "at": "2026-12-31T17:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-fernbrook-selam": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-29T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-29T18:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2026-12-29T23:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2026-12-31T10:00:00Z (qualified)"
+  },
+  {
+   "at": "2026-12-31T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  },
+  {
+   "at": "2027-01-01T10:00:00Z",
+   "stage": "pilot_pending",
+   "note": "pilot waits for the owner's approval"
+  },
+  {
+   "at": "2027-01-01T13:00:00Z",
+   "stage": "pilot_ordered",
+   "note": "pilot order ord-p-fernbrook-selam-1 placed exactly once"
+  },
+  {
+   "at": "2027-01-05T01:00:00Z",
+   "stage": "pilot_live",
+   "note": "pilot ord-p-fernbrook-selam-1 is live"
+  }
+ ],
+ "p-fernbrook-dawit": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-30T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-30T12:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (discount_request)"
+  },
+  {
+   "at": "2026-12-30T12:00:00Z",
+   "stage": "handed_to_owner",
+   "note": "asked for a discount the owner has not approved (R3)"
+  }
+ ],
+ "p-fernbrook-lena": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-31T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-31T15:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (out_of_scope)"
+  },
+  {
+   "at": "2026-12-31T15:00:00Z",
+   "stage": "out_of_scope",
+   "note": "asked for something the product cannot do; told honestly"
+  }
+ ],
+ "p-greenline-mei": [
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-30T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-04T19:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-04T19:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-06T10:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-06T11:00:00Z",
+   "stage": "in_conversation",
+   "note": "call no_show"
+  }
+ ],
+ "p-halcyon-ingrid": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-30T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-08T08:00:00Z",
+   "stage": "unresponsive",
+   "note": "no reply to 3 messages (R2): no more messages"
+  }
+ ],
+ "p-harbor-felix": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-31T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2026-12-31T22:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-01T15:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-04T14:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-04T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-ironclad-maria": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "no_fit",
+   "note": "matches 1 fit signs (R10 needs 2): not contacted"
+  }
+ ],
+ "p-kestrel-nadia": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-31T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-01T01:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-01T13:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-04T10:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-04T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-larchmont-ifeoma": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2026-12-31T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-01T02:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-01T23:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-05T10:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  },
+  {
+   "at": "2027-01-06T10:00:00Z",
+   "stage": "pilot_pending",
+   "note": "pilot waits for the owner's approval"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "stage": "pilot_ordered",
+   "note": "pilot order ord-p-larchmont-ifeoma-1 placed exactly once"
+  },
+  {
+   "at": "2027-01-10T01:00:00Z",
+   "stage": "pilot_live",
+   "note": "pilot ord-p-larchmont-ifeoma-1 is live"
+  }
+ ],
+ "p-lumio-akosua": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-01T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-10T08:00:00Z",
+   "stage": "unresponsive",
+   "note": "no reply to 3 messages (R2): no more messages"
+  }
+ ],
+ "p-mapleway-chiara": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-01T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-10T08:00:00Z",
+   "stage": "unresponsive",
+   "note": "no reply to 3 messages (R2): no more messages"
+  }
+ ],
+ "p-nimbus-kwame": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-01T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-01T13:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-04T03:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-05T14:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-05T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-northwind-owen": [
+  {
+   "at": "2026-12-28T10:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-02T08:00:00Z",
+   "stage": "excluded",
+   "note": "not contacted: owner rule R15: do not contact Northwind Ledger"
+  }
+ ],
+ "p-orchard-paolo": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-02T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-04T16:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-04T16:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-05T16:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-05T17:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-ostara-johan": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-02T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-05T00:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  }
+ ],
+ "p-pinecrest-victor": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-04T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-04T16:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (decline)"
+  },
+  {
+   "at": "2027-01-04T16:00:00Z",
+   "stage": "declined",
+   "note": "they said no: no more messages"
+  }
+ ],
+ "p-pixelnest-ravi": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "no_fit",
+   "note": "matches 0 fit signs (R10 needs 2): not contacted"
+  }
+ ],
+ "p-quarry-marco": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-04T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-14T08:00:00Z",
+   "stage": "unresponsive",
+   "note": "no reply to 3 messages (R2): no more messages"
+  },
+  {
+   "at": "2027-01-14T11:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-14T11:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-15T10:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-15T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-quarry-hana": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-05T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-05T22:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-07T01:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-08T14:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-08T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-quarry-tom": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-06T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-11T20:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-11T20:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-13T10:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-13T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-quillstone-ana": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-04T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-05T02:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-05T02:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-06T14:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-06T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-redwood-diego": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-04T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-05T00:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (not_now)"
+  },
+  {
+   "at": "2027-01-05T00:00:00Z",
+   "stage": "not_now",
+   "note": "not now: no follow-ups"
+  }
+ ],
+ "p-riverbend-grace": [
+  {
+   "at": "2026-12-28T11:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-05T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-05T21:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-05T21:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-07T10:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-07T11:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-saltmarsh-ruth": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-05T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-06T00:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (not_now)"
+  },
+  {
+   "at": "2027-01-06T00:00:00Z",
+   "stage": "not_now",
+   "note": "not now: no follow-ups"
+  }
+ ],
+ "p-silverleaf-hassan": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-05T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-06T01:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-06T08:00:00Z",
+   "stage": "declined",
+   "note": "they said no: no more messages"
+  }
+ ],
+ "p-swiftcart-elif": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 2 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-06T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-06T22:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (out_of_scope)"
+  },
+  {
+   "at": "2027-01-06T22:00:00Z",
+   "stage": "out_of_scope",
+   "note": "asked for something the product cannot do; told honestly"
+  }
+ ],
+ "p-tidewater-amina": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-06T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (wants_call)"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-07T14:00:00Z (qualified)"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-tidewater-pieter": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-07T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-07T12:00:00Z",
+   "stage": "opted_out",
+   "note": "asked to be left alone (R1)"
+  }
+ ],
+ "p-tidewater-grace": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-08T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-11T02:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  },
+  {
+   "at": "2027-01-11T15:00:00Z",
+   "stage": "call_booked",
+   "note": "call booked for 2027-01-12T14:00:00Z (not qualified yet)"
+  },
+  {
+   "at": "2027-01-12T15:00:00Z",
+   "stage": "call_held",
+   "note": "call held. Good call; they want to think about a pilot."
+  }
+ ],
+ "p-tundra-lars": [
+  {
+   "at": "2026-12-28T12:00:00Z",
+   "stage": "fit",
+   "note": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+  },
+  {
+   "at": "2027-01-07T08:00:00Z",
+   "stage": "contacted",
+   "note": "first message sent"
+  },
+  {
+   "at": "2027-01-08T03:00:00Z",
+   "stage": "in_conversation",
+   "note": "they replied (question)"
+  }
+ ]
+}

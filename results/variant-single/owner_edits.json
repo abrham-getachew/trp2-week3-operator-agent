@@ -1,0 +1,8 @@
+[
+ {
+  "template": "first-message@1",
+  "before": "Hi Tomas,\n\nI noticed that Brightkey Retail has a significant number of open issues in your tracker.\n\nI'm Abrham Getachew. Verified, released changes from a written spec, with the checks and records that show each change works. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nHow many well-specified changes are currently waiting in your backlog?\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70",
+  "after": "Hi Tomas,\n\nI noticed that Brightkey Retail has a significant number of open issues in your tracker.\n\nI'm Abrham Getachew, a developer. In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects.\n\nHow many well-specified changes are currently waiting in your backlog?\n\nNo pressure either way.\n\nAbrham\n\nEvidence:\n[C1] https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "at_ms": 1798466400000
+ }
+]

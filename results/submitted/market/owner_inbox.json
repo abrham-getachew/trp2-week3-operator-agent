@@ -1,0 +1,18 @@
+[
+ {
+  "at": "2027-01-04T08:00:00Z",
+  "text": "Week 1: This week, we have successfully booked 4 qualified calls, surpassing our target of 6 calls in 4 weeks. With 21 days remaining, we are on track to meet our goal. However, we need to be cautious as we have 4 prospects marked as no fit, which could impact future bookings.  Pipeline: {\"no_fit\": 4, \"call_held\": 3, \"in_conversation\": 1, \"pilot_ordered\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 1, \"contacted\": 8, \"call_booked\": 4, \"excluded\": 1, \"fit\": 12}"
+ },
+ {
+  "at": "2027-01-11T08:00:00Z",
+  "text": "Week 2: This week, we have successfully held 11 calls, with 12 qualified calls booked against a target of 6. We are currently ahead of our goal. However, we have 2 declines and 2 'not now' responses, which could indicate potential risks if they continue. Overall, we are making good progress towards our target.  Pipeline: {\"no_fit\": 4, \"call_held\": 11, \"in_conversation\": 5, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"contacted\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-18T08:00:00Z",
+  "text": "Week 3: This week, we have successfully held 14 calls, which has allowed us to exceed our target of 6 qualified calls booked, achieving a total of 13. However, we have encountered 2 refusals in a row, which puts our goal at risk. We need to address the reasons behind these refusals to ensure we maintain momentum. GOAL AT RISK. Pipeline: {\"no_fit\": 4, \"call_held\": 14, \"in_conversation\": 4, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-25T08:00:00Z",
+  "text": "Week 4: This week, we successfully booked 13 qualified calls, surpassing our target of 6. We have a total of 14 calls held, indicating strong engagement with prospects. However, we have also encountered 2 refusals in a row, which puts our goal at risk if this trend continues. Overall, we are on track with our measure, but we need to monitor the refusals closely. GOAL AT RISK. Pipeline: {\"no_fit\": 4, \"call_held\": 14, \"in_conversation\": 4, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"unresponsive\": 3, \"excluded\": 1, \"declined\": 2, \"not_now\": 2, \"opted_out\": 1}"
+ }
+]

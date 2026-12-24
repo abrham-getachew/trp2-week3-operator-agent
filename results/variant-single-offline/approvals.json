@@ -1,0 +1,167 @@
+[
+ {
+  "id": "apv:mail:p-atlas-helena:out:1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798448400000,
+  "decided_ms": 1798459200000,
+  "note": "Fine, but drop the product line and say there is no pressure.",
+  "prospect": "p-atlas-helena",
+  "template": "first-message@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-ember-zainab:re:m-in-p-ember-zainab-1",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1798498800000,
+  "decided_ms": 1798509600000,
+  "note": "",
+  "prospect": "p-ember-zainab",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798498800000,
+  "decided_ms": 1798509600000,
+  "note": "",
+  "prospect": "p-fernbrook-selam",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798506000000,
+  "decided_ms": 1798516800000,
+  "note": "",
+  "prospect": "p-copperfield-samuel",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798509600000,
+  "decided_ms": 1798520400000,
+  "note": "",
+  "prospect": "p-brightkey-tomas",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1798592400000,
+  "decided_ms": 1798603200000,
+  "note": "",
+  "prospect": "p-kestrel-nadia",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1798660800000,
+  "decided_ms": 1798671600000,
+  "note": "",
+  "prospect": "p-larchmont-ifeoma",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:order:ord-p-fernbrook-selam-1",
+  "kind": "pilot",
+  "status": "approved",
+  "requested_ms": 1798711200000,
+  "decided_ms": 1798722000000,
+  "note": "Go ahead.",
+  "prospect": "p-fernbrook-selam",
+  "template": null,
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-cobalt-peter:out:2",
+  "kind": "template",
+  "status": "approved",
+  "requested_ms": 1798722000000,
+  "decided_ms": 1798732800000,
+  "note": "",
+  "prospect": "p-cobalt-peter",
+  "template": "follow-up@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:order:ord-p-larchmont-ifeoma-1",
+  "kind": "pilot",
+  "status": "refused",
+  "requested_ms": 1798898400000,
+  "decided_ms": 1798909200000,
+  "note": "One pilot at a time: ask them to wait until the first one is live.",
+  "prospect": "p-larchmont-ifeoma",
+  "template": null,
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ },
+ {
+  "id": "apv:mail:p-greenline-mei:re:m-in-p-greenline-mei-2",
+  "kind": "price",
+  "status": "approved",
+  "requested_ms": 1799042400000,
+  "decided_ms": 1799053200000,
+  "note": "",
+  "prospect": "p-greenline-mei",
+  "template": "reply@1",
+  "versions": {
+   "owner": 6,
+   "product:backlog-triage": 1,
+   "product:delivery-harness": 1
+  }
+ }
+]

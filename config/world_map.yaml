@@ -1,0 +1,5 @@
+# Pin a Sim Hours world tool to an operation by hand, when the automatic choice (by name) is wrong.
+# Leave empty to use the automatic mapping; data/world_map.json shows what was chosen in each session.
+# Example:
+# send_mail: {tool: mail_send, args: {to: recipient, body: text}}
+# request_approval: approvals_request

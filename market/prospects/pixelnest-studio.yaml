@@ -1,0 +1,50 @@
+team: pixelnest-studio
+company: Pixelnest Studio
+from_interim_world: false
+people:
+- id: p-pixelnest-ravi
+  team: pixelnest-studio
+  name: Ravi Patel
+  role: Founder
+  email: ravi@pixelneststudio.example
+  company: Pixelnest Studio
+  decision_maker: true
+  style: creative
+  profile: 'Pixelnest Studio: 6 people, design agency (no product). Public job posts and docs mention none (client
+    websites). Small public tracker.'
+  team_size: 6
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 0 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is none (client websites).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 1,000 a quarter for outside help.
+  script:
+    first: decline
+    ask: We don't have a product, sorry.

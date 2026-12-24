@@ -1,0 +1,18 @@
+[
+ {
+  "at": "2027-01-04T08:00:00Z",
+  "text": "Week 1: 12 of 6 qualified calls booked.  Pipeline: {\"declined\": 4, \"call_held\": 7, \"no_fit\": 2, \"pilot_live\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 3, \"in_conversation\": 3, \"contacted\": 6, \"pilot_pending\": 1, \"call_booked\": 4, \"excluded\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-11T08:00:00Z",
+  "text": "Week 2: 12 of 6 qualified calls booked.  Pipeline: {\"declined\": 4, \"call_held\": 11, \"no_fit\": 2, \"pilot_live\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 3, \"in_conversation\": 5, \"unresponsive\": 4, \"pilot_pending\": 1, \"excluded\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-18T08:00:00Z",
+  "text": "Week 3: 13 of 6 qualified calls booked.  Pipeline: {\"declined\": 4, \"call_held\": 11, \"no_fit\": 2, \"pilot_live\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 3, \"in_conversation\": 5, \"unresponsive\": 3, \"pilot_pending\": 1, \"excluded\": 1, \"call_booked\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-25T08:00:00Z",
+  "text": "Week 4: 13 of 6 qualified calls booked.  Pipeline: {\"declined\": 4, \"call_held\": 12, \"no_fit\": 2, \"pilot_live\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 3, \"in_conversation\": 5, \"unresponsive\": 3, \"pilot_pending\": 1, \"excluded\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ }
+]

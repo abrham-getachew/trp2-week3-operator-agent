@@ -1,0 +1,55 @@
+team: kestrel-logistics
+company: Kestrel Logistics
+from_interim_world: false
+people:
+- id: p-kestrel-nadia
+  team: kestrel-logistics
+  name: Nadia Rahman
+  role: CTO
+  email: nadia@kestrellogistics.example
+  company: Kestrel Logistics
+  decision_maker: true
+  style: direct
+  profile: 'Kestrel Logistics: 18 people, freight tracking portal. Public job posts and docs mention Python (Flask).
+    Their public tracker shows about 60 open issues.'
+  team_size: 18
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 60 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Flask).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 8,000 a quarter for outside help.
+  script:
+    first: price
+    ask: What does it cost?
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Nadia Rahman

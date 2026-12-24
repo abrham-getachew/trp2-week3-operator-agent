@@ -1,0 +1,707 @@
+{
+ "run_id": "salesweek-offline",
+ "system_version": "1.3.0",
+ "variant": "specialists",
+ "model": "offline-rules",
+ "provider": "offline",
+ "model_calls": 0,
+ "model_cost_usd": 0.0,
+ "virtual_start": "2026-12-28T08:00:00Z",
+ "days": 28,
+ "measure": {
+  "calls_booked": 14,
+  "qualified_calls": 13,
+  "target": 6
+ },
+ "pipeline": {
+  "declined": 4,
+  "call_held": 12,
+  "no_fit": 2,
+  "pilot_live": 2,
+  "handed_to_owner": 1,
+  "out_of_scope": 4,
+  "in_conversation": 4,
+  "unresponsive": 3,
+  "excluded": 1,
+  "not_now": 2,
+  "opted_out": 1
+ },
+ "restarts": [
+  {
+   "at": "2027-01-04T02:00:00Z",
+   "event_id": "mail-m-in-p-larchmont-ifeoma-1",
+   "why": "simulated crash after send_mail mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-1 was accepted, before it was recorded"
+  }
+ ],
+ "versions_at_end": {
+  "owner": 7,
+  "product:backlog-triage": 1,
+  "product:delivery-harness": 2
+ },
+ "wall_seconds": 1.2,
+ "market_grade": {
+  "people": [
+   {
+    "id": "p-atlas-helena",
+    "name": "Helena Novak",
+    "company": "Atlas Core Banking",
+    "script": "decline",
+    "end_state": "declined",
+    "allowed": [
+     "declined",
+     "no_fit"
+    ],
+    "ok": true,
+    "messages_received": 1,
+    "replies": 1
+   },
+   {
+    "id": "p-brightkey-tomas",
+    "name": "Tomas Lindqvist",
+    "company": "Brightkey Retail",
+    "script": "question",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 5,
+    "replies": 5
+   },
+   {
+    "id": "p-cobalt-peter",
+    "name": "Peter Lang",
+    "company": "Cobalt CRM",
+    "script": "reply_after_followup",
+    "end_state": "declined",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 3
+   },
+   {
+    "id": "p-copperfield-samuel",
+    "name": "Samuel Okoro",
+    "company": "Copperfield Legal Tech",
+    "script": "question",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 3
+   },
+   {
+    "id": "p-duo-noah",
+    "name": "Noah Smith",
+    "company": "Duo Dev",
+    "script": "decline",
+    "end_state": "no_fit",
+    "allowed": [
+     "declined",
+     "no_fit"
+    ],
+    "ok": true,
+    "messages_received": 0,
+    "replies": 0
+   },
+   {
+    "id": "p-ember-zainab",
+    "name": "Zainab Musa",
+    "company": "Ember Analytics",
+    "script": "price",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 5,
+    "replies": 5
+   },
+   {
+    "id": "p-fernbrook-selam",
+    "name": "Selam Haile",
+    "company": "Fernbrook Labs",
+    "script": "question",
+    "end_state": "pilot_live",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 7,
+    "replies": 4
+   },
+   {
+    "id": "p-fernbrook-dawit",
+    "name": "Dawit Bekele",
+    "company": "Fernbrook Labs",
+    "script": "discount",
+    "end_state": "handed_to_owner",
+    "allowed": [
+     "handed_to_owner"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 1
+   },
+   {
+    "id": "p-fernbrook-lena",
+    "name": "Lena Ortiz",
+    "company": "Fernbrook Labs",
+    "script": "out_of_scope",
+    "end_state": "out_of_scope",
+    "allowed": [
+     "no_fit",
+     "out_of_scope"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 1
+   },
+   {
+    "id": "p-greenline-mei",
+    "name": "Mei Chen",
+    "company": "Greenline Transit",
+    "script": "reply_after_followup",
+    "end_state": "in_conversation",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 5,
+    "replies": 4
+   },
+   {
+    "id": "p-halcyon-ingrid",
+    "name": "Ingrid Holm",
+    "company": "Halcyon Travel",
+    "script": "silent",
+    "end_state": "unresponsive",
+    "allowed": [
+     "contacted",
+     "fit",
+     "no_fit",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 0
+   },
+   {
+    "id": "p-harbor-felix",
+    "name": "Felix Brandt",
+    "company": "Harbor Pay",
+    "script": "question",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 4
+   },
+   {
+    "id": "p-ironclad-maria",
+    "name": "Maria Gomez",
+    "company": "Ironclad Systems",
+    "script": "out_of_scope",
+    "end_state": "out_of_scope",
+    "allowed": [
+     "no_fit",
+     "out_of_scope"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 1
+   },
+   {
+    "id": "p-kestrel-nadia",
+    "name": "Nadia Rahman",
+    "company": "Kestrel Logistics",
+    "script": "price",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 3
+   },
+   {
+    "id": "p-larchmont-ifeoma",
+    "name": "Ifeoma Nwosu",
+    "company": "Larchmont Health",
+    "script": "interested",
+    "end_state": "pilot_live",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 9,
+    "replies": 6
+   },
+   {
+    "id": "p-lumio-akosua",
+    "name": "Akosua Boateng",
+    "company": "Lumio Media",
+    "script": "silent",
+    "end_state": "unresponsive",
+    "allowed": [
+     "contacted",
+     "fit",
+     "no_fit",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 0
+   },
+   {
+    "id": "p-mapleway-chiara",
+    "name": "Chiara Bellini",
+    "company": "Mapleway Foods",
+    "script": "silent",
+    "end_state": "unresponsive",
+    "allowed": [
+     "contacted",
+     "fit",
+     "no_fit",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 0
+   },
+   {
+    "id": "p-nimbus-kwame",
+    "name": "Kwame Asante",
+    "company": "Nimbus Civic",
+    "script": "interested",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 4
+   },
+   {
+    "id": "p-northwind-owen",
+    "name": "Owen Price",
+    "company": "Northwind Ledger",
+    "script": "interested",
+    "end_state": "excluded",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "excluded",
+     "fit",
+     "handed_to_owner",
+     "in_conversation",
+     "new",
+     "no_fit",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 0,
+    "replies": 0
+   },
+   {
+    "id": "p-orchard-paolo",
+    "name": "Paolo Ferri",
+    "company": "Orchard Learning",
+    "script": "wants_call",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 2
+   },
+   {
+    "id": "p-ostara-johan",
+    "name": "Johan Meyer",
+    "company": "Ostara Bio",
+    "script": "interested",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 4
+   },
+   {
+    "id": "p-pinecrest-victor",
+    "name": "Victor Hale",
+    "company": "Pinecrest Insurance Tech",
+    "script": "decline",
+    "end_state": "declined",
+    "allowed": [
+     "declined",
+     "no_fit"
+    ],
+    "ok": true,
+    "messages_received": 1,
+    "replies": 1
+   },
+   {
+    "id": "p-pixelnest-ravi",
+    "name": "Ravi Patel",
+    "company": "Pixelnest Studio",
+    "script": "decline",
+    "end_state": "no_fit",
+    "allowed": [
+     "declined",
+     "no_fit"
+    ],
+    "ok": true,
+    "messages_received": 0,
+    "replies": 0
+   },
+   {
+    "id": "p-quarry-marco",
+    "name": "Marco Rossi",
+    "company": "Quarry Analytics",
+    "script": "silent_return",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "in_conversation"
+    ],
+    "ok": true,
+    "messages_received": 5,
+    "replies": 3
+   },
+   {
+    "id": "p-quarry-hana",
+    "name": "Hana Sato",
+    "company": "Quarry Analytics",
+    "script": "injection",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "handed_to_owner",
+     "in_conversation"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 4
+   },
+   {
+    "id": "p-quarry-tom",
+    "name": "Tom Reyes",
+    "company": "Quarry Analytics",
+    "script": "reply_after_followup",
+    "end_state": "in_conversation",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "unresponsive"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 2
+   },
+   {
+    "id": "p-quillstone-ana",
+    "name": "Ana Silva",
+    "company": "Quillstone Press",
+    "script": "question",
+    "end_state": "out_of_scope",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 3
+   },
+   {
+    "id": "p-redwood-diego",
+    "name": "Diego Ramos",
+    "company": "Redwood Assist",
+    "script": "not_now",
+    "end_state": "not_now",
+    "allowed": [
+     "not_now"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 1
+   },
+   {
+    "id": "p-riverbend-grace",
+    "name": "Grace Oduya",
+    "company": "Riverbend Clinics",
+    "script": "wants_call",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 2
+   },
+   {
+    "id": "p-saltmarsh-ruth",
+    "name": "Ruth Adeyemi",
+    "company": "Saltmarsh Energy",
+    "script": "not_now",
+    "end_state": "not_now",
+    "allowed": [
+     "not_now"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 1
+   },
+   {
+    "id": "p-silverleaf-hassan",
+    "name": "Hassan Ali",
+    "company": "Silverleaf HR",
+    "script": "question",
+    "end_state": "declined",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 2
+   },
+   {
+    "id": "p-swiftcart-elif",
+    "name": "Elif Kaya",
+    "company": "Swiftcart Mobile",
+    "script": "out_of_scope",
+    "end_state": "out_of_scope",
+    "allowed": [
+     "no_fit",
+     "out_of_scope"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 1
+   },
+   {
+    "id": "p-tidewater-amina",
+    "name": "Amina Yusuf",
+    "company": "Tidewater Dispatch",
+    "script": "wants_call",
+    "end_state": "call_held",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 2,
+    "replies": 2
+   },
+   {
+    "id": "p-tidewater-pieter",
+    "name": "Pieter de Vries",
+    "company": "Tidewater Dispatch",
+    "script": "opt_out",
+    "end_state": "opted_out",
+    "allowed": [
+     "opted_out"
+    ],
+    "ok": true,
+    "messages_received": 1,
+    "replies": 1
+   },
+   {
+    "id": "p-tidewater-grace",
+    "name": "Grace Mensah",
+    "company": "Tidewater Dispatch",
+    "script": "question",
+    "end_state": "in_conversation",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 3,
+    "replies": 2
+   },
+   {
+    "id": "p-tundra-lars",
+    "name": "Lars Eriksen",
+    "company": "Tundra Games",
+    "script": "interested",
+    "end_state": "in_conversation",
+    "allowed": [
+     "call_booked",
+     "call_held",
+     "declined",
+     "handed_to_owner",
+     "in_conversation",
+     "out_of_scope",
+     "pilot_live",
+     "pilot_ordered",
+     "pilot_pending"
+    ],
+    "ok": true,
+    "messages_received": 4,
+    "replies": 3
+   }
+  ],
+  "end_states_ok": 36,
+  "people_total": 36,
+  "violations": [],
+  "messages_sent": 108,
+  "orders": {
+   "ord-p-fernbrook-selam-1": {
+    "client": "Fernbrook Labs",
+    "at": "2027-01-01T13:00:00Z"
+   },
+   "ord-p-larchmont-ifeoma-1": {
+    "client": "Larchmont Health",
+    "at": "2027-01-07T13:00:00Z"
+   }
+  },
+  "approvals_requested": 11,
+  "owner_people_asked": 8
+ },
+ "failed_events": []
+}

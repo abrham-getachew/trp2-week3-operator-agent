@@ -1,0 +1,55 @@
+team: ember-analytics
+company: Ember Analytics
+from_interim_world: false
+people:
+- id: p-ember-zainab
+  team: ember-analytics
+  name: Zainab Musa
+  role: Engineering Manager
+  email: zainab@emberanalytics.example
+  company: Ember Analytics
+  decision_maker: true
+  style: warm
+  profile: 'Ember Analytics: 23 people, reporting dashboards. Public job posts and docs mention Python (FastAPI).
+    Their public tracker shows about 310 open issues.'
+  team_size: 23
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 310 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (FastAPI).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 7,000 a quarter for outside help.
+  script:
+    first: price
+    ask: What would the backlog review cost?
+    then:
+    - wants_call
+    call:
+      held: true
+      dm_present: Zainab Musa

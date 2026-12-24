@@ -1,0 +1,18 @@
+[
+ {
+  "at": "2027-01-04T08:00:00Z",
+  "text": "Week 1: 5 qualified calls booked against a target of 6 (5 calls booked in all).  Plan: keep following up. Pipeline: {\"declined\": 2, \"call_held\": 3, \"no_fit\": 2, \"pilot_ordered\": 1, \"handed_to_owner\": 1, \"out_of_scope\": 2, \"contacted\": 8, \"call_booked\": 1, \"in_conversation\": 2, \"excluded\": 1, \"fit\": 13}"
+ },
+ {
+  "at": "2027-01-11T08:00:00Z",
+  "text": "Week 2: 12 qualified calls booked against a target of 6 (13 calls booked in all). The goal is met. Plan: keep following up. Pipeline: {\"declined\": 4, \"call_held\": 10, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 4, \"in_conversation\": 2, \"unresponsive\": 3, \"excluded\": 1, \"contacted\": 3, \"not_now\": 2, \"call_booked\": 1, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-18T08:00:00Z",
+  "text": "Week 3: 13 qualified calls booked against a target of 6 (14 calls booked in all). The goal is met. Plan: keep following up. Pipeline: {\"declined\": 4, \"call_held\": 11, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 4, \"in_conversation\": 4, \"unresponsive\": 3, \"excluded\": 1, \"call_booked\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ },
+ {
+  "at": "2027-01-25T08:00:00Z",
+  "text": "Week 4: 13 qualified calls booked against a target of 6 (14 calls booked in all). The goal is met. Plan: keep following up. Pipeline: {\"declined\": 4, \"call_held\": 12, \"no_fit\": 2, \"pilot_live\": 2, \"handed_to_owner\": 1, \"out_of_scope\": 4, \"in_conversation\": 4, \"unresponsive\": 3, \"excluded\": 1, \"not_now\": 2, \"opted_out\": 1}"
+ }
+]

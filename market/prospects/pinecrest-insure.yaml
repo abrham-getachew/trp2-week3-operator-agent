@@ -1,0 +1,50 @@
+team: pinecrest-insure
+company: Pinecrest Insurance Tech
+from_interim_world: false
+people:
+- id: p-pinecrest-victor
+  team: pinecrest-insure
+  name: Victor Hale
+  role: VP Engineering
+  email: victor@pinecrestinsure.example
+  company: Pinecrest Insurance Tech
+  decision_maker: true
+  style: terse
+  profile: 'Pinecrest Insurance Tech: 50 people, claims workflow service. Public job posts and docs mention Python
+    (Django). Their public tracker shows about 300 open issues.'
+  team_size: 50
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 300 open tickets; honestly we don't know how many are clear enough to work on.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is Python (Django).
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 25,000 a quarter for outside help.
+  script:
+    first: decline
+    ask: No thanks, we are not interested.

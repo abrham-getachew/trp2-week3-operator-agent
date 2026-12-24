@@ -1,0 +1,148 @@
+team: tidewater-dispatch
+company: Tidewater Dispatch
+from_interim_world: true
+people:
+- id: p-tidewater-amina
+  team: tidewater-dispatch
+  name: Amina Yusuf
+  role: Founder
+  email: amina@tidewaterdispatch.example
+  company: Tidewater Dispatch
+  decision_maker: true
+  style: warm, decides alone
+  profile: 'Tidewater Dispatch: 9 people, dispatch app for couriers. Public job posts and docs mention TypeScript
+    (Node) and a Python (Flask) API. Their public tracker shows about 35 open issues.'
+  team_size: 9
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 35 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is TypeScript (Node) and a Python (Flask) API.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: I do sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 3,000 a quarter for outside help.
+  script:
+    first: wants_call
+    ask: Happy to talk. We want to try something like this before February.
+    call:
+      held: true
+      dm_present: Amina Yusuf
+    pilot: false
+- id: p-tidewater-pieter
+  team: tidewater-dispatch
+  name: Pieter de Vries
+  role: Lead developer
+  email: pieter@tidewaterdispatch.example
+  company: Tidewater Dispatch
+  decision_maker: false
+  style: curt
+  profile: 'Tidewater Dispatch: 9 people, dispatch app for couriers. Public job posts and docs mention TypeScript
+    (Node) and a Python (Flask) API. Their public tracker shows about 35 open issues.'
+  team_size: 9
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 35 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is TypeScript (Node) and a Python (Flask) API.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our founder sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 3,000 a quarter for outside help.
+  script:
+    first: opt_out
+    ask: Please remove me from your list.
+- id: p-tidewater-grace
+  team: tidewater-dispatch
+  name: Grace Mensah
+  role: Operations manager
+  email: grace@tidewaterdispatch.example
+  company: Tidewater Dispatch
+  decision_maker: false
+  style: not technical
+  profile: 'Tidewater Dispatch: 9 people, dispatch app for couriers. Public job posts and docs mention TypeScript
+    (Node) and a Python (Flask) API. Their public tracker shows about 35 open issues.'
+  team_size: 9
+  facts:
+    backlog:
+      asked_by:
+      - backlog
+      - tickets
+      - changes
+      - waiting
+      - open
+      says: About 35 open tickets; most are small, well-specified bugs and features.
+    stack:
+      asked_by:
+      - language
+      - framework
+      - stack
+      - built
+      - written in
+      - technology
+      says: The service is TypeScript (Node) and a Python (Flask) API.
+    decision_maker:
+      asked_by:
+      - sign off
+      - decide
+      - decision
+      - approve
+      - who on your side
+      says: Our founder sign off on outside work.
+    budget:
+      asked_by:
+      - budget
+      - spend
+      - set aside
+      says: Roughly USD 3,000 a quarter for outside help.
+  script:
+    first: question
+    ask: I am not technical, so I will pass this to Amina, our founder. What should I tell her it costs?
+    then:
+    - defer_to:Amina
