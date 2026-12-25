@@ -65,9 +65,12 @@ def _first(d, *keys, default=None):
 
 async def run_relay(tools: dict, health_tool: str = "describe") -> None:
     key = os.getenv("SIMHOURS_RELAY_KEY") or os.environ["RELAY_KEY"]
-    relay = World(RELAY_URL, key)
-    state = {"answered": {}, "inflight": {}, "first": True}
-    await asyncio.gather(*(_poller(i, relay, tools, health_tool, state) for i in range(POLLERS)))
+    # one connection per poller and one for acks and replies: a failed call closes only its own connection,
+    # so it cannot take down another poller's call that has just pulled an item (graded final 1: items came
+    # back with delivery 2-4, so earlier copies had been lost on our side)
+    pollers = [World(RELAY_URL, key) for _ in range(POLLERS)]
+    state = {"answered": {}, "inflight": {}, "first": True, "reply": World(RELAY_URL, key)}
+    await asyncio.gather(*(_poller(i, pollers[i], tools, health_tool, state) for i in range(POLLERS)))
 
 
 async def _poller(n: int, relay: World, tools: dict, health_tool: str, state: dict) -> None:
@@ -87,7 +90,7 @@ async def _poller(n: int, relay: World, tools: dict, health_tool: str, state: di
         item = res.get("item") if isinstance(res, dict) and "item" in res else res
         if not isinstance(item, dict) or not item:
             continue
-        t = asyncio.create_task(_handle(relay, tools, health_tool, item, state))
+        t = asyncio.create_task(_handle(state.get("reply") or relay, tools, health_tool, item, state))
         running.add(t)
         t.add_done_callback(running.discard)
 
@@ -123,6 +126,12 @@ async def _handle(relay: World, tools: dict, health_tool: str, item: dict, state
             out = await call_tool(tools, health_tool, {})
         elif kind in ("probe", "ping"):
             out = {"ok": True}
+        elif kind == "webhook" and "deliver" in tools and not _first(src, "tool", "name", "method"):
+            body = item.get("body") if isinstance(item.get("body"), dict) else {}
+            data = body.get("data") if isinstance(body.get("data"), dict) else body
+            etype = str(item.get("type") or body.get("type") or "webhook")
+            out = await call_tool(tools, "deliver", {"kind": etype, "event_id": wid or mid, "payload": data,
+                                                     "virtual_now": None, "_webhook_id": wid})
         else:
             tool = _first(src, "tool", "name", "method")
             args = _first(src, "arguments", "args", "input", "params", default={}) or {}

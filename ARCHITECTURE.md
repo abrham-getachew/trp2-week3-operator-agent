@@ -71,3 +71,8 @@ action run.
 * the second product, `backlog-triage`, came with no code;
 * the owner's mid-week price change and the rules found by asking are new versions of their entries;
 * a record that fails its schema never loads.
+
+**A market it has not seen.** In the Sim Hours market, `market/` swaps in agents built for that market's tools on
+the same executor, inbox, effects log, policy check and traces. Its first questions go to the owner's people inside
+`start_session`, the world's events are answered before the agent's own queued work, and an order that an owner rule
+keeps for the owner waits for the approval record, not the webhook.

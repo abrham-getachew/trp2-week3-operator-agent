@@ -9,6 +9,8 @@ file pinned in my Week 2 repository, and every step is traced.
 The same agents run in two markets:
 * **my simulated market** (`market/`: 30 teams, 36 people, the owner's script), with `run_week.py`;
 * **the Sim Hours market world** (the Week 3 final run), behind the operator contract front door, with `operator_agent.py`.
+  When the world has the market's tools, a market mode (`src/opagent/market/`) takes the place of the agents'
+  handlers on the same executor, inbox, effects log, policy check and traces. System version: 1.5.3.
 
 What the system did in its sales week: **[RESULTS.md](RESULTS.md)**. What I claim about it, and the known gaps:
 **[CLAIMS.md](CLAIMS.md)**.
@@ -32,6 +34,7 @@ copy .env.example .env            then put your OpenRouter key in .env (never co
 | `python tools/check_evidence.py` | Checks that every claim's evidence file, at its pinned commit, contains the claimed text. |
 | `python tools/stress_model.py 1` | The sales week with a model that writes bad drafts on purpose. It must end with no rule break. |
 | `python operator_agent.py` | The Sim Hours front door over the relay (needs `SIMHOURS_RELAY_KEY` in `.env`). |
+| `python tests/run_fake_market.py` | The market mode end to end against a local fake of the Sim Hours market (`tests/fake_market.py`, start it first on port 8766): duplicates, opt-outs, an unsupported ask, an owner change, a start-week blackout, a small-company approval. |
 | `python tools/make_market.py` | Writes `market/prospects/*.yaml` from the interim world's market and 27 more teams. |
 
 ## What is where
@@ -45,6 +48,8 @@ copy .env.example .env            then put your OpenRouter key in .env (never co
 | `src/opagent/policy.py`, `claims.py`, `guards.py` | Policy tiers, evidence-backed claims, opt-out and injection guards |
 | `src/opagent/memory.py`, `store.py`, `context.py` | Three-scope memory (replace, forget, compaction), the SQLite checkpoint, context recipes with budgets |
 | `src/opagent/market_sim.py` | The simulated market and its services, and its own grade of the run |
+| `src/opagent/market/` | Market mode for the Sim Hours market: the world's services (`world.py`), the policy check (`policy.py`), the agents (`agents.py`), text checks (`text.py`) |
+| `traces/simhours/` | Every step of each Sim Hours practice and graded run, one file per run id |
 | `src/opagent/frontdoor/` | The Sim Hours side: operator contract tools, relay, world client, brief-to-registry, world adapter |
 | `market/` | The simulated prospects (`prospects/`) and the owner's script (`owner_script.yaml`) |
 | `traces/`, `memory/`, `results/` | The submitted sales week: every step, memory at the end of each week, the services' records |

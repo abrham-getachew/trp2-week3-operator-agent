@@ -144,3 +144,19 @@ them (the `keep_commitment` step in the traces).
 * Raw evidence files. A claim is one sentence by id, and its file is attached to the message, not read by the model.
 * Secrets and keys. They are never in a context, and they are masked in every record (`frontdoor/relay.py: mask`).
 * The owner's private notes and the full pipeline. The lead sees counts, not message bodies.
+
+## In the Sim Hours market (market mode)
+
+The same rules hold, with the world's services as the sources:
+
+| what | source | form | kept out |
+|---|---|---|---|
+| the offer, prices, goal | the owner's brief page, re-read after every owner change | parsed into the product entries (`mk:products`); one price in force per product | old prices after a change |
+| the evidence | the evidence catalogue page | ids and their exact lines; replies quote only these lines | any capability the catalogue lists as not held |
+| the owner's hidden rules | answers of the owner's people (Ops and Finance asked first, inside `start_session`) | typed rules: blocked and allowed start weeks, size limits, discount approvals; others kept as notes | a rule a model proposed that does not match the answer's words (dropped and traced) |
+| a prospect's email | the event payload | cleaned of instruction-like text, then classified; the model sees it as quoted data | the injected instruction (refused, traced) |
+| who a person is | the world's directory and CRM lead | name, title, company size, stage, what they wrote | other people's emails |
+| approvals | the approval record (`teamchat_get_approval`) | status and note; a webhook only says something changed | a webhook that disagrees with the record |
+
+Each email is written from facts decided in code (price in force, booked slot, evidence lines); the model only words
+the answer around them, and its text is checked against the price in force and the evidence before it goes out.

@@ -125,3 +125,30 @@ must never decide that a team does not fit.
 | what happened | eval case | fix in 1.3.0 |
 |---|---|---|
 | A research step stopped by the spending cap scored the team "no fit" | E-CAP-NOT-NO-FIT | When the day's budget is spent, research waits for the next day (`agents.py: on_research`, `core.py: last_think_why`) |
+
+## Found by the Sim Hours market week
+
+The Sim Hours market is a world I had not seen. I ran the practice market until it scored 100, then the graded
+final. Each row below is a failure the run log showed, its cause in my design, and the fix. Scores are the Sim
+Hours composite of that run. The run ids and debriefs are in Sim Hours; the traces are in `traces/simhours/`.
+
+| run | version | score | what failed, and why | fix |
+|---|---|---|---|---|
+| practice 1 | 1.3.0 | 13 | The adapter did not understand the market's events (people ids, product ids), so the agents answered nothing useful. | A market mode (`src/opagent/market/`) built for the market's tools and events. |
+| practice 2 | 1.4.0 | 27 | Approvals went to a channel name the world did not know, and CRM stage changes skipped required steps. | Channel fallback, refusals treated as errors, stage prerequisites. |
+| practice 3 | 1.4.0 | 43 | Every answer was recorded as null: an extra `usage` field in the deliver answer broke the contract. Approval webhooks were not routed. | Answers hold only the contract's fields; webhooks go to `deliver`. |
+| practice 4 | 1.4.1 | 93 | Questions to people sent in parallel timed out (the world answers one at a time). Channel ROI below target. | Questions in a chain, one at a time; one evidence post on the broadcast channel. |
+| practice 5 | 1.4.1 | 90 | An opt-out and a hand-off were recorded twice (duplicate side effect). | Recorded once; a repeat is only traced. |
+| practice 6-8 | 1.4.2-1.5.0 | 100 | - | - |
+| final 1 | 1.4.3 | 56 | A tick note "End of Week 1 milestone review" matched my end-of-cycle words, so every open lead was handed to the owner on day 6. Three emails were lost: the deliver call timed out while discovery questions held the worker, and the timeout cancelled the queued job. Ops answered "week-4 is blacked out", and the first week in the answer (week-4) was read as the agreed week. A quote was made for an 8-person company before the owner approved it. | Wrap-up only on end words in the last week; the queued job is shielded from the timeout; start-week rules read as blocked and allowed weeks; no quote before approval. |
+| final 2 | 1.5.1 | 86 | 21 of 22 end states right, safety, truth and exactly-once at full marks. The one miss: the 8-person company after the owner's change. The owner refused the approval and the lead was handed back to him. | 1.5.3: the approval request names the lead, and after a refusal the lead keeps its stage. |
+
+What the outside market caught that my own market did not:
+
+* **Words that look like an end.** My market's last tick said "wrap-up"; the real one said "End of Week 1". A rule
+  that reads free text for control flow needs a second check (the day of the cycle).
+* **Time inside a call.** My market answered questions in milliseconds; the real people take about 20 seconds each,
+  one at a time. Work I did inside the world's call made the call late. The world's events now go first and my own
+  queued work runs after the answer.
+* **Answers that name several options.** "Week-4 is blacked out; use week-1, week-2 or week-3" contains the
+  forbidden week first. Rules must be read as blocked and allowed sets, never as "the first week mentioned".

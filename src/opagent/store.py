@@ -69,6 +69,18 @@ class Store:
             return {"seq": row[0], "event_id": row[1], "type": row[2], "due_ms": row[3],
                     "payload": json.loads(row[4]), "attempts": row[5] + 1}
 
+    def claim_event(self, event_id: str) -> dict | None:
+        """Take this one event now (if it is queued and due), ahead of our own older work."""
+        with self.lock:
+            row = self.db.execute(
+                "SELECT seq,event_id,type,due_ms,payload,attempts FROM inbox WHERE event_id=? AND status='queued'",
+                (event_id,)).fetchone()
+            if not row:
+                return None
+            self.db.execute("UPDATE inbox SET status='processing', attempts=attempts+1 WHERE seq=?", (row[0],))
+            return {"seq": row[0], "event_id": row[1], "type": row[2], "due_ms": row[3],
+                    "payload": json.loads(row[4]), "attempts": row[5] + 1}
+
     def finish_event(self, seq: int, status: str = "done", note: str = "") -> None:
         with self.lock:
             self.db.execute("UPDATE inbox SET status=?, note=? WHERE seq=?", (status, note, seq))

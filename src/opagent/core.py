@@ -113,7 +113,23 @@ class Core:
             if virtual_now_ms:
                 self.set_now(virtual_now_ms)
             fresh = self.store.enqueue(event_id, kind, self.now_ms, payload, self.now_ms)
-        done = self.run_due(budget_s)
+        t0 = time.time()
+        if not kind.startswith("work."):
+            # the world's events first, in the order they came; our own queued work (questions, retries) after
+            waiting = [r[0] for r in self.store.db.execute(
+                "SELECT event_id FROM inbox WHERE status='queued' AND type NOT LIKE 'work.%' AND due_ms<=? "
+                "ORDER BY due_ms, seq", (self.now_ms,))]
+            for wid in waiting:
+                if time.time() - t0 > budget_s:
+                    break
+                ev = self.store.claim_event(wid)
+                if ev:
+                    self._handle(ev)
+        else:
+            self.run_due(max(1.0, budget_s - (time.time() - t0)))
+        # our own queued work (questions, retries) is not done inside the world's call: it runs right after the
+        # answer, so the answer is on time (practice 8: a mail handled in 25 s was answered at 55 s as "accepted"
+        # because questions to people ran first inside the same call)
         row = self.store.db.execute("SELECT status, note FROM inbox WHERE event_id=?", (event_id,)).fetchone()
         status = "handled" if row and row[0] == "done" else ("ignored" if row and row[0] == "ignored" else "accepted")
         answer = {"event_id": event_id, "status": status,
