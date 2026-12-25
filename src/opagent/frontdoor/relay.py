@@ -68,9 +68,26 @@ async def run_relay(tools: dict, health_tool: str = "describe") -> None:
     # one connection per poller and one for acks and replies: a failed call closes only its own connection,
     # so it cannot take down another poller's call that has just pulled an item (graded final 1: items came
     # back with delivery 2-4, so earlier copies had been lost on our side)
-    pollers = [World(RELAY_URL, key) for _ in range(POLLERS)]
     state = {"answered": {}, "inflight": {}, "first": True, "reply": World(RELAY_URL, key)}
-    await asyncio.gather(*(_poller(i, pollers[i], tools, health_tool, state) for i in range(POLLERS)))
+    # a poller that dies for any reason is started again with a fresh connection: the process must not end
+    # because one connection broke (final 3, 25 Dec: the agent stopped answering mid-run while nobody watched)
+    tasks = {asyncio.create_task(_poller(i, World(RELAY_URL, key), tools, health_tool, state)): i
+             for i in range(POLLERS)}
+    while True:
+        done, _ = await asyncio.wait(list(tasks), return_when=asyncio.FIRST_COMPLETED)
+        for t in done:
+            i = tasks.pop(t)
+            err = None if t.cancelled() else t.exception()
+            log.warning("[poll %d] stopped (%r); starting it again", i, err)
+            await asyncio.sleep(2)
+            tasks[asyncio.create_task(_poller(i, World(RELAY_URL, key), tools, health_tool, state))] = i
+
+
+async def _safe_close(relay: World) -> None:
+    try:
+        await asyncio.wait_for(relay.close(), timeout=5)
+    except BaseException:  # noqa: BLE001
+        pass
 
 
 async def _poller(n: int, relay: World, tools: dict, health_tool: str, state: dict) -> None:
@@ -80,6 +97,19 @@ async def _poller(n: int, relay: World, tools: dict, health_tool: str, state: di
             res = await relay.call("endpoint_inbox_next", retries=1, wait_s=20)
         except WorldError as e:
             log.warning("[poll %d] relay poll failed: %s", n, e)
+            await asyncio.sleep(3)
+            continue
+        except asyncio.CancelledError:
+            task = asyncio.current_task()
+            if task is not None and task.cancelling():
+                raise                      # we are being stopped
+            log.warning("[poll %d] relay connection cancelled under us; reconnecting", n)
+            await _safe_close(relay)
+            await asyncio.sleep(3)
+            continue
+        except Exception as e:  # noqa: BLE001 - any broken connection: reconnect, never die
+            log.warning("[poll %d] relay poll error %r; reconnecting", n, e)
+            await _safe_close(relay)
             await asyncio.sleep(3)
             continue
         if state["first"]:
@@ -178,3 +208,5 @@ async def _reply(relay: World, mid: str, out: dict) -> None:
             log.warning("reply %s: %s", mid, r)
     except WorldError as e:
         log.error("reply %s failed: %s", mid, e)
+    except Exception as e:  # noqa: BLE001 - the world asks again; the answer is kept in state["answered"]
+        log.error("reply %s failed: %r", mid, e)
