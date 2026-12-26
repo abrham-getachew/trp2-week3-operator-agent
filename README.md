@@ -10,7 +10,7 @@ The same agents run in two markets:
 * **my simulated market** (`market/`: 30 teams, 36 people, the owner's script), with `run_week.py`;
 * **the Sim Hours market world** (the Week 3 final run), behind the operator contract front door, with `operator_agent.py`.
   When the world has the market's tools, a market mode (`src/opagent/market/`) takes the place of the agents'
-  handlers on the same executor, inbox, effects log, policy check and traces. System version: 1.5.3.
+  handlers on the same executor, inbox, effects log, policy check and traces. System version: 1.5.4.
 
 What the system did in its sales week: **[RESULTS.md](RESULTS.md)**. What I claim about it, and the known gaps:
 **[CLAIMS.md](CLAIMS.md)**.
