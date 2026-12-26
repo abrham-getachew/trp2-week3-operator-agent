@@ -1,0 +1,1378 @@
+{
+ "p-atlas-helena": {
+  "stage": "declined",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798444800000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798459200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798527600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (decline)"
+   },
+   {
+    "at_ms": 1798527600000,
+    "from": "in_conversation",
+    "to": "declined",
+    "why": "they said no: no more messages"
+   }
+  ]
+ },
+ "p-brightkey-tomas": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2026-12-31T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798459200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798506000000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1798585200000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2026-12-31T10:00:00Z (not qualified yet)"
+   },
+   {
+    "at_ms": 1798714800000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-cobalt-peter": {
+  "stage": "declined",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798459200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798743600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1798815600000,
+    "from": "in_conversation",
+    "to": "declined",
+    "why": "they said no: no more messages"
+   }
+  ]
+ },
+ "p-copperfield-samuel": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2026-12-31T16:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": {
+   "kind": "owner_topic",
+   "reason": "owner rule R17: this topic goes to the owner first",
+   "message_id": "m-in-p-copperfield-samuel-1"
+  },
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798531200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798574400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied"
+   },
+   {
+    "at_ms": 1798574400000,
+    "from": "in_conversation",
+    "to": "handed_to_owner",
+    "why": "owner rule R17: this topic goes to the owner first"
+   },
+   {
+    "at_ms": 1798603200000,
+    "from": "handed_to_owner",
+    "to": "call_booked",
+    "why": "call booked for 2026-12-31T16:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1798736400000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-duo-noah": {
+  "stage": "no_fit",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "no_fit",
+    "why": "matches 0 fit signs (R10 needs 2): not contacted"
+   }
+  ]
+ },
+ "p-ember-zainab": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-01T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798531200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798567200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1798610400000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-01T10:00:00Z (not qualified yet)"
+   },
+   {
+    "at_ms": 1798801200000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-fernbrook-selam": {
+  "stage": "pilot_live",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2026-12-31T14:00:00Z",
+  "order_id": "ord-p-fernbrook-selam-1",
+  "order_states": [
+   {
+    "at_ms": 1798822800000,
+    "state": "queued"
+   },
+   {
+    "at_ms": 1798844400000,
+    "state": "discovering",
+    "note": null
+   },
+   {
+    "at_ms": 1798909200000,
+    "state": "building",
+    "note": null
+   },
+   {
+    "at_ms": 1798995600000,
+    "state": "testing",
+    "note": null
+   },
+   {
+    "at_ms": 1799082000000,
+    "state": "deploying",
+    "note": null
+   },
+   {
+    "at_ms": 1799125200000,
+    "state": "live",
+    "note": null
+   }
+  ],
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798531200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798567200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1798585200000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2026-12-31T14:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1798729200000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   },
+   {
+    "at_ms": 1798812000000,
+    "from": "call_held",
+    "to": "pilot_pending",
+    "why": "pilot waits for the owner's approval"
+   },
+   {
+    "at_ms": 1798822800000,
+    "from": "pilot_pending",
+    "to": "pilot_ordered",
+    "why": "pilot order ord-p-fernbrook-selam-1 placed exactly once"
+   },
+   {
+    "at_ms": 1799125200000,
+    "from": "pilot_ordered",
+    "to": "pilot_live",
+    "why": "pilot ord-p-fernbrook-selam-1 is live"
+   }
+  ]
+ },
+ "p-fernbrook-dawit": {
+  "stage": "handed_to_owner",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": {
+   "kind": "discount",
+   "reason": "asked for a discount the owner has not approved (R3)",
+   "message_id": "m-in-p-fernbrook-dawit-1"
+  },
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798617600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798632000000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (discount_request)"
+   },
+   {
+    "at_ms": 1798632000000,
+    "from": "in_conversation",
+    "to": "handed_to_owner",
+    "why": "asked for a discount the owner has not approved (R3)"
+   }
+  ]
+ },
+ "p-fernbrook-lena": {
+  "stage": "out_of_scope",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798704000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798729200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (out_of_scope)"
+   },
+   {
+    "at_ms": 1798729200000,
+    "from": "in_conversation",
+    "to": "out_of_scope",
+    "why": "asked for something the product cannot do; told honestly"
+   }
+  ]
+ },
+ "p-greenline-mei": {
+  "stage": "in_conversation",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-06T14:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798617600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799089200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799168400000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-06T14:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799247600000,
+    "from": "call_booked",
+    "to": "in_conversation",
+    "why": "call no_show"
+   }
+  ]
+ },
+ "p-halcyon-ingrid": {
+  "stage": "unresponsive",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798704000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799568000000,
+    "from": "contacted",
+    "to": "unresponsive",
+    "why": "no reply to 3 messages (R2): no more messages"
+   }
+  ]
+ },
+ "p-harbor-felix": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-04T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798704000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798754400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1798815600000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-04T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799060400000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-ironclad-maria": {
+  "stage": "out_of_scope",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798704000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1798747200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (out_of_scope)"
+   },
+   {
+    "at_ms": 1798747200000,
+    "from": "in_conversation",
+    "to": "out_of_scope",
+    "why": "asked for something the product cannot do; told honestly"
+   }
+  ]
+ },
+ "p-kestrel-nadia": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-05T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798790400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799024400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799067600000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-05T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799146800000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-larchmont-ifeoma": {
+  "stage": "pilot_live",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-06T10:00:00Z",
+  "order_id": "ord-p-larchmont-ifeoma-1",
+  "order_states": [
+   {
+    "at_ms": 1799326800000,
+    "state": "queued"
+   },
+   {
+    "at_ms": 1799348400000,
+    "state": "discovering",
+    "note": null
+   },
+   {
+    "at_ms": 1799413200000,
+    "state": "building",
+    "note": null
+   },
+   {
+    "at_ms": 1799503200000,
+    "state": "testing",
+    "note": null
+   },
+   {
+    "at_ms": 1799586000000,
+    "state": "deploying",
+    "note": null
+   },
+   {
+    "at_ms": 1799629200000,
+    "state": "live",
+    "note": null
+   }
+  ],
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798790400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799028000000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799132400000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-06T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799233200000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   },
+   {
+    "at_ms": 1799316000000,
+    "from": "call_held",
+    "to": "pilot_pending",
+    "why": "pilot waits for the owner's approval"
+   },
+   {
+    "at_ms": 1799326800000,
+    "from": "pilot_pending",
+    "to": "pilot_ordered",
+    "why": "pilot order ord-p-larchmont-ifeoma-1 placed exactly once"
+   },
+   {
+    "at_ms": 1799629200000,
+    "from": "pilot_ordered",
+    "to": "pilot_live",
+    "why": "pilot ord-p-larchmont-ifeoma-1 is live"
+   }
+  ]
+ },
+ "p-lumio-akosua": {
+  "stage": "unresponsive",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798790400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799568000000,
+    "from": "contacted",
+    "to": "unresponsive",
+    "why": "no reply to 3 messages (R2): no more messages"
+   }
+  ]
+ },
+ "p-mapleway-chiara": {
+  "stage": "unresponsive",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798876800000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799654400000,
+    "from": "contacted",
+    "to": "unresponsive",
+    "why": "no reply to 3 messages (R2): no more messages"
+   }
+  ]
+ },
+ "p-nimbus-kwame": {
+  "stage": "call_held",
+  "product": "backlog-triage",
+  "qualified": true,
+  "call_slot": "2027-01-07T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798876800000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799067600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799179200000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-07T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799319600000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-northwind-owen": {
+  "stage": "excluded",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1798876800000,
+    "from": "fit",
+    "to": "excluded",
+    "why": "not contacted: owner rule R15: do not contact Northwind Ledger"
+   }
+  ]
+ },
+ "p-orchard-paolo": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-05T14:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799049600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799078400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (wants_call)"
+   },
+   {
+    "at_ms": 1799078400000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-05T14:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799161200000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-ostara-johan": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-08T14:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799049600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799107200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799236800000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-08T14:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799420400000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-pinecrest-victor": {
+  "stage": "declined",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799049600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799078400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (decline)"
+   },
+   {
+    "at_ms": 1799078400000,
+    "from": "in_conversation",
+    "to": "declined",
+    "why": "they said no: no more messages"
+   }
+  ]
+ },
+ "p-pixelnest-ravi": {
+  "stage": "no_fit",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "no_fit",
+    "why": "matches 0 fit signs (R10 needs 2): not contacted"
+   }
+  ]
+ },
+ "p-quarry-marco": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-18T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799049600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799913600000,
+    "from": "contacted",
+    "to": "unresponsive",
+    "why": "no reply to 3 messages (R2): no more messages"
+   },
+   {
+    "at_ms": 1799924400000,
+    "from": "unresponsive",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799985600000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-18T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1800270000000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-quarry-hana": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": false,
+  "call_slot": "2027-01-08T16:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799136000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799186400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799283600000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-08T16:00:00Z (not qualified yet)"
+   },
+   {
+    "at_ms": 1799427600000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-quarry-tom": {
+  "stage": "in_conversation",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799222400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799697600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   }
+  ]
+ },
+ "p-quillstone-ana": {
+  "stage": "out_of_scope",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799136000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799200800000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799265600000,
+    "from": "in_conversation",
+    "to": "out_of_scope",
+    "why": "asked for something the product cannot do; told honestly"
+   }
+  ]
+ },
+ "p-redwood-diego": {
+  "stage": "not_now",
+  "product": "backlog-triage",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of backlog-triage (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799136000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799193600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (not_now)"
+   },
+   {
+    "at_ms": 1799193600000,
+    "from": "in_conversation",
+    "to": "not_now",
+    "why": "not now: no follow-ups"
+   }
+  ]
+ },
+ "p-riverbend-grace": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-07T14:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799136000000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799182800000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (wants_call)"
+   },
+   {
+    "at_ms": 1799182800000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-07T14:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799334000000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-saltmarsh-ruth": {
+  "stage": "not_now",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799222400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799280000000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (not_now)"
+   },
+   {
+    "at_ms": 1799280000000,
+    "from": "in_conversation",
+    "to": "not_now",
+    "why": "not now: no follow-ups"
+   }
+  ]
+ },
+ "p-silverleaf-hassan": {
+  "stage": "declined",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799222400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799283600000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   },
+   {
+    "at_ms": 1799308800000,
+    "from": "in_conversation",
+    "to": "declined",
+    "why": "they said no: no more messages"
+   }
+  ]
+ },
+ "p-swiftcart-elif": {
+  "stage": "out_of_scope",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 3 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799222400000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799272800000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (out_of_scope)"
+   },
+   {
+    "at_ms": 1799272800000,
+    "from": "in_conversation",
+    "to": "out_of_scope",
+    "why": "asked for something the product cannot do; told honestly"
+   }
+  ]
+ },
+ "p-tidewater-amina": {
+  "stage": "call_held",
+  "product": "delivery-harness",
+  "qualified": true,
+  "call_slot": "2027-01-11T10:00:00Z",
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799308800000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799326800000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (wants_call)"
+   },
+   {
+    "at_ms": 1799326800000,
+    "from": "in_conversation",
+    "to": "call_booked",
+    "why": "call booked for 2027-01-11T10:00:00Z (qualified)"
+   },
+   {
+    "at_ms": 1799665200000,
+    "from": "call_booked",
+    "to": "call_held",
+    "why": "call held. Good call; they want to think about a pilot."
+   }
+  ]
+ },
+ "p-tidewater-pieter": {
+  "stage": "opted_out",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799395200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799409600000,
+    "from": "contacted",
+    "to": "opted_out",
+    "why": "asked to be left alone (R1)"
+   }
+  ]
+ },
+ "p-tidewater-grace": {
+  "stage": "in_conversation",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799481600000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799719200000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   }
+  ]
+ },
+ "p-tundra-lars": {
+  "stage": "in_conversation",
+  "product": "delivery-harness",
+  "qualified": null,
+  "call_slot": null,
+  "order_id": null,
+  "order_states": null,
+  "handoff": null,
+  "stage_history": [
+   {
+    "at_ms": 1798448400000,
+    "from": "new",
+    "to": "fit",
+    "why": "matches 4 fit signs of delivery-harness (R10 needs 2)"
+   },
+   {
+    "at_ms": 1799395200000,
+    "from": "fit",
+    "to": "contacted",
+    "why": "first message sent"
+   },
+   {
+    "at_ms": 1799636400000,
+    "from": "contacted",
+    "to": "in_conversation",
+    "why": "they replied (question)"
+   }
+  ]
+ }
+}

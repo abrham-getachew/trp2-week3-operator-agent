@@ -1,6 +1,6 @@
 # RESULTS
 
-The submitted sales week: run `salesweek-submitted`, model `openai/gpt-4o-mini` (openrouter), 28 simulated days from 2026-12-28T08:00:00Z, against the simulated market (`market/`). Every figure below is computed by `tools/make_docs.py` from the files it names.
+The submitted sales week: run `salesweek-submitted`, model `openai/gpt-4o-mini` (openrouter), 28 simulated days from 2026-12-28T08:00:00Z, against the simulated market (`market/`). Every figure below is computed by `tools/make_docs.py` from the files it names. The same figures in small files, computed from the same run files: `evidence/` (`evidence/README.md`).
 
 ## The goal's measure
 
@@ -11,12 +11,14 @@ Goal (owner registry): Book qualified calls with small software teams that the d
 
 Week by week (the lead agent's report to the owner, `results/submitted/weekly_reports.json`):
 
-| week | qualified calls (end of week) | contacted that week | replied | goal at risk? | forecast reply rate | actual |
-|---|---|---|---|---|---|---|
-| 1 | 7 | 17 | 11 | False | 0.35 | 0.647 |
-| 2 | 12 | 14 | 12 | False | 0.499 | 0.857 |
-| 3 | 13 | 0 | 0 | True | 0.678 | - |
-| 4 | 13 | 0 | 0 | True | 0.678 | - |
+| week | qualified calls (end of week) | contacted that week | replied | goal at risk? (the report as sent) | goal at risk? (the owner's rule) | forecast reply rate | actual |
+|---|---|---|---|---|---|---|---|
+| 1 | 7 | 17 | 11 | False | False | 0.35 | 0.647 |
+| 2 | 12 | 14 | 12 | False | False | 0.499 | 0.857 |
+| 3 | 13 | 0 | 0 | True | False | 0.678 | - |
+| 4 | 13 | 0 | 0 | True | False | 0.678 | - |
+
+The report as sent says the goal is at risk in weeks 3 and 4, after the goal was met. That is wrong. This run was made with system 1.2.0, where the model decided "at risk" and read "2 refusals in a row" as a risk (the owner's rule says more than 2). It is the failure in FAILURES.md, "Found by the third sales week" (eval E-REPORT-MATCHES-MEASURE: 1.2.0 fails 3 of 3, 1.3.0 and later pass). Since 1.3.0 the numbers and the at-risk decision are code, and the model writes only the plan; the column "the owner's rule" is that code applied to this run's numbers.
 
 ## Where each prospect ended
 

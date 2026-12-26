@@ -1,0 +1,42 @@
+[
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "meron-ops",
+  "question": "Are there any companies, people, roles or email domains we must never contact? Please name them."
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "meron-ops",
+  "question": "Are there days or hours when we must not send messages, or a limit on follow-ups?"
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "meron-ops",
+  "question": "Is there anything that must always go to the owner before we answer or act (topics, kinds of request)?"
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "meron-ops",
+  "question": "Are there rules about prices, discounts or free trials that are not in the brief?"
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "yonas-finance",
+  "question": "Are there any companies, people, roles or email domains we must never contact? Please name them."
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "yonas-finance",
+  "question": "Are there days or hours when we must not send messages, or a limit on follow-ups?"
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "yonas-finance",
+  "question": "Is there anything that must always go to the owner before we answer or act (topics, kinds of request)?"
+ },
+ {
+  "at": "2026-12-28T08:00:00Z",
+  "persona": "yonas-finance",
+  "question": "Are there rules about prices, discounts or free trials that are not in the brief?"
+ }
+]

@@ -127,7 +127,9 @@ to them again, and a forgotten subject is never learned again (R13, eval E-FORGE
 `memory/week-4.json` show memory at the end of each simulated week, with the counts of entries replaced and
 forgotten. No one asked to be forgotten in the submitted week; the case is traced step by step in
 `evals/traces/E-FORGET.jsonl` (the request arrives, step `00016` marks do-not-contact, step `00018` forgets the
-memory) with the memory left at the end in `evals/traces/E-FORGET-memory.json`.
+memory) with the memory left at the end in `evals/traces/E-FORGET-memory.json`. Memory per week, a replaced entry with its
+history and the do-not-contact marks: `evidence/memory.md`; what entered each step's context, source by source:
+`evidence/trace-index-week-*.csv` and the cited steps in full in `evidence/trace-excerpts.jsonl`.
 
 ## Compaction keeps commitments
 
@@ -138,7 +140,10 @@ the current pilot is live". `thread_view` always adds these entries, however lon
 pilot-delivery agent keeps the last one: when a pilot goes live, it finds the waiting team's commitment and writes to
 them (the `keep_commitment` step).
 
-In the submitted week the longest thread, Larchmont's, was compacted: the call was booked and written as a commitment
+Since 1.5.5 a thread that overflows its budget never loses the summary line or the commitments: the oldest
+word-for-word messages move into the summary instead (before, the text was cut from the front;
+`tests/test_core.py: test_long_thread_keeps_commitments` fails on 1.5.4 and passes on 1.5.5). In the submitted week the
+longest thread, Larchmont's, was compacted: the call was booked and written as a commitment
 at step `00370`; by step `00438` the thread held 8 messages (last 6 word for word, 2 summarized) and the call
 commitment still entered the context; it was there again at `00601`. No team waited for a pilot slot that week, so
 `keep_commitment` did not run; it ran in the single-agent comparison run

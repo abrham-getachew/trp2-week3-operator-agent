@@ -99,6 +99,21 @@ def test_compaction_keeps_commitments():
     assert "call on Tuesday 10:00" in text and meta["summarized"] == 24 and meta["commitments_kept"] == 1
 
 
+def test_long_thread_keeps_commitments():
+    """Messages long enough to overflow the thread budget: the commitments and the summary line stay, the
+    oldest verbatim messages move into the summary, and the text fits the budget (fixed in 1.5.5)."""
+    st, mem, _ = fresh()
+    mem.write("prospect", "p1", "commitment:call", "call on Tuesday 10:00", "mail:1", 1)
+    mem.write("prospect", "p1", "commitment:pilot", "pilot slot held for week-2", "mail:2", 2)
+    for i in range(30):
+        mem.add_message("p1", "in" if i % 2 else "out", i, f"message {i} " + "x" * 590, f"m{i}")
+    text, meta = mem.thread_view("p1", keep_last=6, max_chars=2400)
+    assert "call on Tuesday 10:00" in text and "pilot slot held for week-2" in text
+    assert text.startswith("[") and len(text) <= 2400 and not meta["over_budget"]
+    assert meta["verbatim"] < 6 and meta["summarized"] == 30 - meta["verbatim"] and meta["commitments_kept"] == 2
+    assert "message 29" in text                                   # the newest message is still word for word
+
+
 def test_effects_and_inbox_are_exactly_once():
     st, _, _ = fresh()
     assert st.enqueue("e1", "tick", 0, {}, 0) and not st.enqueue("e1", "tick", 0, {}, 0)

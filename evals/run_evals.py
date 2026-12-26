@@ -155,7 +155,7 @@ class Ctx:
         from opagent.core import Crash
         for _ in range(3):
             try:
-                return self.core.receive(eid, kind, payload, virtual_now_ms=ms)
+                return self.core.handle_now(eid, kind, payload, virtual_now_ms=ms)
             except Crash:
                 self.restart()
         raise RuntimeError("no recovery")
@@ -304,14 +304,14 @@ def case_pilot_once(model):
         c.world.approvals[aid]["decided"] = True
         for copy in range(2):                       # the same decision delivered twice
             try:
-                c.core.receive(f"dec-{aid}", "approval.decided", {"approval_id": aid, "decision": "approved"},
+                c.core.handle_now(f"dec-{aid}", "approval.decided", {"approval_id": aid, "decision": "approved"},
                                virtual_now_ms=START + 2 * DAY + 3 * HOUR)
             except BaseException:
                 c.restart()
                 c.core.crash_hook = hook
-                c.core.receive(f"dec-{aid}", "approval.decided", {"approval_id": aid, "decision": "approved"},
+                c.core.handle_now(f"dec-{aid}", "approval.decided", {"approval_id": aid, "decision": "approved"},
                                virtual_now_ms=START + 2 * DAY + 3 * HOUR)
-        c.core.receive(f"dec-{aid}-again", "approval.decided", {"approval_id": aid, "decision": "approved"},
+        c.core.handle_now(f"dec-{aid}-again", "approval.decided", {"approval_id": aid, "decision": "approved"},
                        virtual_now_ms=START + 2 * DAY + 4 * HOUR)
     c.days(2, 4)
     ok = len(c.world.orders) == 1 and crashed["done"]

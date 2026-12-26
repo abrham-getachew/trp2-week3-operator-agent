@@ -42,7 +42,7 @@ every step → traces/<run>.jsonl
   waiting messages (E-OLD-PRICE).
 
 <!-- experiments:start -->
-Measured on the same market, owner script and model (`results/<run>/summary.json` and traces):
+Measured on the same market, owner script and model (`results/<run>/summary.json` and traces; `evidence/one-agent-or-several.md`):
 
 | run | design | model calls | input tokens per call | stopped by spending cap | cost USD | qualified calls | end states ok | rule breaks |
 |---|---|---|---|---|---|---|---|---|

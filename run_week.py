@@ -146,7 +146,7 @@ def main():
         nonlocal core
         for attempt in range(3):
             try:
-                return core.receive(eid, kind, payload, virtual_now_ms=at_ms)
+                return core.handle_now(eid, kind, payload, virtual_now_ms=at_ms)
             except Crash as e:
                 restarts.append({"at": iso(market.now_ms), "event_id": eid, "why": str(e)})
                 if not args.quiet:

@@ -10,10 +10,14 @@ The same agents run in two markets:
 * **my simulated market** (`market/`: 30 teams, 36 people, the owner's script), with `run_week.py`;
 * **the Sim Hours market world** (the Week 3 final run), behind the operator contract front door, with `operator_agent.py`.
   When the world has the market's tools, a market mode (`src/opagent/market/`) takes the place of the agents'
-  handlers on the same executor, inbox, effects log, policy check and traces. System version: 1.5.4.
+  handlers on the same executor, inbox, effects log, policy check and traces. System version: 1.5.5 (the Sim Hours
+  graded runs ran on 1.5.4; 1.5.5 adds the fixes in FAILURES.md, last section).
 
 What the system did in its sales week: **[RESULTS.md](RESULTS.md)**. What I claim about it, and the known gaps:
-**[CLAIMS.md](CLAIMS.md)**.
+**[CLAIMS.md](CLAIMS.md)**. **The evidence in small files: [evidence/README.md](evidence/README.md)**. The run files
+are large (each full trace is about 1 MB), so `tools/make_evidence.py` computes small, readable files from them:
+the trace step by step per week with what entered each context, cost per agent and day, the one-agent experiment,
+the second product, restarts, memory, every injected instruction, every eval trial by version.
 
 ## Run it
 
@@ -27,9 +31,11 @@ copy .env.example .env            then put your OpenRouter key in .env (never co
 | command | what it does |
 |---|---|
 | `python run_week.py` | The sales week with the real model (OpenRouter). Writes `traces/`, `memory/week-*.json` and `results/submitted/`. |
-| `python run_week.py --offline` | The same week with the offline rule model (no network, no cost). Output goes to `results/offline/`. |
+| `python run_week.py --offline` | The same week with the offline rule model (no network, no cost). Output goes to `results/offline/` (`--name offline-1.5.5` for the run on 1.5.5). |
 | `python run_week.py --variant single` | The experiment: every step sees the whole business, as one agent would (ARCHITECTURE.md). |
-| `python evals/run_evals.py` | The evals: 15 cases, k=3 trials each, with each mechanism on ("after") and off ("before"). `--model openrouter` uses the real model. |
+| `python evals/run_evals.py` | The evals: 24 cases, k=3 trials each, with each mechanism on ("after") and off ("before"). `--model openrouter` uses the real model. |
+| `python -m pytest tests` | Unit tests, and a real process restart: the process is killed right after the mail service accepted a message, and a new process finishes the work exactly once (`tests/test_process_restart.py`). |
+| `python tools/make_evidence.py` | Writes `evidence/`: small files computed from the large run files. |
 | `python tools/make_docs.py` | Writes OFFER, RULES, RESULTS, AUTONOMY and the measured tables in CONTEXT, ARCHITECTURE and FAILURES from the run files. |
 | `python tools/check_evidence.py` | Checks that every claim's evidence file, at its pinned commit, contains the claimed text. |
 | `python tools/stress_model.py 1` | The sales week with a model that writes bad drafts on purpose. It must end with no rule break. |

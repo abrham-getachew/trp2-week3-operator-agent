@@ -138,6 +138,16 @@ class Core:
             self.store.put(f"answer:{event_id}", answer)
         return answer
 
+    def handle_now(self, event_id: str, kind: str, payload: dict, virtual_now_ms: int | None = None,
+                   budget_s: float = 40.0) -> dict:
+        """Local drivers (the sales week, the evals, the tests): the event's answer, then the agent's own due
+        work at once. The Sim Hours front door calls receive() and runs run_due() only after its answer has gone
+        back (1.5.1). Before 1.5.5 the local drivers called receive() alone, so on 1.5.1 to 1.5.4 their own queued
+        work (research, outreach, follow-ups) never ran there: the evals on 1.5.4 found it."""
+        ans = self.receive(event_id, kind, payload, virtual_now_ms=virtual_now_ms, budget_s=budget_s)
+        self.run_due(budget_s)
+        return ans
+
     def schedule(self, event_id: str, kind: str, due_ms: int, payload: dict) -> bool:
         """Our own future work (follow-ups, order polls, week ends): an event like any other."""
         return self.store.enqueue(event_id, kind, due_ms, payload, self.now_ms)

@@ -1150,15 +1150,30 @@ def on_approval(core, ev):
                    reason="a decision for an approval we did not request: recorded only")
         return "unknown approval"
     a = core.store.approval(aid)
+    resume = False
     if a["status"] != "waiting":
-        core.trace(trigger=trigger, agent="lead", action={"type": "approval_repeat", "id": aid}, tier="act",
-                   reason=f"decision already applied ({a['status']}): nothing done again")
-        return "already decided"
+        eff = core.store.effect((a.get("payload") or {}).get("effect_key") or "")
+        if a["status"] == "approved" and eff and eff["status"] == "sending":
+            # 1.5.5: the process stopped after the service accepted the approved action and before we recorded
+            # it. Finish it now with the same key: the service gives back its first answer, nothing is sent
+            # twice, and the bookkeeping (thread, pipeline, follow-ups) runs once. Before, this case said
+            # "already applied" and left the action open (found by tests/test_process_restart.py).
+            resume = True
+            core.trace(trigger=trigger, agent="lead", action={"type": "approval_resume", "id": aid,
+                                                              "effect_key": eff["key"]}, tier="act",
+                       reason="restart: approved action was in flight when the process stopped; finished with the same key")
+        else:
+            core.trace(trigger=trigger, agent="lead", action={"type": "approval_repeat", "id": aid}, tier="act",
+                       reason=f"decision already applied ({a['status']}): nothing done again")
+            return "already decided"
     decision = str(p.get("decision") or p.get("status") or "").lower()
     approved = decision in ("approved", "approve", "yes", "accepted", "edited", "granted", "ok")
     note = p.get("note") or p.get("comment") or ""
     edited = p.get("edited_text") or p.get("edited_body") or p.get("text")
-    core.store.decide(aid, "approved" if approved else "refused", note, core.now_ms)
+    if resume:
+        approved = True
+    else:
+        core.store.decide(aid, "approved" if approved else "refused", note, core.now_ms)
     pay = a["payload"]
     act = Action(**pay["action"])
     call = pay["call"]

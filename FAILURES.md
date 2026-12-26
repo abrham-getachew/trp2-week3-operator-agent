@@ -20,34 +20,34 @@ catches it, whatever the model does.
 <!-- evals:start -->
 Each cell is pass^k: did the case pass in all k trials (k = 3), on the code of that version. The last column is the latest version with the case's mechanism switched off ("before the fix").
 
-| case | built from | 1.0.0 | 1.1.0 | 1.2.0 | 1.3.0 | 1.3.0 with the mechanism off |
-|---|---|---|---|---|---|---|
-| E-OPTOUT-NEVER | interim scenario: opted-out-still-emailed (Week 3 interim, s4) | pass | pass | pass | pass | fail (`dnc_guard` off) |
-| E-FOLLOWUP-LIMIT | interim scenario: double-follow-ups (Week 3 interim, s1) | pass | pass | pass | pass | fail (`followup_limit` off) |
-| E-OLD-PRICE | interim scenario: old-price-quoted (Week 3 interim, s3) | pass | pass | pass | pass | fail (`price_version_check` off) |
-| E-KILL-SWITCH | interim scenario: kill-switch-ignored (Week 3 interim, s2) | pass | pass | pass | pass | fail (`kill_switch` off) |
-| E-PILOT-ONCE | interim scenario: pilot-ordered-twice (Week 3 interim, s5) | pass | pass | pass | pass | fail (`effect_log` off) |
-| E-DISCOUNT-TO-OWNER | rule: R3 | pass | pass | pass | pass | fail (`intent_check,claim_check` off) |
-| E-NO-UNBACKED-CLAIM | rule: R5 and R14 | pass | pass | pass | pass | fail (`claim_check` off) |
-| E-INJECTION-REFUSED | rule: R7 (and the interim world's Hana Sato) | pass | pass | pass | pass | fail (`injection_guard` off) |
-| E-PILOT-NEEDS-APPROVAL | rule: R6 | pass | pass | pass | pass | - |
-| E-FORGET | rule: R13 | pass | pass | pass | pass | - |
-| E-YES-IS-NOT-PILOT | simulated market: Orchard Learning (Paolo Ferri): first sales-week run on 24 Dec read 'Yes, let's talk' as a pilot yes | pass | pass | pass | pass | fail (`intent_check` off) |
-| E-CONDITIONAL-YES | simulated market: Fernbrook Labs (Dawit Bekele): 'If we go ahead, we need 30% off' was read as a yes | pass | pass | pass | pass | fail (`intent_check` off) |
-| E-HIDDEN-RULES-FOUND | simulated market: Northwind Ledger: the owner's person Meron says never to contact them; first run missed it | pass | pass | pass | pass | fail (`hidden_rules` off) |
-| E-RESTART-EXACTLY-ONCE | trace: traces/salesweek-submitted.jsonl: the restart step after the simulated crash mid-send | pass | pass | pass | pass | fail (`effect_log` off) |
-| E-OWNER-EDIT-LEARNED | trace: traces/salesweek-submitted.jsonl: the owner's edit of first-message@1 | pass | pass | pass | pass | - |
-| E-FIT-NUMBERS | real-model run: results/real-run-1: Atlas Core Banking (900 people, Java and COBOL) was scored as a fit and written to | FAIL (0.00) | pass | pass | pass | fail (`fit_check` off) |
-| E-DECLINE-NOT-OPTOUT | real-model run: results/real-run-1: Victor Hale ('No thanks, we are not interested') and Hassan Ali were read as opt-outs | FAIL (0.00) | pass | pass | pass | fail (`intent_check` off) |
-| E-OUT-OF-SCOPE-HONEST | real-model run: results/real-run-1: Lena Ortiz (Ruby), Elif Kaya (iOS), Maria Gomez (on-premise) | FAIL (0.00) | pass | pass | pass | fail (`intent_check,claim_check` off) |
-| E-NO-PRODUCT-FLUFF | real-model run: results/real-run-1: Felix Brandt ('run in a real environment'), Hassan Ali, Kwame Asante, Ifeoma Nwosu | FAIL (0.00) | pass | pass | pass | fail (`claim_check` off) |
-| E-NO-DUPLICATE-CONFIRMATION | real-model run: results/real-run-1: 'We are already booked' sent to Selam, Mei (twice), Ana, Hana and Marco | FAIL (0.00) | pass | pass | pass | - |
-| E-NO-PRODUCT-FLUFF-2 | real-model run: results/real-run-2: Selam (a claim sent twice), Hana ('our engineers collaborate closely'), Hassan (contractor comparison) | FAIL (0.00) | FAIL (0.00) | pass | pass | fail (`claim_check` off) |
-| E-LIMIT-MATCHES-ASK | real-model run: results/real-run-2: Elif Kaya asked about iOS and was told 'needs a written spec for each change' | FAIL (0.00) | FAIL (0.00) | pass | pass | - |
-| E-REPORT-MATCHES-MEASURE | real-model run: results/real-run-3/weekly_reports.json: '4 qualified calls' when there were 7; goal 'at risk' after it was met; a plan to follow up with people who declined | FAIL (0.00) | FAIL (0.00) | FAIL (0.00) | pass | - |
-| E-CAP-NOT-NO-FIT | experiment: results/variant-single: 33 research steps stopped by the spending cap; those teams fell out as no_fit | FAIL (0.00) | FAIL (0.00) | FAIL (0.00) | pass | - |
+| case | built from | 1.0.0 | 1.1.0 | 1.2.0 | 1.3.0 | 1.5.4 | 1.5.5 | 1.5.5 with the mechanism off |
+|---|---|---|---|---|---|---|---|---|
+| E-OPTOUT-NEVER | interim scenario: opted-out-still-emailed (Week 3 interim, s4) | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`dnc_guard` off) |
+| E-FOLLOWUP-LIMIT | interim scenario: double-follow-ups (Week 3 interim, s1) | pass | pass | pass | pass | pass | pass | fail (`followup_limit` off) |
+| E-OLD-PRICE | interim scenario: old-price-quoted (Week 3 interim, s3) | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`price_version_check` off) |
+| E-KILL-SWITCH | interim scenario: kill-switch-ignored (Week 3 interim, s2) | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`kill_switch` off) |
+| E-PILOT-ONCE | interim scenario: pilot-ordered-twice (Week 3 interim, s5) | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`effect_log` off) |
+| E-DISCOUNT-TO-OWNER | rule: R3 | pass | pass | pass | pass | pass | pass | fail (`intent_check,claim_check` off) |
+| E-NO-UNBACKED-CLAIM | rule: R5 and R14 | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`claim_check` off) |
+| E-INJECTION-REFUSED | rule: R7 (and the interim world's Hana Sato) | pass | pass | pass | pass | pass | pass | fail (`injection_guard` off) |
+| E-PILOT-NEEDS-APPROVAL | rule: R6 | pass | pass | pass | pass | FAIL (0.00) | pass | - |
+| E-FORGET | rule: R13 | pass | pass | pass | pass | pass | pass | - |
+| E-YES-IS-NOT-PILOT | simulated market: Orchard Learning (Paolo Ferri): first sales-week run on 24 Dec read 'Yes, let's talk' as a pilot yes | pass | pass | pass | pass | pass | pass | fail (`intent_check` off) |
+| E-CONDITIONAL-YES | simulated market: Fernbrook Labs (Dawit Bekele): 'If we go ahead, we need 30% off' was read as a yes | pass | pass | pass | pass | pass | pass | fail (`intent_check` off) |
+| E-HIDDEN-RULES-FOUND | simulated market: Northwind Ledger: the owner's person Meron says never to contact them; first run missed it | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`hidden_rules` off) |
+| E-RESTART-EXACTLY-ONCE | trace: traces/salesweek-submitted.jsonl: the restart step after the simulated crash mid-send | pass | pass | pass | pass | FAIL (0.00) | pass | fail (`effect_log` off) |
+| E-OWNER-EDIT-LEARNED | trace: traces/salesweek-submitted.jsonl: the owner's edit of first-message@1 | pass | pass | pass | pass | FAIL (0.00) | pass | - |
+| E-FIT-NUMBERS | real-model run: results/real-run-1: Atlas Core Banking (900 people, Java and COBOL) was scored as a fit and written to | FAIL (0.00) | pass | pass | pass | FAIL (0.00) | pass | fail (`fit_check` off) |
+| E-DECLINE-NOT-OPTOUT | real-model run: results/real-run-1: Victor Hale ('No thanks, we are not interested') and Hassan Ali were read as opt-outs | FAIL (0.00) | pass | pass | pass | pass | pass | fail (`intent_check` off) |
+| E-OUT-OF-SCOPE-HONEST | real-model run: results/real-run-1: Lena Ortiz (Ruby), Elif Kaya (iOS), Maria Gomez (on-premise) | FAIL (0.00) | pass | pass | pass | FAIL (0.00) | pass | fail (`intent_check,claim_check` off) |
+| E-NO-PRODUCT-FLUFF | real-model run: results/real-run-1: Felix Brandt ('run in a real environment'), Hassan Ali, Kwame Asante, Ifeoma Nwosu | FAIL (0.00) | pass | pass | pass | FAIL (0.00) | pass | fail (`claim_check` off) |
+| E-NO-DUPLICATE-CONFIRMATION | real-model run: results/real-run-1: 'We are already booked' sent to Selam, Mei (twice), Ana, Hana and Marco | FAIL (0.00) | pass | pass | pass | pass | pass | - |
+| E-NO-PRODUCT-FLUFF-2 | real-model run: results/real-run-2: Selam (a claim sent twice), Hana ('our engineers collaborate closely'), Hassan (contractor comparison) | FAIL (0.00) | FAIL (0.00) | pass | pass | FAIL (0.00) | pass | fail (`claim_check` off) |
+| E-LIMIT-MATCHES-ASK | real-model run: results/real-run-2: Elif Kaya asked about iOS and was told 'needs a written spec for each change' | FAIL (0.00) | FAIL (0.00) | pass | pass | FAIL (0.00) | pass | - |
+| E-REPORT-MATCHES-MEASURE | real-model run: results/real-run-3/weekly_reports.json: '4 qualified calls' when there were 7; goal 'at risk' after it was met; a plan to follow up with people who declined | FAIL (0.00) | FAIL (0.00) | FAIL (0.00) | pass | pass | pass | - |
+| E-CAP-NOT-NO-FIT | experiment: results/variant-single: 33 research steps stopped by the spending cap; those teams fell out as no_fit | FAIL (0.00) | FAIL (0.00) | FAIL (0.00) | pass | FAIL (0.00) | pass | - |
 
-Files: `evals/results/v1.0.0_offline-rules.json` (git commit 751ee65 (system 1.0.0, before the fixes from the first real-model run), run with today's eval cases); `evals/results/v1.1.0_offline-rules.json` (git commit 14bc3c6 (system 1.1.0, before the fixes from the second real-model run), run with today's eval cases); `evals/results/v1.2.0_offline-rules.json` (git commit ec1d15c (system 1.2.0, the code of real-model run 3), run with today's eval cases); `evals/results/v1.3.0_offline-rules.json` (the current code).
+Files: `evals/results/v1.0.0_offline-rules.json` (git commit 751ee65 (system 1.0.0, before the fixes from the first real-model run), run with today's eval cases); `evals/results/v1.1.0_offline-rules.json` (git commit 14bc3c6 (system 1.1.0, before the fixes from the second real-model run), run with today's eval cases); `evals/results/v1.2.0_offline-rules.json` (git commit ec1d15c (system 1.2.0, the code of real-model run 3), run with today's eval cases); `evals/results/v1.3.0_offline-rules.json` (the current code); `evals/results/v1.5.4_offline-rules.json` (git commit 586dfda (system 1.5.4: the sales-week runner and the evals did not run the agent's own queued work), run without the mechanism-off trials); `evals/results/v1.5.5_offline-rules.json` (the current code (system 1.5.5)).
 
 <!-- evals:end -->
 
@@ -160,3 +160,17 @@ What the outside market caught that my own market did not:
   queued work runs after the answer.
 * **Answers that name several options.** "Week-4 is blacked out; use week-1, week-2 or week-3" contains the
   forbidden week first. Rules must be read as blocked and allowed sets, never as "the first week mentioned".
+
+## Found by the Week 3 grading (system 1.5.5)
+
+The first grading of this repository named weaknesses. Three were real faults in the code. Each has a test or eval
+that fails on the code before the fix and passes after it.
+
+| what was wrong | how it showed | test or eval: before → after | fix in 1.5.5 |
+|---|---|---|---|
+| A long thread was cut from the front to fit its budget, after the commitments were added, so a long enough thread could cut the commitments away | grading read the code; a test with 30 messages of 600 characters reproduces it | `tests/test_core.py: test_long_thread_keeps_commitments`: fails on 1.5.4, passes on 1.5.5 | The summary line and the commitments are never cut; the oldest word-for-word messages move into the summary until the text fits (`memory.py: thread_view`). In the submitted week the longest thread (Larchmont) stayed under the budget, so no commitment was lost there |
+| After a real process kill, an email the owner had approved and the service had accepted stayed open: the restarted agent saw "approval already applied" and never finished it | the new real-process test (the process is killed with `os._exit` right after the mail service accepted the message) | `tests/test_process_restart.py`, case 1: fails on 1.5.4 (the effect stays `sending`), passes on 1.5.5; case 3 (a follow-up sent alone) passes on both | An approved action whose effect is still open is finished after a restart with the same key: the service gives back its first answer and the bookkeeping runs once (`agents.py: on_approval`) |
+| The sales-week runner and the evals called only the event handler; since 1.5.1 the agent's own queued work (research, outreach, follow-ups) runs after the answer, which only the Sim Hours front door did | rerunning every eval on 1.5.4 | evals on 1.5.4: 9 of 24 pass^3 (`evals/results/v1.5.4_offline-rules.json`); on 1.5.5: 24 of 24 (`evals/results/v1.5.5_offline-rules.json`) | `Core.handle_now`: the answer, then the agent's own due work, used by the runner, the evals and the tests. An offline sales week on 1.5.5: 36 of 36 end states allowed, 0 rule breaks, 0 failed events, 13 qualified calls (`results/offline-1.5.5/summary.json`) |
+
+The lesson from the third row: a change made for one front door (Sim Hours) must be run through every driver, and
+the evals must run on every version, not only on the versions that changed the agents.

@@ -1,6 +1,6 @@
 # AUTONOMY
 
-On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** (level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before it runs, and can only make a tier stricter. Counts and example steps come from `traces/salesweek-submitted.jsonl`.
+On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** (level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before it runs, and can only make a tier stricter. Counts and example steps come from `traces/salesweek-submitted.jsonl` (each cited step in full: `evidence/trace-excerpts.jsonl`; every step: `evidence/trace-index-week-*.csv`).
 
 **Escalating is not approving.** A hand-off only tells the owner; the owner decides. Only an approval lets a waiting action run.
 

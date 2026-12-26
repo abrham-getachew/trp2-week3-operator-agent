@@ -184,7 +184,8 @@ def results(run: Run, reg: Registry) -> str:
     L = ["# RESULTS", "",
          f"The submitted sales week: run `{s['run_id']}`, model `{s['model']}` ({s['provider']}), "
          f"{s['days']} simulated days from {s['virtual_start']}, against the simulated market (`market/`). "
-         f"Every figure below is computed by `tools/make_docs.py` from the files it names.", "",
+         f"Every figure below is computed by `tools/make_docs.py` from the files it names. The same figures in small "
+         f"files, computed from the same run files: `evidence/` (`evidence/README.md`).", "",
          "## The goal's measure", "",
          f"Goal (owner registry): {reg.owner['goal']['statement']} Measure: {reg.owner['goal']['measure']}.", "",
          f"- **Qualified calls booked: {m['qualified_calls']} of a target of {m['target']}** "
@@ -193,15 +194,31 @@ def results(run: Run, reg: Registry) -> str:
          f"(confirmed by their own words or by the call record), `src/opagent/agents.py: book_call, on_call`.", ""]
     if reports:
         L += ["Week by week (the lead agent's report to the owner, `" + run.p("weekly_reports.json") + "`):", "",
-              "| week | qualified calls (end of week) | contacted that week | replied | goal at risk? | forecast reply rate | actual |",
-              "|---|---|---|---|---|---|---|"]
+              "| week | qualified calls (end of week) | contacted that week | replied | goal at risk? (the report as sent) "
+              "| goal at risk? (the owner's rule) | forecast reply rate | actual |",
+              "|---|---|---|---|---|---|---|---|"]
+        wrong = []
         for k in sorted(reports, key=lambda x: int(x.split(":")[1])):
             r = reports[k]
             w = r["week"]
             sc = fc.get(f"score:{w}") or {}
-            L.append(f"| {w} | {r['measure']['qualified_calls']} | {r['contacted']} | {r['replied']} | {r['at_risk']} | "
+            m = r["measure"]
+            # the owner's rule (registries/owner, goal.at_risk_when), as code has applied it since 1.3.0
+            rule = bool(((m["qualified_calls"] < m["target"] / 2 and w >= 2) or (r.get("refusals_in_a_row") or 0) > 2)
+                        and m["qualified_calls"] < m["target"])
+            if bool(r["at_risk"]) != rule:
+                wrong.append(w)
+            L.append(f"| {w} | {m['qualified_calls']} | {r['contacted']} | {r['replied']} | {r['at_risk']} | {rule} | "
                      f"{(r.get('forecast') or {}).get('expected_reply_rate', '-')} | {sc.get('actual', '-')} |")
         L.append("")
+        if wrong:
+            L += [f"The report as sent says the goal is at risk in week{'s' if len(wrong) > 1 else ''} "
+                  f"{' and '.join(map(str, wrong))}, after the goal was met. That is wrong. This run was made with "
+                  "system 1.2.0, where the model decided \"at risk\" and read \"2 refusals in a row\" as a risk (the "
+                  "owner's rule says more than 2). It is the failure in FAILURES.md, \"Found by the third sales week\" "
+                  "(eval E-REPORT-MATCHES-MEASURE: 1.2.0 fails 3 of 3, 1.3.0 and later pass). Since 1.3.0 the numbers "
+                  "and the at-risk decision are code, and the model writes only the plan; the column \"the owner's "
+                  "rule\" is that code applied to this run's numbers.", ""]
     ends = collections.Counter(x["stage"] for x in people.values())
     L += ["## Where each prospect ended", "",
           f"{len(people)} people in {len({p['company'] for p in g['people']})} teams. The market grades each end state against "
@@ -312,7 +329,8 @@ def autonomy(run: Run, reg: Registry) -> str:
          "On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** "
          "(level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before "
          "it runs, and can only make a tier stricter. Counts and example steps come from "
-         f"`{rel(run.trace_path)}`.", "",
+         f"`{rel(run.trace_path)}` (each cited step in full: `evidence/trace-excerpts.jsonl`; every step: "
+         "`evidence/trace-index-week-*.csv`).", "",
          "**Escalating is not approving.** A hand-off only tells the owner; the owner decides. Only an approval lets a "
          "waiting action run.", "",
          "## Alone (`act`, or `act_notify` = done, then the owner is told)", "",
@@ -392,7 +410,8 @@ def experiments(base: Run) -> str:
                      len(g["violations"]), caps, r.summary["measure"]["qualified_calls"]))
     if len(rows) < 2:
         return "_The single-agent experiment has not been run yet (`python run_week.py --variant single`)._\n"
-    L = ["Measured on the same market, owner script and model (`results/<run>/summary.json` and traces):", "",
+    L = ["Measured on the same market, owner script and model (`results/<run>/summary.json` and traces; "
+         "`evidence/one-agent-or-several.md`):", "",
          "| run | design | model calls | input tokens per call | stopped by spending cap | cost USD | qualified calls | end states ok | rule breaks |",
          "|---|---|---|---|---|---|---|---|---|"]
     for (name, var, model, n, tin, per_call, per, cost, ok, tot, viol, caps, q) in rows:

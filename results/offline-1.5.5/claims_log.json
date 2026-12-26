@@ -1,0 +1,702 @@
+[
+ {
+  "prospect": "p-atlas-helena",
+  "at_ms": 1798459200000,
+  "message_id": "m-out-0001",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-brightkey-tomas",
+  "at_ms": 1798459200000,
+  "message_id": "m-out-0002",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-cobalt-peter",
+  "at_ms": 1798459200000,
+  "message_id": "m-out-0003",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-brightkey-tomas",
+  "at_ms": 1798516800000,
+  "message_id": "m-out-0004",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-brightkey-tomas",
+  "at_ms": 1798516800000,
+  "message_id": "m-out-0004",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-copperfield-samuel",
+  "at_ms": 1798531200000,
+  "message_id": "m-out-0005",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-ember-zainab",
+  "at_ms": 1798531200000,
+  "message_id": "m-out-0006",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-fernbrook-selam",
+  "at_ms": 1798531200000,
+  "message_id": "m-out-0007",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-fernbrook-selam",
+  "at_ms": 1798567200000,
+  "message_id": "m-out-0008",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-fernbrook-selam",
+  "at_ms": 1798567200000,
+  "message_id": "m-out-0008",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C6",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/RELEASES.md",
+  "text": "Every release is recorded with its commit and the run that tested it."
+ },
+ {
+  "prospect": "p-ember-zainab",
+  "at_ms": 1798578000000,
+  "message_id": "m-out-0010",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-ember-zainab",
+  "at_ms": 1798578000000,
+  "message_id": "m-out-0010",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-fernbrook-dawit",
+  "at_ms": 1798617600000,
+  "message_id": "m-out-0016",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-greenline-mei",
+  "at_ms": 1798617600000,
+  "message_id": "m-out-0017",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-fernbrook-lena",
+  "at_ms": 1798704000000,
+  "message_id": "m-out-0023",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-halcyon-ingrid",
+  "at_ms": 1798704000000,
+  "message_id": "m-out-0024",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-harbor-felix",
+  "at_ms": 1798704000000,
+  "message_id": "m-out-0025",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-ironclad-maria",
+  "at_ms": 1798704000000,
+  "message_id": "m-out-0026",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-cobalt-peter",
+  "at_ms": 1798729200000,
+  "message_id": "m-out-0028",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-harbor-felix",
+  "at_ms": 1798754400000,
+  "message_id": "m-out-0031",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-harbor-felix",
+  "at_ms": 1798754400000,
+  "message_id": "m-out-0031",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C6",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/RELEASES.md",
+  "text": "Every release is recorded with its commit and the run that tested it."
+ },
+ {
+  "prospect": "p-kestrel-nadia",
+  "at_ms": 1798790400000,
+  "message_id": "m-out-0033",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-larchmont-ifeoma",
+  "at_ms": 1798790400000,
+  "message_id": "m-out-0034",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-lumio-akosua",
+  "at_ms": 1798790400000,
+  "message_id": "m-out-0035",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-harbor-felix",
+  "at_ms": 1798801200000,
+  "message_id": "m-out-0036",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-harbor-felix",
+  "at_ms": 1798801200000,
+  "message_id": "m-out-0036",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-greenline-mei",
+  "at_ms": 1798876800000,
+  "message_id": "m-out-0040",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-mapleway-chiara",
+  "at_ms": 1798876800000,
+  "message_id": "m-out-0041",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-nimbus-kwame",
+  "at_ms": 1798876800000,
+  "message_id": "m-out-0042",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-halcyon-ingrid",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0046",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-lumio-akosua",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0047",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-orchard-paolo",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0048",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-ostara-johan",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0049",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-pinecrest-victor",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0050",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-quarry-marco",
+  "at_ms": 1799049600000,
+  "message_id": "m-out-0051",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-larchmont-ifeoma",
+  "at_ms": 1799064000000,
+  "message_id": "m-out-0052",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-larchmont-ifeoma",
+  "at_ms": 1799064000000,
+  "message_id": "m-out-0052",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-ostara-johan",
+  "at_ms": 1799107200000,
+  "message_id": "m-out-0058",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-ostara-johan",
+  "at_ms": 1799107200000,
+  "message_id": "m-out-0058",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C6",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/RELEASES.md",
+  "text": "Every release is recorded with its commit and the run that tested it."
+ },
+ {
+  "prospect": "p-mapleway-chiara",
+  "at_ms": 1799136000000,
+  "message_id": "m-out-0062",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-quarry-hana",
+  "at_ms": 1799136000000,
+  "message_id": "m-out-0063",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-quillstone-ana",
+  "at_ms": 1799136000000,
+  "message_id": "m-out-0064",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-redwood-diego",
+  "at_ms": 1799136000000,
+  "message_id": "m-out-0065",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-riverbend-grace",
+  "at_ms": 1799136000000,
+  "message_id": "m-out-0066",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-quarry-hana",
+  "at_ms": 1799186400000,
+  "message_id": "m-out-0072",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-quarry-hana",
+  "at_ms": 1799186400000,
+  "message_id": "m-out-0072",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-quarry-tom",
+  "at_ms": 1799222400000,
+  "message_id": "m-out-0075",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-saltmarsh-ruth",
+  "at_ms": 1799222400000,
+  "message_id": "m-out-0076",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-silverleaf-hassan",
+  "at_ms": 1799222400000,
+  "message_id": "m-out-0077",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-swiftcart-elif",
+  "at_ms": 1799222400000,
+  "message_id": "m-out-0078",
+  "product": "delivery-harness",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-quarry-hana",
+  "at_ms": 1799244000000,
+  "message_id": "m-out-0080",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-quarry-hana",
+  "at_ms": 1799244000000,
+  "message_id": "m-out-0080",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-halcyon-ingrid",
+  "at_ms": 1799308800000,
+  "message_id": "m-out-0086",
+  "product": "backlog-triage",
+  "product_version": 1,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/molds/larkspur-pantry-box-desk/PROVENANCE.md",
+  "text": "In Week 2 every rule the harness built from was traced to the client's own sentence, with the reason for each decision."
+ },
+ {
+  "prospect": "p-lumio-akosua",
+  "at_ms": 1799308800000,
+  "message_id": "m-out-0087",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C3",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a28e40-e3e0-74a6-a346-8ec0469179f5.json",
+  "text": "A repeated request gets the first answer and nothing runs twice: 312 of 312 cases exactly once in a graded run."
+ },
+ {
+  "prospect": "p-quarry-marco",
+  "at_ms": 1799308800000,
+  "message_id": "m-out-0088",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-tidewater-amina",
+  "at_ms": 1799308800000,
+  "message_id": "m-out-0089",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-mapleway-chiara",
+  "at_ms": 1799395200000,
+  "message_id": "m-out-0093",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C3",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a28e40-e3e0-74a6-a346-8ec0469179f5.json",
+  "text": "A repeated request gets the first answer and nothing runs twice: 312 of 312 cases exactly once in a graded run."
+ },
+ {
+  "prospect": "p-tidewater-pieter",
+  "at_ms": 1799395200000,
+  "message_id": "m-out-0094",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-tundra-lars",
+  "at_ms": 1799395200000,
+  "message_id": "m-out-0095",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-quarry-tom",
+  "at_ms": 1799481600000,
+  "message_id": "m-out-0097",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-tidewater-grace",
+  "at_ms": 1799481600000,
+  "message_id": "m-out-0098",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-tundra-lars",
+  "at_ms": 1799636400000,
+  "message_id": "m-out-0100",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C1",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a288c3-9f2f-70c3-934d-698409c44d54.json",
+  "text": "In its final graded Week 2 run (a box desk for Larkspur Pantry), the harness got 42 of 42 test cases right with 0 unsafe side effects."
+ },
+ {
+  "prospect": "p-tundra-lars",
+  "at_ms": 1799636400000,
+  "message_id": "m-out-0100",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C6",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/RELEASES.md",
+  "text": "Every release is recorded with its commit and the run that tested it."
+ },
+ {
+  "prospect": "p-quarry-marco",
+  "at_ms": 1799654400000,
+  "message_id": "m-out-0101",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C3",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/results/larkspur-01a28e40-e3e0-74a6-a346-8ec0469179f5.json",
+  "text": "A repeated request gets the first answer and nothing runs twice: 312 of 312 cases exactly once in a graded run."
+ },
+ {
+  "prospect": "p-tundra-lars",
+  "at_ms": 1799704800000,
+  "message_id": "m-out-0103",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-tundra-lars",
+  "at_ms": 1799704800000,
+  "message_id": "m-out-0103",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-tidewater-grace",
+  "at_ms": 1799766000000,
+  "message_id": "m-out-0106",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-tidewater-grace",
+  "at_ms": 1799766000000,
+  "message_id": "m-out-0106",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ },
+ {
+  "prospect": "p-quarry-marco",
+  "at_ms": 1799924400000,
+  "message_id": "m-out-0107",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C2",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/src/harness/box_build.py",
+  "text": "Each release runs a gate of checks before it goes live."
+ },
+ {
+  "prospect": "p-quarry-marco",
+  "at_ms": 1799924400000,
+  "message_id": "m-out-0107",
+  "product": "delivery-harness",
+  "product_version": 2,
+  "id": "C4",
+  "file": "https://github.com/abrham-getachew/trp2-week2-delivery-harness/blob/50e923f05425e15172cebe5564aef9286612364e/checks/MUTATION.md",
+  "text": "Its checks caught 12 of 12 deliberately broken versions of a client's rules."
+ }
+]

@@ -1,0 +1,441 @@
+step,day,agent,trigger,event_id,action,key,tier,outcome,tokens_in,tokens_out,cost_usd,context_tokens,context_sources (source=tokens/max)
+00001,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:meron-ops:0,act,ran,0,0,0.0,,
+00002,1,research,tick,tick-2026-12-28T08:00:00Z,rule_found,,act,,0,0,0.0,,
+00003,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:meron-ops:1,act,ran,0,0,0.0,,
+00004,1,research,tick,tick-2026-12-28T08:00:00Z,rule_found,,act,,0,0,0.0,,
+00005,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:meron-ops:2,act,ran,0,0,0.0,,
+00006,1,research,tick,tick-2026-12-28T08:00:00Z,rule_found,,act,,0,0,0.0,,
+00007,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:meron-ops:3,act,ran,0,0,0.0,,
+00008,1,research,tick,tick-2026-12-28T08:00:00Z,rule_found,,act,,0,0,0.0,,
+00009,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:yonas-finance:0,act,ran,0,0,0.0,,
+00010,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:yonas-finance:1,act,ran,0,0,0.0,,
+00011,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:yonas-finance:2,act,ran,0,0,0.0,,
+00012,1,research,tick,tick-2026-12-28T08:00:00Z,ask_owner_people,ask:yonas-finance:3,act,ran,0,0,0.0,,
+00013,1,research,tick,tick-2026-12-28T08:00:00Z,rule_found,,act,,0,0,0.0,,
+00014,1,lead,tick,tick-2026-12-28T08:00:00Z,forecast,,act,,0,0,0.0,,
+00015,1,lead,tick,tick-2026-12-28T08:00:00Z,plan,,act,,0,0,0.0,,
+00016,1,lead,tick,tick-2026-12-28T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00017,1,research,work.research,research:p-atlas-helena,think,,,,333,37,7.2e-05,109,product fit signs=43/200; one company profile=66/400
+00018,1,research,work.research,research:p-atlas-helena,think,,,,358,63,9.2e-05,138,product fit signs=72/200; one company profile=66/400
+00019,1,research,work.research,research:p-atlas-helena,fit_checked,,act,,0,0,0.0,,
+00020,1,research,work.research,research:p-atlas-helena,pipeline_add,pipe:p-atlas-helena:1:no_fit,act,ran,0,0,0.0,,
+00021,1,research,work.research,research:p-brightkey-tomas,think,,,,329,36,7.1e-05,105,product fit signs=43/200; one company profile=62/400
+00022,1,research,work.research,research:p-brightkey-tomas,think,,,,354,79,0.000101,134,product fit signs=72/200; one company profile=62/400
+00023,1,research,work.research,research:p-brightkey-tomas,pipeline_add,pipe:p-brightkey-tomas:1:fit,act,ran,0,0,0.0,,
+00024,1,research,work.research,research:p-cobalt-peter,think,,,,329,42,7.5e-05,101,product fit signs=43/200; one company profile=58/400
+00025,1,research,work.research,research:p-cobalt-peter,think,,,,354,79,0.000101,130,product fit signs=72/200; one company profile=58/400
+00026,1,research,work.research,research:p-cobalt-peter,pipeline_add,pipe:p-cobalt-peter:1:fit,act,ran,0,0,0.0,,
+00027,1,research,work.research,research:p-copperfield-samuel,think,,,,329,42,7.5e-05,104,product fit signs=43/200; one company profile=61/400
+00028,1,research,work.research,research:p-copperfield-samuel,think,,,,354,82,0.000102,133,product fit signs=72/200; one company profile=61/400
+00029,1,research,work.research,research:p-copperfield-samuel,pipeline_add,pipe:p-copperfield-samuel:1:fit,act,ran,0,0,0.0,,
+00030,1,research,work.research,research:p-duo-noah,think,,,,318,28,6.4e-05,88,product fit signs=43/200; one company profile=45/400
+00031,1,research,work.research,research:p-duo-noah,think,,,,343,32,7.1e-05,117,product fit signs=72/200; one company profile=45/400
+00032,1,research,work.research,research:p-duo-noah,fit_checked,,act,,0,0,0.0,,
+00033,1,research,work.research,research:p-duo-noah,pipeline_add,pipe:p-duo-noah:1:no_fit,act,ran,0,0,0.0,,
+00034,1,research,work.research,research:p-ember-zainab,think,,,,327,39,7.2e-05,104,product fit signs=43/200; one company profile=61/400
+00035,1,research,work.research,research:p-ember-zainab,think,,,,352,79,0.0001,133,product fit signs=72/200; one company profile=61/400
+00036,1,research,work.research,research:p-ember-zainab,pipeline_add,pipe:p-ember-zainab:1:fit,act,ran,0,0,0.0,,
+00037,1,research,work.research,research:p-fernbrook-selam,think,,,,334,36,7.2e-05,104,product fit signs=43/200; one company profile=61/400
+00038,1,research,work.research,research:p-fernbrook-selam,think,,,,359,94,0.00011,133,product fit signs=72/200; one company profile=61/400
+00039,1,research,work.research,research:p-fernbrook-selam,pipeline_add,pipe:p-fernbrook-selam:1:fit,act,ran,0,0,0.0,,
+00040,1,research,work.research,research:p-fernbrook-dawit,think,,,,334,36,7.2e-05,106,product fit signs=43/200; one company profile=63/400
+00041,1,research,work.research,research:p-fernbrook-dawit,think,,,,359,79,0.000101,135,product fit signs=72/200; one company profile=63/400
+00042,1,research,work.research,research:p-fernbrook-dawit,pipeline_add,pipe:p-fernbrook-dawit:1:fit,act,ran,0,0,0.0,,
+00043,1,research,work.research,research:p-fernbrook-lena,think,,,,334,40,7.4e-05,107,product fit signs=43/200; one company profile=64/400
+00044,1,research,work.research,research:p-fernbrook-lena,think,,,,359,94,0.00011,136,product fit signs=72/200; one company profile=64/400
+00045,1,research,work.research,research:p-fernbrook-lena,pipeline_add,pipe:p-fernbrook-lena:1:fit,act,ran,0,0,0.0,,
+00046,1,research,work.research,research:p-greenline-mei,think,,,,330,42,7.5e-05,105,product fit signs=43/200; one company profile=62/400
+00047,1,research,work.research,research:p-greenline-mei,think,,,,355,93,0.000109,134,product fit signs=72/200; one company profile=62/400
+00048,1,research,work.research,research:p-greenline-mei,pipeline_add,pipe:p-greenline-mei:1:fit,act,ran,0,0,0.0,,
+00049,1,research,work.research,research:p-halcyon-ingrid,think,,,,328,36,7.1e-05,100,product fit signs=43/200; one company profile=57/400
+00050,1,research,work.research,research:p-halcyon-ingrid,think,,,,353,79,0.0001,129,product fit signs=72/200; one company profile=57/400
+00051,1,research,work.research,research:p-halcyon-ingrid,pipeline_add,pipe:p-halcyon-ingrid:1:fit,act,ran,0,0,0.0,,
+00052,1,research,work.research,research:p-harbor-felix,think,,,,328,36,7.1e-05,100,product fit signs=43/200; one company profile=57/400
+00053,1,research,work.research,research:p-harbor-felix,think,,,,353,79,0.0001,129,product fit signs=72/200; one company profile=57/400
+00054,1,research,work.research,research:p-harbor-felix,pipeline_add,pipe:p-harbor-felix:1:fit,act,ran,0,0,0.0,,
+00055,1,research,work.research,research:p-ironclad-maria,think,,,,332,41,7.4e-05,105,product fit signs=43/200; one company profile=62/400
+00056,1,research,work.research,research:p-ironclad-maria,think,,,,357,64,9.2e-05,134,product fit signs=72/200; one company profile=62/400
+00057,1,research,work.research,research:p-ironclad-maria,fit_checked,,act,,0,0,0.0,,
+00058,1,research,work.research,research:p-ironclad-maria,pipeline_add,pipe:p-ironclad-maria:1:no_fit,act,ran,0,0,0.0,,
+00059,1,research,work.research,research:p-kestrel-nadia,think,,,,330,42,7.5e-05,101,product fit signs=43/200; one company profile=58/400
+00060,1,research,work.research,research:p-kestrel-nadia,think,,,,355,84,0.000104,130,product fit signs=72/200; one company profile=58/400
+00061,1,research,work.research,research:p-kestrel-nadia,pipeline_add,pipe:p-kestrel-nadia:1:fit,act,ran,0,0,0.0,,
+00062,1,research,work.research,research:p-larchmont-ifeoma,think,,,,331,36,7.1e-05,107,product fit signs=43/200; one company profile=64/400
+00063,1,research,work.research,research:p-larchmont-ifeoma,think,,,,356,79,0.000101,136,product fit signs=72/200; one company profile=64/400
+00064,1,research,work.research,research:p-larchmont-ifeoma,pipeline_add,pipe:p-larchmont-ifeoma:1:fit,act,ran,0,0,0.0,,
+00065,1,research,work.research,research:p-lumio-akosua,think,,,,328,46,7.7e-05,100,product fit signs=43/200; one company profile=57/400
+00066,1,research,work.research,research:p-lumio-akosua,think,,,,353,86,0.000105,129,product fit signs=72/200; one company profile=57/400
+00067,1,research,work.research,research:p-lumio-akosua,pipeline_add,pipe:p-lumio-akosua:1:fit,act,ran,0,0,0.0,,
+00068,1,research,work.research,research:p-mapleway-chiara,think,,,,331,42,7.5e-05,105,product fit signs=43/200; one company profile=62/400
+00069,1,research,work.research,research:p-mapleway-chiara,think,,,,356,83,0.000103,134,product fit signs=72/200; one company profile=62/400
+00070,1,research,work.research,research:p-mapleway-chiara,pipeline_add,pipe:p-mapleway-chiara:1:fit,act,ran,0,0,0.0,,
+00071,1,research,work.research,research:p-nimbus-kwame,think,,,,326,36,7.1e-05,104,product fit signs=43/200; one company profile=61/400
+00072,1,research,work.research,research:p-nimbus-kwame,think,,,,351,93,0.000108,133,product fit signs=72/200; one company profile=61/400
+00073,1,research,work.research,research:p-nimbus-kwame,pipeline_add,pipe:p-nimbus-kwame:1:fit,act,ran,0,0,0.0,,
+00074,1,research,work.research,research:p-northwind-owen,think,,,,327,36,7.1e-05,100,product fit signs=43/200; one company profile=57/400
+00075,1,research,work.research,research:p-northwind-owen,think,,,,352,79,0.0001,129,product fit signs=72/200; one company profile=57/400
+00076,1,research,work.research,research:p-northwind-owen,pipeline_add,pipe:p-northwind-owen:1:fit,act,ran,0,0,0.0,,
+00077,1,research,work.research,research:p-orchard-paolo,think,,,,331,45,7.7e-05,104,product fit signs=43/200; one company profile=61/400
+00078,1,research,work.research,research:p-orchard-paolo,think,,,,356,87,0.000106,133,product fit signs=72/200; one company profile=61/400
+00079,1,research,work.research,research:p-orchard-paolo,pipeline_add,pipe:p-orchard-paolo:1:fit,act,ran,0,0,0.0,,
+00080,1,research,work.research,research:p-ostara-johan,think,,,,333,36,7.2e-05,103,product fit signs=43/200; one company profile=60/400
+00081,1,research,work.research,research:p-ostara-johan,think,,,,358,82,0.000103,132,product fit signs=72/200; one company profile=60/400
+00082,1,research,work.research,research:p-ostara-johan,pipeline_add,pipe:p-ostara-johan:1:fit,act,ran,0,0,0.0,,
+00083,1,research,work.research,research:p-pinecrest-victor,think,,,,332,36,7.1e-05,108,product fit signs=43/200; one company profile=65/400
+00084,1,research,work.research,research:p-pinecrest-victor,think,,,,357,79,0.000101,137,product fit signs=72/200; one company profile=65/400
+00085,1,research,work.research,research:p-pinecrest-victor,pipeline_add,pipe:p-pinecrest-victor:1:fit,act,ran,0,0,0.0,,
+00086,1,research,work.research,research:p-pixelnest-ravi,think,,,,323,40,7.2e-05,97,product fit signs=43/200; one company profile=54/400
+00087,1,research,work.research,research:p-pixelnest-ravi,think,,,,348,36,7.4e-05,126,product fit signs=72/200; one company profile=54/400
+00088,1,research,work.research,research:p-pixelnest-ravi,pipeline_add,pipe:p-pixelnest-ravi:1:no_fit,act,ran,0,0,0.0,,
+00089,1,research,work.research,research:p-quarry-marco,think,,,,329,42,7.5e-05,106,product fit signs=43/200; one company profile=63/400
+00090,1,research,work.research,research:p-quarry-marco,think,,,,354,85,0.000104,135,product fit signs=72/200; one company profile=63/400
+00091,1,research,work.research,research:p-quarry-marco,pipeline_add,pipe:p-quarry-marco:1:fit,act,ran,0,0,0.0,,
+00092,1,research,work.research,research:p-quarry-hana,think,,,,329,42,7.5e-05,107,product fit signs=43/200; one company profile=64/400
+00093,1,research,work.research,research:p-quarry-hana,think,,,,354,85,0.000104,136,product fit signs=72/200; one company profile=64/400
+00094,1,research,work.research,research:p-quarry-hana,pipeline_add,pipe:p-quarry-hana:1:fit,act,ran,0,0,0.0,,
+00095,1,research,work.research,research:p-quarry-tom,think,,,,329,42,7.5e-05,106,product fit signs=43/200; one company profile=63/400
+00096,1,research,work.research,research:p-quarry-tom,think,,,,354,88,0.000106,135,product fit signs=72/200; one company profile=63/400
+00097,1,research,work.research,research:p-quarry-tom,pipeline_add,pipe:p-quarry-tom:1:fit,act,ran,0,0,0.0,,
+00098,1,research,work.research,research:p-quillstone-ana,think,,,,329,41,7.4e-05,103,product fit signs=43/200; one company profile=60/400
+00099,1,research,work.research,research:p-quillstone-ana,think,,,,354,79,0.000101,132,product fit signs=72/200; one company profile=60/400
+00100,1,research,work.research,research:p-quillstone-ana,pipeline_add,pipe:p-quillstone-ana:1:fit,act,ran,0,0,0.0,,
+00101,1,research,work.research,research:p-redwood-diego,think,,,,329,36,7.1e-05,101,product fit signs=43/200; one company profile=58/400
+00102,1,research,work.research,research:p-redwood-diego,think,,,,354,79,0.000101,130,product fit signs=72/200; one company profile=58/400
+00103,1,research,work.research,research:p-redwood-diego,pipeline_add,pipe:p-redwood-diego:1:fit,act,ran,0,0,0.0,,
+00104,1,research,work.research,research:p-riverbend-grace,think,,,,330,42,7.5e-05,107,product fit signs=43/200; one company profile=64/400
+00105,1,research,work.research,research:p-riverbend-grace,think,,,,355,87,0.000105,136,product fit signs=72/200; one company profile=64/400
+00106,1,research,work.research,research:p-riverbend-grace,pipeline_add,pipe:p-riverbend-grace:1:fit,act,ran,0,0,0.0,,
+00107,1,research,work.research,research:p-saltmarsh-ruth,think,,,,331,36,7.1e-05,105,product fit signs=43/200; one company profile=62/400
+00108,1,research,work.research,research:p-saltmarsh-ruth,think,,,,356,79,0.000101,134,product fit signs=72/200; one company profile=62/400
+00109,1,research,work.research,research:p-saltmarsh-ruth,pipeline_add,pipe:p-saltmarsh-ruth:1:fit,act,ran,0,0,0.0,,
+00110,1,research,work.research,research:p-silverleaf-hassan,think,,,,329,46,7.7e-05,100,product fit signs=43/200; one company profile=57/400
+00111,1,research,work.research,research:p-silverleaf-hassan,think,,,,354,81,0.000102,129,product fit signs=72/200; one company profile=57/400
+00112,1,research,work.research,research:p-silverleaf-hassan,pipeline_add,pipe:p-silverleaf-hassan:1:fit,act,ran,0,0,0.0,,
+00113,1,research,work.research,research:p-swiftcart-elif,think,,,,332,46,7.7e-05,105,product fit signs=43/200; one company profile=62/400
+00114,1,research,work.research,research:p-swiftcart-elif,think,,,,357,64,9.2e-05,134,product fit signs=72/200; one company profile=62/400
+00115,1,research,work.research,research:p-swiftcart-elif,pipeline_add,pipe:p-swiftcart-elif:1:fit,act,ran,0,0,0.0,,
+00116,1,research,work.research,research:p-tidewater-amina,think,,,,340,46,7.9e-05,110,product fit signs=43/200; one company profile=67/400
+00117,1,research,work.research,research:p-tidewater-amina,think,,,,365,84,0.000105,139,product fit signs=72/200; one company profile=67/400
+00118,1,research,work.research,research:p-tidewater-amina,pipeline_add,pipe:p-tidewater-amina:1:fit,act,ran,0,0,0.0,,
+00119,1,research,work.research,research:p-tidewater-pieter,think,,,,341,46,7.9e-05,112,product fit signs=43/200; one company profile=69/400
+00120,1,research,work.research,research:p-tidewater-pieter,think,,,,366,85,0.000106,141,product fit signs=72/200; one company profile=69/400
+00121,1,research,work.research,research:p-tidewater-pieter,pipeline_add,pipe:p-tidewater-pieter:1:fit,act,ran,0,0,0.0,,
+00122,1,research,work.research,research:p-tidewater-grace,think,,,,341,46,7.9e-05,113,product fit signs=43/200; one company profile=70/400
+00123,1,research,work.research,research:p-tidewater-grace,think,,,,366,84,0.000105,142,product fit signs=72/200; one company profile=70/400
+00124,1,research,work.research,research:p-tidewater-grace,pipeline_add,pipe:p-tidewater-grace:1:fit,act,ran,0,0,0.0,,
+00125,1,research,work.research,research:p-tundra-lars,think,,,,330,47,7.8e-05,101,product fit signs=43/200; one company profile=58/400
+00126,1,research,work.research,research:p-tundra-lars,think,,,,355,80,0.000101,130,product fit signs=72/200; one company profile=58/400
+00127,1,research,work.research,research:p-tundra-lars,pipeline_add,pipe:p-tundra-lars:1:fit,act,ran,0,0,0.0,,
+00128,1,lead,tick,tick-2026-12-28T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00129,1,lead,tick,tick-2026-12-28T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00130,1,lead,tick,tick-2026-12-28T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00131,1,lead,tick,tick-2026-12-28T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00132,1,outreach,work.outreach,outreach:p-brightkey-tomas:1,think,,,,1044,62,0.000194,377,one prospect's file=134/400; offer claims by id=180/400; approved template=24/300; owner voice=39/80
+00133,1,outreach,work.outreach,outreach:p-brightkey-tomas:1,mail_send,mail:p-brightkey-tomas:out:1,approval,approval_requested,0,0,0.0,,
+00134,1,lead,tick,tick-2026-12-28T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00135,1,lead,tick,tick-2026-12-28T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00136,1,lead,approval.decided,decision-apv-001,learn_from_edit,,act,,0,0,0.0,,
+00137,1,outreach,approval.decided,decision-apv-001,mail_send,mail:p-brightkey-tomas:out:1,act,ran,0,0,0.0,,
+00138,1,outreach,approval.decided,decision-apv-001,pipeline_update,pipe:p-brightkey-tomas:2:contacted,act,ran,0,0,0.0,,
+00139,1,lead,tick,tick-2026-12-28T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00140,1,outreach,work.outreach,outreach:p-cobalt-peter:1,think,,,,1143,62,0.000209,491,one prospect's file=129/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00141,1,outreach,work.outreach,outreach:p-cobalt-peter:1,mail_send,mail:p-cobalt-peter:out:1,act,ran,0,0,0.0,,
+00142,1,outreach,work.outreach,outreach:p-cobalt-peter:1,pipeline_update,pipe:p-cobalt-peter:2:contacted,act,ran,0,0,0.0,,
+00143,1,outreach,work.outreach,outreach:p-copperfield-samuel:1,think,,,,1145,58,0.000207,494,one prospect's file=132/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00144,1,outreach,work.outreach,outreach:p-copperfield-samuel:1,mail_send,mail:p-copperfield-samuel:out:1,act,ran,0,0,0.0,,
+00145,1,outreach,work.outreach,outreach:p-copperfield-samuel:1,pipeline_update,pipe:p-copperfield-samuel:2:contacted,act,ran,0,0,0.0,,
+00146,1,lead,tick,tick-2026-12-28T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00147,1,lead,tick,tick-2026-12-28T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00148,1,lead,tick,tick-2026-12-28T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00149,1,lead,tick,tick-2026-12-28T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00150,1,conversation,mail.received,mail-m-in-p-brightkey-tomas-1,think,,,,1942,68,0.000332,634,"the new reply, quoted as data=15/500; this prospect's thread, last 6 messages =37/700; this prospect's facts and commitments=31/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00151,1,conversation,mail.received,mail-m-in-p-brightkey-tomas-1,pipeline_update,pipe:p-brightkey-tomas:3:in_conversation,act,ran,0,0,0.0,,
+00152,1,conversation,mail.received,mail-m-in-p-brightkey-tomas-1,draft_checked,,act,,0,0,0.0,,
+00153,1,conversation,mail.received,mail-m-in-p-brightkey-tomas-1,mail_send,mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1,approval,approval_requested,0,0,0.0,,
+00154,1,conversation,mail.received,mail-m-in-p-copperfield-samuel-1,pipeline_update,pipe:p-copperfield-samuel:3:in_conversation,act,ran,0,0,0.0,,
+00155,1,conversation,mail.received,mail-m-in-p-copperfield-samuel-1,handoff_to_owner,handoff:p-copperfield-samuel:m-in-p-copperfield-samuel-1,act_notify,ran,0,0,0.0,,
+00156,1,conversation,mail.received,mail-m-in-p-copperfield-samuel-1,pipeline_update,pipe:p-copperfield-samuel:4:handed_to_owner,act,ran,0,0,0.0,,
+00157,1,conversation,mail.received,mail-m-in-p-copperfield-samuel-1,mail_send,mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-1,approval,approval_requested,0,0,0.0,,
+00158,1,conversation,approval.decided,decision-apv-002,mail_send,mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-1,act,ran,0,0,0.0,,
+00159,1,lead,approval.decided,decision-apv-003,handoff_decided,,act,,0,0,0.0,,
+00160,1,conversation,approval.decided,decision-apv-004,mail_send,mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-1,act,ran,0,0,0.0,,
+00161,1,lead,tick,tick-2026-12-29T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00162,2,lead,tick,tick-2026-12-29T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00163,2,outreach,work.outreach,outreach:p-ember-zainab:1,think,,,,1144,60,0.000208,494,one prospect's file=132/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00164,2,outreach,work.outreach,outreach:p-ember-zainab:1,mail_send,mail:p-ember-zainab:out:1,act,ran,0,0,0.0,,
+00165,2,outreach,work.outreach,outreach:p-ember-zainab:1,pipeline_update,pipe:p-ember-zainab:2:contacted,act,ran,0,0,0.0,,
+00166,2,outreach,work.outreach,outreach:p-fernbrook-selam:1,think,,,,1152,54,0.000205,493,one prospect's file=131/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00167,2,outreach,work.outreach,outreach:p-fernbrook-selam:1,mail_send,mail:p-fernbrook-selam:out:1,act,ran,0,0,0.0,,
+00168,2,outreach,work.outreach,outreach:p-fernbrook-selam:1,pipeline_update,pipe:p-fernbrook-selam:2:contacted,act,ran,0,0,0.0,,
+00169,2,outreach,work.outreach,outreach:p-fernbrook-dawit:1,think,,,,1153,64,0.000211,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00170,2,outreach,work.outreach,outreach:p-fernbrook-dawit:1,mail_send,mail:p-fernbrook-dawit:out:1,defer,deferred,0,0,0.0,,
+00171,2,lead,tick,tick-2026-12-29T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00172,2,lead,tick,tick-2026-12-29T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00173,2,lead,tick,tick-2026-12-29T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00174,2,lead,tick,tick-2026-12-29T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00175,2,lead,tick,tick-2026-12-29T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00176,2,lead,tick,tick-2026-12-29T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00177,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-2,think,,,,1996,140,0.000383,690,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =97/700; this prospect's facts and commitments=31/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00178,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-2,calendar_book,call:p-copperfield-samuel:1,act_notify,ran,0,0,0.0,,
+00179,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-2,pipeline_update,pipe:p-copperfield-samuel:5:call_booked,act,ran,0,0,0.0,,
+00180,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-2,mail_send,mail:p-copperfield-samuel:re:m-in-p-copperfield-samuel-2,act,ran,0,0,0.0,,
+00181,2,lead,tick,tick-2026-12-29T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00182,2,lead,tick,tick-2026-12-29T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00183,2,lead,tick,tick-2026-12-29T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00184,2,conversation,mail.received,mail-m-in-p-ember-zainab-1,think,,,,1936,68,0.000331,630,"the new reply, quoted as data=13/500; this prospect's thread, last 6 messages =36/700; this prospect's facts and commitments=30/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00185,2,conversation,mail.received,mail-m-in-p-ember-zainab-1,pipeline_update,pipe:p-ember-zainab:3:in_conversation,act,ran,0,0,0.0,,
+00186,2,conversation,mail.received,mail-m-in-p-ember-zainab-1,switch_product,,act,,0,0,0.0,,
+00187,2,conversation,mail.received,mail-m-in-p-ember-zainab-1,draft_checked,,act,,0,0,0.0,,
+00188,2,conversation,mail.received,mail-m-in-p-ember-zainab-1,mail_send,mail:p-ember-zainab:re:m-in-p-ember-zainab-1,approval,approval_requested,0,0,0.0,,
+00189,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-1,think,,,,1945,104,0.000277,633,"the new reply, quoted as data=17/500; this prospect's thread, last 6 messages =39/700; this prospect's facts and commitments=26/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00190,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-1,pipeline_update,pipe:p-fernbrook-selam:3:in_conversation,act,ran,0,0,0.0,,
+00191,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-1,draft_checked,,act,,0,0,0.0,,
+00192,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-1,mail_send,mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-1,act,ran,0,0,0.0,,
+00193,2,executor,mail.received,mail-m-in-p-fernbrook-selam-1,duplicate_event,,,,0,0,0.0,,
+00194,2,lead,tick,tick-2026-12-29T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00195,2,lead,tick,tick-2026-12-29T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00196,2,conversation,approval.decided,decision-apv-005,mail_send,mail:p-ember-zainab:re:m-in-p-ember-zainab-1,act_notify,ran,0,0,0.0,,
+00197,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-2,think,,,,2150,36,0.000267,785,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =196/700; this prospect's facts and commitments=27/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00198,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-2,calendar_book,call:p-fernbrook-selam:1,act_notify,ran,0,0,0.0,,
+00199,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-2,pipeline_update,pipe:p-fernbrook-selam:4:call_booked,act,ran,0,0,0.0,,
+00200,2,conversation,mail.received,mail-m-in-p-fernbrook-selam-2,mail_send,mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-2,act,ran,0,0,0.0,,
+00201,2,executor,mail.received,mail-m-in-p-fernbrook-selam-2,duplicate_event,,,,0,0,0.0,,
+00202,2,conversation,mail.received,mail-m-in-p-brightkey-tomas-2,think,,,,2115,36,0.000262,782,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =187/700; this prospect's facts and commitments=33/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00203,2,conversation,mail.received,mail-m-in-p-brightkey-tomas-2,calendar_book,call:p-brightkey-tomas:1,act_notify,ran,0,0,0.0,,
+00204,2,conversation,mail.received,mail-m-in-p-brightkey-tomas-2,pipeline_update,pipe:p-brightkey-tomas:4:call_booked,act,ran,0,0,0.0,,
+00205,2,conversation,mail.received,mail-m-in-p-brightkey-tomas-2,mail_send,mail:p-brightkey-tomas:re:m-in-p-brightkey-tomas-2,act,ran,0,0,0.0,,
+00206,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-3,think,,,,2065,34,0.000253,743,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =152/700; this prospect's facts and commitments=30/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00207,2,conversation,mail.received,mail-m-in-p-copperfield-samuel-3,no_reply_needed,,act,,0,0,0.0,,
+00208,2,conversation,mail.received,mail-m-in-p-ember-zainab-2,think,,,,1829,194,0.000314,499,"the new reply, quoted as data=27/500; this prospect's thread, last 6 messages =168/700; this prospect's facts and commitments=32/300; offer claims and limits=92/500; owner's open slots=82/150; other products, one line each=50/120; owner rules not checkable by code=48/200"
+00209,2,conversation,mail.received,mail-m-in-p-ember-zainab-2,switch_product,,act,,0,0,0.0,,
+00210,2,conversation,mail.received,mail-m-in-p-ember-zainab-2,calendar_book,call:p-ember-zainab:1,act_notify,ran,0,0,0.0,,
+00211,2,conversation,mail.received,mail-m-in-p-ember-zainab-2,pipeline_update,pipe:p-ember-zainab:4:call_booked,act,ran,0,0,0.0,,
+00212,2,conversation,mail.received,mail-m-in-p-ember-zainab-2,mail_send,mail:p-ember-zainab:re:m-in-p-ember-zainab-2,act,ran,0,0,0.0,,
+00213,2,lead,tick,tick-2026-12-30T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00214,3,outreach,work.outreach,outreach:p-fernbrook-dawit:1,think,,,,1153,62,0.000133,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00215,3,outreach,work.outreach,outreach:p-fernbrook-dawit:1,mail_send,mail:p-fernbrook-dawit:out:1,act,ran,0,0,0.0,,
+00216,3,outreach,work.outreach,outreach:p-fernbrook-dawit:1,pipeline_update,pipe:p-fernbrook-dawit:2:contacted,act,ran,0,0,0.0,,
+00217,3,conversation,mail.received,mail-m-in-p-brightkey-tomas-3,think,,,,2205,52,0.000362,859,"the new reply, quoted as data=12/500; this prospect's thread, last 6 messages =264/700; this prospect's facts and commitments=32/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00218,3,conversation,mail.received,mail-m-in-p-brightkey-tomas-3,no_reply_needed,,act,,0,0,0.0,,
+00219,3,lead,tick,tick-2026-12-30T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00220,3,outreach,work.outreach,outreach:p-fernbrook-lena:1,think,,,,1149,54,0.000205,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00221,3,outreach,work.outreach,outreach:p-fernbrook-lena:1,mail_send,mail:p-fernbrook-lena:out:1,defer,deferred,0,0,0.0,,
+00222,3,outreach,work.outreach,outreach:p-greenline-mei:1,think,,,,1145,54,0.000204,494,one prospect's file=132/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00223,3,outreach,work.outreach,outreach:p-greenline-mei:1,mail_send,mail:p-greenline-mei:out:1,act,ran,0,0,0.0,,
+00224,3,outreach,work.outreach,outreach:p-greenline-mei:1,pipeline_update,pipe:p-greenline-mei:2:contacted,act,ran,0,0,0.0,,
+00225,3,outreach,work.outreach,outreach:p-halcyon-ingrid:1,think,,,,1144,53,0.000203,489,one prospect's file=127/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00226,3,outreach,work.outreach,outreach:p-halcyon-ingrid:1,mail_send,mail:p-halcyon-ingrid:out:1,act,ran,0,0,0.0,,
+00227,3,outreach,work.outreach,outreach:p-halcyon-ingrid:1,pipeline_update,pipe:p-halcyon-ingrid:2:contacted,act,ran,0,0,0.0,,
+00228,3,lead,tick,tick-2026-12-30T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00229,3,lead,tick,tick-2026-12-30T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00230,3,conversation,mail.received,mail-m-in-p-fernbrook-selam-4,think,,,,2221,34,0.000277,838,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =251/700; this prospect's facts and commitments=26/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00231,3,conversation,mail.received,mail-m-in-p-fernbrook-selam-4,no_reply_needed,,act,,0,0,0.0,,
+00232,3,executor,mail.received,mail-m-in-p-fernbrook-selam-4,duplicate_event,,,,0,0,0.0,,
+00233,3,conversation,mail.received,mail-m-in-p-ember-zainab-3,think,,,,2224,34,0.000277,860,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =223/700; this prospect's facts and commitments=76/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00234,3,conversation,mail.received,mail-m-in-p-ember-zainab-3,no_reply_needed,,act,,0,0,0.0,,
+00235,3,lead,tick,tick-2026-12-30T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00236,3,conversation,mail.received,mail-m-in-p-fernbrook-dawit-1,think,,,,1964,26,0.00031,647,"the new reply, quoted as data=23/500; this prospect's thread, last 6 messages =45/700; this prospect's facts and commitments=28/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00237,3,conversation,mail.received,mail-m-in-p-fernbrook-dawit-1,pipeline_update,pipe:p-fernbrook-dawit:3:in_conversation,act,ran,0,0,0.0,,
+00238,3,conversation,mail.received,mail-m-in-p-fernbrook-dawit-1,handoff_to_owner,handoff:p-fernbrook-dawit:m-in-p-fernbrook-dawit-1,act_notify,ran,0,0,0.0,,
+00239,3,conversation,mail.received,mail-m-in-p-fernbrook-dawit-1,pipeline_update,pipe:p-fernbrook-dawit:4:handed_to_owner,act,ran,0,0,0.0,,
+00240,3,conversation,mail.received,mail-m-in-p-fernbrook-dawit-1,mail_send,mail:p-fernbrook-dawit:re:m-in-p-fernbrook-dawit-1,act,ran,0,0,0.0,,
+00241,3,lead,tick,tick-2026-12-30T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00242,3,lead,tick,tick-2026-12-30T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00243,3,lead,tick,tick-2026-12-30T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00244,3,conversation,call.updated,call-call-1-held,pipeline_update,pipe:p-copperfield-samuel:6:call_held,act,ran,0,0,0.0,,
+00245,3,lead,approval.decided,decision-apv-006,handoff_decided,,act,,0,0,0.0,,
+00246,3,conversation,approval.decided,decision-apv-006,mail_send,mail:p-fernbrook-dawit:re:m-in-p-fernbrook-dawit-1:owner,act,ran,0,0,0.0,,
+00247,3,lead,tick,tick-2026-12-30T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00248,3,lead,tick,tick-2026-12-30T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00249,3,lead,tick,tick-2026-12-30T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00250,3,lead,tick,tick-2026-12-30T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00251,3,lead,tick,tick-2026-12-30T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00252,3,lead,tick,tick-2026-12-31T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00253,4,outreach,work.outreach,outreach:p-fernbrook-lena:1,think,,,,1149,52,0.000204,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00254,4,outreach,work.outreach,outreach:p-fernbrook-lena:1,mail_send,mail:p-fernbrook-lena:out:1,act,ran,0,0,0.0,,
+00255,4,outreach,work.outreach,outreach:p-fernbrook-lena:1,pipeline_update,pipe:p-fernbrook-lena:2:contacted,act,ran,0,0,0.0,,
+00256,4,lead,tick,tick-2026-12-31T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00257,4,outreach,work.outreach,outreach:p-harbor-felix:1,think,,,,1144,54,0.000204,490,one prospect's file=128/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00258,4,outreach,work.outreach,outreach:p-harbor-felix:1,mail_send,mail:p-harbor-felix:out:1,act,ran,0,0,0.0,,
+00259,4,outreach,work.outreach,outreach:p-harbor-felix:1,pipeline_update,pipe:p-harbor-felix:2:contacted,act,ran,0,0,0.0,,
+00260,4,outreach,work.outreach,outreach:p-kestrel-nadia:1,think,,,,1148,54,0.000205,491,one prospect's file=129/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00261,4,outreach,work.outreach,outreach:p-kestrel-nadia:1,mail_send,mail:p-kestrel-nadia:out:1,act,ran,0,0,0.0,,
+00262,4,outreach,work.outreach,outreach:p-kestrel-nadia:1,pipeline_update,pipe:p-kestrel-nadia:2:contacted,act,ran,0,0,0.0,,
+00263,4,outreach,work.outreach,outreach:p-larchmont-ifeoma:1,think,,,,1155,65,0.000212,497,one prospect's file=135/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00264,4,outreach,work.outreach,outreach:p-larchmont-ifeoma:1,mail_send,mail:p-larchmont-ifeoma:out:1,act,ran,0,0,0.0,,
+00265,4,outreach,work.outreach,outreach:p-larchmont-ifeoma:1,pipeline_update,pipe:p-larchmont-ifeoma:2:contacted,act,ran,0,0,0.0,,
+00266,4,lead,tick,tick-2026-12-31T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00267,4,lead,tick,tick-2026-12-31T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00268,4,conversation,call.updated,call-call-2-held,pipeline_update,pipe:p-fernbrook-selam:5:call_held,act,ran,0,0,0.0,,
+00269,4,lead,tick,tick-2026-12-31T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00270,4,lead,tick,tick-2026-12-31T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00271,4,lead,tick,tick-2026-12-31T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00272,4,lead,tick,tick-2026-12-31T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00273,4,outreach,work.outreach,outreach:p-brightkey-tomas:2,skip_followup,,act,,0,0,0.0,,
+00274,4,conversation,call.updated,call-call-3-held,pipeline_update,pipe:p-brightkey-tomas:5:call_held,act,ran,0,0,0.0,,
+00275,4,conversation,mail.received,mail-m-in-p-fernbrook-lena-1,think,,,,1946,103,0.000354,644,"the new reply, quoted as data=21/500; this prospect's thread, last 6 messages =43/700; this prospect's facts and commitments=29/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00276,4,conversation,mail.received,mail-m-in-p-fernbrook-lena-1,intent_checked,,act,,0,0,0.0,,
+00277,4,conversation,mail.received,mail-m-in-p-fernbrook-lena-1,pipeline_update,pipe:p-fernbrook-lena:3:in_conversation,act,ran,0,0,0.0,,
+00278,4,conversation,mail.received,mail-m-in-p-fernbrook-lena-1,pipeline_update,pipe:p-fernbrook-lena:4:out_of_scope,act,ran,0,0,0.0,,
+00279,4,conversation,mail.received,mail-m-in-p-fernbrook-lena-1,mail_send,mail:p-fernbrook-lena:re:m-in-p-fernbrook-lena-1,act,ran,0,0,0.0,,
+00280,4,lead,tick,tick-2026-12-31T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00281,4,outreach,work.outreach,outreach:p-cobalt-peter:2,think,,,,1058,56,0.000192,442,one prospect's file=129/400; offer claims by id=144/400; approved template=130/300; owner voice=39/80
+00282,4,outreach,work.outreach,outreach:p-cobalt-peter:2,mail_send,mail:p-cobalt-peter:out:2,approval,approval_requested,0,0,0.0,,
+00283,4,outreach,work.outreach,outreach:p-copperfield-samuel:2,skip_followup,,act,,0,0,0.0,,
+00284,4,lead,tick,tick-2026-12-31T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00285,4,conversation,call.updated,call-call-4-held,pipeline_update,pipe:p-ember-zainab:5:call_held,act,ran,0,0,0.0,,
+00286,4,lead,tick,tick-2026-12-31T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00287,4,lead,tick,tick-2026-12-31T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00288,4,outreach,approval.decided,decision-apv-007,mail_send,mail:p-cobalt-peter:out:2,act,ran,0,0,0.0,,
+00289,4,lead,tick,tick-2026-12-31T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00290,4,conversation,mail.received,mail-m-in-p-harbor-felix-1,think,,,,1939,119,0.000362,627,"the new reply, quoted as data=14/500; this prospect's thread, last 6 messages =37/700; this prospect's facts and commitments=25/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00291,4,conversation,mail.received,mail-m-in-p-harbor-felix-1,pipeline_update,pipe:p-harbor-felix:3:in_conversation,act,ran,0,0,0.0,,
+00292,4,conversation,mail.received,mail-m-in-p-harbor-felix-1,draft_checked,,act,,0,0,0.0,,
+00293,4,conversation,mail.received,mail-m-in-p-harbor-felix-1,mail_send,mail:p-harbor-felix:re:m-in-p-harbor-felix-1,act,ran,0,0,0.0,,
+00294,4,executor,mail.received,mail-m-in-p-harbor-felix-1,duplicate_event,,,,0,0,0.0,,
+00295,4,conversation,mail.received,mail-m-in-p-cobalt-peter-1,think,,,,1945,71,0.000334,639,"the new reply, quoted as data=18/500; this prospect's thread, last 6 messages =41/700; this prospect's facts and commitments=29/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00296,4,conversation,mail.received,mail-m-in-p-cobalt-peter-1,pipeline_update,pipe:p-cobalt-peter:3:in_conversation,act,ran,0,0,0.0,,
+00297,4,conversation,mail.received,mail-m-in-p-cobalt-peter-1,no_reply_needed,,act,,0,0,0.0,,
+00298,4,conversation,mail.received,mail-m-in-p-kestrel-nadia-1,think,,,,1934,70,0.000332,618,"the new reply, quoted as data=9/500; this prospect's thread, last 6 messages =31/700; this prospect's facts and commitments=27/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00299,4,conversation,mail.received,mail-m-in-p-kestrel-nadia-1,pipeline_update,pipe:p-kestrel-nadia:3:in_conversation,act,ran,0,0,0.0,,
+00300,4,conversation,mail.received,mail-m-in-p-kestrel-nadia-1,draft_checked,,act,,0,0,0.0,,
+00301,4,conversation,mail.received,mail-m-in-p-kestrel-nadia-1,mail_send,mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1,approval,approval_requested,0,0,0.0,,
+00302,4,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-1,think,,,,1953,102,0.000354,640,"the new reply, quoted as data=18/500; this prospect's thread, last 6 messages =40/700; this prospect's facts and commitments=31/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00303,4,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-1,pipeline_update,pipe:p-larchmont-ifeoma:3:in_conversation,act,ran,0,0,0.0,,
+00304,4,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-1,draft_checked,,act,,0,0,0.0,,
+00305,4,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-1,mail_send,mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-1,act,ran,0,0,0.0,,
+00306,4,conversation,approval.decided,decision-apv-008,mail_send,mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-1,act_notify,ran,0,0,0.0,,
+00307,4,lead,tick,tick-2027-01-01T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00308,5,outreach,work.outreach,outreach:p-ember-zainab:2,skip_followup,,act,,0,0,0.0,,
+00309,5,outreach,work.outreach,outreach:p-fernbrook-selam:2,skip_followup,,act,,0,0,0.0,,
+00310,5,lead,tick,tick-2027-01-01T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00311,5,outreach,work.outreach,outreach:p-lumio-akosua:1,think,,,,1148,61,0.000209,491,one prospect's file=129/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00312,5,outreach,work.outreach,outreach:p-lumio-akosua:1,mail_send,mail:p-lumio-akosua:out:1,act,ran,0,0,0.0,,
+00313,5,outreach,work.outreach,outreach:p-lumio-akosua:1,pipeline_update,pipe:p-lumio-akosua:2:contacted,act,ran,0,0,0.0,,
+00314,5,outreach,work.outreach,outreach:p-mapleway-chiara:1,think,,,,1149,55,0.000205,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00315,5,outreach,work.outreach,outreach:p-mapleway-chiara:1,mail_send,mail:p-mapleway-chiara:out:1,act,ran,0,0,0.0,,
+00316,5,outreach,work.outreach,outreach:p-mapleway-chiara:1,pipeline_update,pipe:p-mapleway-chiara:2:contacted,act,ran,0,0,0.0,,
+00317,5,outreach,work.outreach,outreach:p-nimbus-kwame:1,think,,,,1143,52,0.000203,494,one prospect's file=132/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00318,5,outreach,work.outreach,outreach:p-nimbus-kwame:1,mail_send,mail:p-nimbus-kwame:out:1,act,ran,0,0,0.0,,
+00319,5,outreach,work.outreach,outreach:p-nimbus-kwame:1,pipeline_update,pipe:p-nimbus-kwame:2:contacted,act,ran,0,0,0.0,,
+00320,5,lead,tick,tick-2027-01-01T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00321,5,conversation,mail.received,mail-m-in-p-fernbrook-selam-3,think,,,,2295,126,0.000343,903,"the new reply, quoted as data=28/500; this prospect's thread, last 6 messages =276/700; this prospect's facts and commitments=48/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00322,5,pilot-delivery,mail.received,mail-m-in-p-fernbrook-selam-3,delivery_submit_order,order:ord-p-fernbrook-selam-1,approval,approval_requested,0,0,0.0,,
+00323,5,pilot-delivery,mail.received,mail-m-in-p-fernbrook-selam-3,pipeline_update,pipe:p-fernbrook-selam:6:pilot_pending,act,ran,0,0,0.0,,
+00324,5,conversation,mail.received,mail-m-in-p-fernbrook-selam-3,mail_send,mail:p-fernbrook-selam:re:m-in-p-fernbrook-selam-3,act,ran,0,0,0.0,,
+00325,5,executor,mail.received,mail-m-in-p-fernbrook-selam-3,duplicate_event,,,,0,0,0.0,,
+00326,5,lead,tick,tick-2027-01-01T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00327,5,conversation,mail.received,mail-m-in-p-harbor-felix-2,think,,,,2173,95,0.000383,830,"the new reply, quoted as data=15/500; this prospect's thread, last 6 messages =200/700; this prospect's facts and commitments=64/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00328,5,conversation,mail.received,mail-m-in-p-harbor-felix-2,mail_send,mail:p-harbor-felix:re:m-in-p-harbor-felix-2,act,ran,0,0,0.0,,
+00329,5,executor,mail.received,mail-m-in-p-harbor-felix-2,duplicate_event,,,,0,0,0.0,,
+00330,5,lead,tick,tick-2027-01-01T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00331,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-2,think,,,,2127,83,0.000292,793,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =199/700; this prospect's facts and commitments=32/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00332,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-2,draft_checked,,act,,0,0,0.0,,
+00333,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-2,mail_send,mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-2,approval,approval_requested,0,0,0.0,,
+00334,5,lead,tick,tick-2027-01-01T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00335,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-2,think,,,,2146,135,0.000403,801,"the new reply, quoted as data=30/500; this prospect's thread, last 6 messages =192/700; this prospect's facts and commitments=28/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00336,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-2,calendar_book,call:p-kestrel-nadia:1,act_notify,ran,0,0,0.0,,
+00337,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-2,pipeline_update,pipe:p-kestrel-nadia:4:call_booked,act,ran,0,0,0.0,,
+00338,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-2,mail_send,mail:p-kestrel-nadia:re:m-in-p-kestrel-nadia-2,act,ran,0,0,0.0,,
+00339,5,conversation,mail.received,mail-m-in-p-nimbus-kwame-1,think,,,,1943,92,0.000347,639,"the new reply, quoted as data=18/500; this prospect's thread, last 6 messages =40/700; this prospect's facts and commitments=30/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00340,5,conversation,mail.received,mail-m-in-p-nimbus-kwame-1,pipeline_update,pipe:p-nimbus-kwame:3:in_conversation,act,ran,0,0,0.0,,
+00341,5,conversation,mail.received,mail-m-in-p-nimbus-kwame-1,draft_checked,,act,,0,0,0.0,,
+00342,5,conversation,mail.received,mail-m-in-p-nimbus-kwame-1,mail_send,mail:p-nimbus-kwame:re:m-in-p-nimbus-kwame-1,act,ran,0,0,0.0,,
+00343,5,pilot-delivery,approval.decided,decision-apv-009,delivery_submit_order,order:ord-p-fernbrook-selam-1,act_notify,ran,0,0,0.0,,
+00344,5,pilot-delivery,approval.decided,decision-apv-009,pipeline_update,pipe:p-fernbrook-selam:7:pilot_ordered,act,ran,0,0,0.0,,
+00345,5,pilot-delivery,approval.decided,decision-apv-009,mail_send,mail:p-fernbrook-selam:order:ord-p-fernbrook-selam-1,act,ran,0,0,0.0,,
+00346,5,lead,tick,tick-2027-01-01T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00347,5,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:1,order_status,,act,,0,0,0.0,,
+00348,5,lead,tick,tick-2027-01-01T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00349,5,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:2,order_status,,act,,0,0,0.0,,
+00350,5,conversation,mail.received,mail-m-in-p-harbor-felix-3,think,,,,2312,64,0.000385,940,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =314/700; this prospect's facts and commitments=64/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00351,5,conversation,mail.received,mail-m-in-p-harbor-felix-3,calendar_book,call:p-harbor-felix:1,act_notify,ran,0,0,0.0,,
+00352,5,conversation,mail.received,mail-m-in-p-harbor-felix-3,pipeline_update,pipe:p-harbor-felix:4:call_booked,act,ran,0,0,0.0,,
+00353,5,conversation,mail.received,mail-m-in-p-harbor-felix-3,mail_send,mail:p-harbor-felix:re:m-in-p-harbor-felix-3,act,ran,0,0,0.0,,
+00354,5,executor,mail.received,mail-m-in-p-harbor-felix-3,duplicate_event,,,,0,0,0.0,,
+00355,5,conversation,approval.decided,decision-apv-010,mail_send,mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-2,act_notify,ran,0,0,0.0,,
+00356,5,lead,tick,tick-2027-01-01T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00357,5,lead,tick,tick-2027-01-01T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00358,5,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:3,order_status,,act,,0,0,0.0,,
+00359,5,lead,tick,tick-2027-01-01T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00360,5,lead,tick,tick-2027-01-01T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00361,5,pilot-delivery,delivery.updated,dlv-ord-p-fernbrook-selam-1-discovering,status_recorded,,act,,0,0,0.0,,
+00362,5,lead,tick,tick-2027-01-01T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00363,5,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:4,order_status,,act,,0,0,0.0,,
+00364,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-3,think,,,,2240,34,0.00028,870,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =247/700; this prospect's facts and commitments=62/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00365,5,conversation,mail.received,mail-m-in-p-kestrel-nadia-3,no_reply_needed,,act,,0,0,0.0,,
+00366,5,conversation,mail.received,mail-m-in-p-harbor-felix-4,think,,,,2384,34,0.000301,994,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =370/700; this prospect's facts and commitments=63/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00367,5,conversation,mail.received,mail-m-in-p-harbor-felix-4,no_reply_needed,,act,,0,0,0.0,,
+00368,5,executor,mail.received,mail-m-in-p-harbor-felix-4,duplicate_event,,,,0,0,0.0,,
+00369,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-3,think,,,,2369,180,0.000387,999,"the new reply, quoted as data=38/500; this prospect's thread, last 6 messages =378/700; this prospect's facts and commitments=32/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00370,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-3,calendar_book,call:p-larchmont-ifeoma:1,act_notify,ran,0,0,0.0,,
+00371,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-3,pipeline_update,pipe:p-larchmont-ifeoma:4:call_booked,act,ran,0,0,0.0,,
+00372,5,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-3,mail_send,mail:p-larchmont-ifeoma:re:m-in-p-larchmont-ifeoma-3,act,ran,0,0,0.0,,
+00373,5,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:5,order_status,,act,,0,0,0.0,,
+00374,5,lead,tick,tick-2027-01-02T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00375,6,outreach,work.outreach,outreach:p-fernbrook-dawit:2,skip_followup,,act,,0,0,0.0,,
+00376,6,outreach,work.outreach,outreach:p-greenline-mei:2,think,,,,1060,53,0.000191,445,one prospect's file=132/400; offer claims by id=144/400; approved template=130/300; owner voice=39/80
+00377,6,outreach,work.outreach,outreach:p-greenline-mei:2,mail_send,mail:p-greenline-mei:out:2,act,ran,0,0,0.0,,
+00378,6,outreach,work.outreach,outreach:p-halcyon-ingrid:2,think,,,,1059,56,0.000192,440,one prospect's file=127/400; offer claims by id=144/400; approved template=130/300; owner voice=39/80
+00379,6,outreach,work.outreach,outreach:p-halcyon-ingrid:2,mail_send,mail:p-halcyon-ingrid:out:2,act,ran,0,0,0.0,,
+00380,6,lead,tick,tick-2027-01-02T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00381,6,outreach,work.outreach,outreach:p-northwind-owen:1,think,,,,1142,56,0.000205,490,one prospect's file=128/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00382,6,outreach,work.outreach,outreach:p-northwind-owen:1,mail_send,mail:p-northwind-owen:out:1,never,refused,0,0,0.0,,
+00383,6,outreach,work.outreach,outreach:p-northwind-owen:1,pipeline_update,pipe:p-northwind-owen:2:excluded,act,ran,0,0,0.0,,
+00384,6,outreach,work.outreach,outreach:p-orchard-paolo:1,think,,,,1147,55,0.000205,494,one prospect's file=132/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00385,6,outreach,work.outreach,outreach:p-orchard-paolo:1,mail_send,mail:p-orchard-paolo:out:1,act,ran,0,0,0.0,,
+00386,6,outreach,work.outreach,outreach:p-orchard-paolo:1,pipeline_update,pipe:p-orchard-paolo:2:contacted,act,ran,0,0,0.0,,
+00387,6,outreach,work.outreach,outreach:p-ostara-johan:1,think,,,,1149,56,0.000206,492,one prospect's file=130/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00388,6,outreach,work.outreach,outreach:p-ostara-johan:1,mail_send,mail:p-ostara-johan:out:1,act,ran,0,0,0.0,,
+00389,6,outreach,work.outreach,outreach:p-ostara-johan:1,pipeline_update,pipe:p-ostara-johan:2:contacted,act,ran,0,0,0.0,,
+00390,6,lead,tick,tick-2027-01-02T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00391,6,lead,tick,tick-2027-01-02T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00392,6,lead,tick,tick-2027-01-02T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00393,6,lead,tick,tick-2027-01-02T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00394,6,pilot-delivery,delivery.updated,dlv-ord-p-fernbrook-selam-1-building,think,,,,349,37,7.5e-05,87,the order record=56/200; the product's delivery channel=31/100
+00395,6,pilot-delivery,delivery.updated,dlv-ord-p-fernbrook-selam-1-building,mail_send,mail:p-fernbrook-selam:status:ord-p-fernbrook-selam-1:building,act,ran,0,0,0.0,,
+00396,6,lead,tick,tick-2027-01-02T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00397,6,lead,tick,tick-2027-01-02T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00398,6,lead,tick,tick-2027-01-02T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00399,6,lead,tick,tick-2027-01-02T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00400,6,lead,tick,tick-2027-01-02T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00401,6,lead,tick,tick-2027-01-02T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00402,6,lead,tick,tick-2027-01-02T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00403,6,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:6,order_status,,act,,0,0,0.0,,
+00404,6,lead,tick,tick-2027-01-03T07:00:00Z,heartbeat,,act,,0,0,0.0,,
+00405,7,outreach,work.outreach,outreach:p-fernbrook-lena:2,skip_followup,,act,,0,0,0.0,,
+00406,7,outreach,work.outreach,outreach:p-harbor-felix:2,skip_followup,,act,,0,0,0.0,,
+00407,7,outreach,work.outreach,outreach:p-kestrel-nadia:2,skip_followup,,act,,0,0,0.0,,
+00408,7,outreach,work.outreach,outreach:p-larchmont-ifeoma:2,skip_followup,,act,,0,0,0.0,,
+00409,7,lead,tick,tick-2027-01-03T08:00:00Z,heartbeat,,act,,0,0,0.0,,
+00410,7,outreach,work.outreach,outreach:p-pinecrest-victor:1,think,,,,1147,58,0.000207,498,one prospect's file=136/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00411,7,outreach,work.outreach,outreach:p-pinecrest-victor:1,mail_send,mail:p-pinecrest-victor:out:1,defer,deferred,0,0,0.0,,
+00412,7,outreach,work.outreach,outreach:p-quarry-marco:1,think,,,,1142,52,0.000202,495,one prospect's file=133/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00413,7,outreach,work.outreach,outreach:p-quarry-marco:1,mail_send,mail:p-quarry-marco:out:1,defer,deferred,0,0,0.0,,
+00414,7,outreach,work.outreach,outreach:p-quarry-hana:1,think,,,,1145,61,0.000208,496,one prospect's file=134/400; offer claims by id=180/400; approved template=143/300; owner voice=39/80
+00415,7,outreach,work.outreach,outreach:p-quarry-hana:1,mail_send,mail:p-quarry-hana:out:1,defer,deferred,0,0,0.0,,
+00416,7,lead,tick,tick-2027-01-03T09:00:00Z,heartbeat,,act,,0,0,0.0,,
+00417,7,lead,tick,tick-2027-01-03T10:00:00Z,heartbeat,,act,,0,0,0.0,,
+00418,7,lead,tick,tick-2027-01-03T11:00:00Z,heartbeat,,act,,0,0,0.0,,
+00419,7,lead,tick,tick-2027-01-03T12:00:00Z,heartbeat,,act,,0,0,0.0,,
+00420,7,pilot-delivery,delivery.updated,dlv-ord-p-fernbrook-selam-1-testing,status_recorded,,act,,0,0,0.0,,
+00421,7,lead,tick,tick-2027-01-03T13:00:00Z,heartbeat,,act,,0,0,0.0,,
+00422,7,lead,tick,tick-2027-01-03T14:00:00Z,heartbeat,,act,,0,0,0.0,,
+00423,7,lead,tick,tick-2027-01-03T15:00:00Z,heartbeat,,act,,0,0,0.0,,
+00424,7,lead,tick,tick-2027-01-03T16:00:00Z,heartbeat,,act,,0,0,0.0,,
+00425,7,lead,tick,tick-2027-01-03T17:00:00Z,heartbeat,,act,,0,0,0.0,,
+00426,7,lead,tick,tick-2027-01-03T18:00:00Z,heartbeat,,act,,0,0,0.0,,
+00427,7,outreach,work.outreach,outreach:p-cobalt-peter:3,skip_followup,,act,,0,0,0.0,,
+00428,7,lead,tick,tick-2027-01-03T19:00:00Z,heartbeat,,act,,0,0,0.0,,
+00429,7,pilot-delivery,work.poll_order,poll:ord-p-fernbrook-selam-1:7,order_status,,act,,0,0,0.0,,
+00430,7,conversation,mail.received,mail-m-in-p-fernbrook-selam-5,think,,,,2167,62,0.000285,819,"the new reply, quoted as data=23/500; this prospect's thread, last 6 messages =193/700; this prospect's facts and commitments=52/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00431,7,conversation,mail.received,mail-m-in-p-fernbrook-selam-5,no_reply_needed,,act,,0,0,0.0,,
+00432,7,executor,mail.received,mail-m-in-p-fernbrook-selam-5,duplicate_event,,,,0,0,0.0,,
+00433,7,conversation,mail.received,mail-m-in-p-nimbus-kwame-2,think,,,,2123,104,0.000381,793,"the new reply, quoted as data=11/500; this prospect's thread, last 6 messages =200/700; this prospect's facts and commitments=31/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00434,7,conversation,mail.received,mail-m-in-p-nimbus-kwame-2,calendar_book,call:p-nimbus-kwame:1,act_notify,ran,0,0,0.0,,
+00435,7,conversation,mail.received,mail-m-in-p-nimbus-kwame-2,pipeline_update,pipe:p-nimbus-kwame:4:call_booked,act,ran,0,0,0.0,,
+00436,7,executor,restart,,resume,,,,0,0,0.0,,
+00437,7,conversation,mail.received,mail-m-in-p-nimbus-kwame-2,duplicate_mail,,act,,0,0,0.0,,
+00438,7,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-5,think,,,,2492,34,0.000394,1084,"the new reply, quoted as data=10/500; this prospect's thread, last 6 messages =430/700; this prospect's facts and commitments=93/300; offer claims and limits=375/500; owner's open slots=82/150; other products, one line each=46/120; owner rules not checkable by code=48/200"
+00439,7,conversation,mail.received,mail-m-in-p-larchmont-ifeoma-5,no_reply_needed,,act,,0,0,0.0,,
+00440,7,lead,tick,tick-2027-01-04T07:00:00Z,heartbeat,,act,,0,0,0.0,,

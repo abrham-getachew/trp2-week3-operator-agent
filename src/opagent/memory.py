@@ -102,22 +102,31 @@ class Memory:
     def thread_view(self, subject: str, keep_last: int = 6, max_chars: int = 2400) -> tuple[str, dict]:
         """Compaction: the last messages verbatim, older ones summarized. Commitments are always kept."""
         msgs = self.thread(subject)
-        old, recent = msgs[:-keep_last], msgs[-keep_last:]
         commitments = [e["value"] for e in self.entries("prospect", subject) if e["key"].startswith("commitment:")]
-        parts = []
-        if old:
-            parts.append(f"[{len(old)} older messages summarized: {sum(1 for m in old if m['dir']=='out')} sent, "
-                         f"{sum(1 for m in old if m['dir']=='in')} received]")
-        if commitments:
-            parts.append("Commitments we made (kept through compaction): " + "; ".join(map(str, commitments)))
-        for m in recent:
-            who = "US" if m["dir"] == "out" else "THEM"
-            parts.append(f"{who}: {m['text'][:600]}")
-        text = "\n".join(parts)
-        if len(text) > max_chars:
-            text = text[-max_chars:]
-        return text, {"messages_total": len(msgs), "verbatim": len(recent), "summarized": len(old),
-                      "commitments_kept": len(commitments), "chars": len(text)}
+        commit_line = ("Commitments we made (kept through compaction): " + "; ".join(map(str, commitments))
+                       if commitments else "")
+        recent = [f"{'US' if m['dir'] == 'out' else 'THEM'}: {m['text'][:600]}" for m in msgs[-keep_last:]]
+
+        def build(lines):
+            old = msgs[:len(msgs) - len(lines)]
+            head = []
+            if old:
+                head.append(f"[{len(old)} older messages summarized: {sum(1 for m in old if m['dir'] == 'out')} sent, "
+                            f"{sum(1 for m in old if m['dir'] == 'in')} received]")
+            if commit_line:
+                head.append(commit_line)
+            return "\n".join(head + lines), len(old)
+
+        # Fit to the budget by dropping the oldest verbatim messages into the summary. The summary line and the
+        # commitments are never cut: before 1.5.5 the text was cut from the front, so a long enough thread could
+        # cut the commitments away (found by the Week 3 grading; test_long_thread_keeps_commitments).
+        text, n_old = build(recent)
+        while len(text) > max_chars and recent:
+            recent = recent[1:]
+            text, n_old = build(recent)
+        return text, {"messages_total": len(msgs), "verbatim": len(recent), "summarized": n_old,
+                      "commitments_kept": len(commitments), "chars": len(text),
+                      "over_budget": len(text) > max_chars}
 
     # ---- snapshots (the memory/ folder of the repository) ----
     def snapshot(self, path: Path, week: int, at_ms: int) -> dict:
