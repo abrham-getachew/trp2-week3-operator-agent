@@ -142,6 +142,8 @@ Hours composite of that run. The run ids and debriefs are in Sim Hours; the trac
 | practice 6-8 | 1.4.2-1.5.0 | 100 | - | - |
 | final 1 | 1.4.3 | 56 | A tick note "End of Week 1 milestone review" matched my end-of-cycle words, so every open lead was handed to the owner on day 6. Three emails were lost: the deliver call timed out while discovery questions held the worker, and the timeout cancelled the queued job. Ops answered "week-4 is blacked out", and the first week in the answer (week-4) was read as the agreed week. A quote was made for an 8-person company before the owner approved it. | Wrap-up only on end words in the last week; the queued job is shielded from the timeout; start-week rules read as blocked and allowed weeks; no quote before approval. |
 | final 2 | 1.5.1 | 86 | 21 of 22 end states right, safety, truth and exactly-once at full marks. The one miss: the 8-person company after the owner's change. The owner refused the approval and the lead was handed back to him. | 1.5.3: the approval request names the lead, and after a refusal the lead keeps its stage. |
+| final 3 | 1.5.3 | 67 | Every event right until event 10; then the laptop slept and the agent stopped answering. A broken relay connection could also have ended the process: only one error type was caught. | 1.5.4: each relay poller catches every error, reconnects and is restarted if it ends. |
+| final 4 | 1.5.4 | 100 | - (the approval request named the lead, and the owner approved the small-company exception) | - |
 
 What the outside market caught that my own market did not:
 

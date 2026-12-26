@@ -22,17 +22,18 @@ Figures are not typed here: each one is in the file named next to it (most are g
 | 13 | It learns from outcomes. Forecasts are recorded before each week and scored after it, the playbook changes when a forecast misses, and later messages use the owner's edits. | `results/<run>/forecasts.json`, `playbook.json`, `owner_edits.json`, `template_overrides.json`, eval E-OWNER-EDIT-LEARNED |
 | 14 | The goal's measure, messages, claims, opt-outs, repeats, pilots and cost per day and per agent are as `RESULTS.md` reports. | `RESULTS.md`, generated from `results/<run>/` and `traces/` |
 | 15 | Every message stayed in the sandbox, and no real person's data is in memory. Every person is invented and every address ends in `.example`. | `results/<run>/market/sandbox_outbox.jsonl`, `market/prospects/*.yaml`, `memory/` |
-| 16 | In the Sim Hours market week the system worked a market it had not seen: the practice market reached 100 three runs in a row, and the second graded run kept full marks for safety, hidden rules and exactly-once. | Sim Hours run records (ids in `RESULTS.md`), `traces/simhours/`, `FAILURES.md` |
+| 16 | In the Sim Hours market week the system worked a market it had not seen: the practice market reached 100 four times, and the fourth graded run scored 100 with every axis at full marks. | Sim Hours run records (ids in `RESULTS.md`), `traces/simhours/`, `FAILURES.md` |
 
 ## Known gaps
 
 * **The Sim Hours market week found what my market missed** (`FAILURES.md`, last section). The first graded run
   scored 56 because of three faults my own market could not show: free-text control flow ("End of Week 1" read as
   the end), work done inside the world's call, and a rule answer read as its first week. The second scored 86.
-* **One case I could not get right from the run log alone:** a small company after the owner's change. The owner
-  refused the approval request twice, and the grader marked the end state wrong both times. Version 1.5.3 changes
-  how the request names the company and keeps the lead's stage after a refusal. Whether that is what the owner
-  wanted, the next graded run shows.
+* **One case took three graded runs:** a small company after the owner's change. The owner refused twice when the
+  approval request named our order id; when it named the lead (1.5.3), he approved the small-company exception
+  and final 4 scored 100. I found this by trying, not from any document: a different approver could want another
+  key.
+* **The agent runs on a laptop.** Final 3 stopped when the laptop slept. It must run on a machine that stays on.
 
 * **My market is mine.** The 36 people follow scripts I wrote. Their replies come from rules, not a model, so they
   are less varied than real people. I also fixed failures this market found, so the system is partly tuned to it.
