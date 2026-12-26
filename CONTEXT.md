@@ -125,7 +125,9 @@ is kept with its history. `forget(subject)` clears the values of every entry abo
 thread text with `<forgotten>`, and keeps one entry: `do_not_contact`. Forgetting therefore cannot lead to writing
 to them again, and a forgotten subject is never learned again (R13, eval E-FORGET). `memory/week-1.json` to
 `memory/week-4.json` show memory at the end of each simulated week, with the counts of entries replaced and
-forgotten.
+forgotten. No one asked to be forgotten in the submitted week; the case is traced step by step in
+`evals/traces/E-FORGET.jsonl` (the request arrives, step `00016` marks do-not-contact, step `00018` forgets the
+memory) with the memory left at the end in `evals/traces/E-FORGET-memory.json`.
 
 ## Compaction keeps commitments
 

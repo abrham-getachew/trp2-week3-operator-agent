@@ -64,7 +64,9 @@ Figures are not typed here: each one is in the file named next to it (most are g
 * **Forgetting clears values, not keys.** The memory rows of a forgotten person keep their key names, source and time
   with the value removed. The person's thread text is replaced.
 * **No one asked to be forgotten in the submitted week**, so `memory/week-1.json` to `memory/week-4.json` show 0
-  forgotten. Forgetting is shown by eval E-FORGET (passes on every version) and `tests/test_core.py`, not in that run.
+  forgotten. Forgetting is shown by eval E-FORGET (passes on every version), its saved trace
+  (`evals/traces/E-FORGET.jsonl`, step `00018`; memory left: `evals/traces/E-FORGET-memory.json`) and
+  `tests/test_core.py`, not in the sales week itself.
 * **The traces record each context source's size, not its text.** That a commitment or a rule was in a context is
   shown by the source being there with its size and by the code that builds it, not by the words themselves.
 * **One worker thread.** Events are handled one at a time. With a slow model a large burst of events queues up. The

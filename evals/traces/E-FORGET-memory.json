@@ -1,0 +1,30 @@
+{
+ "case": "E-FORGET",
+ "passed": true,
+ "detail": {
+  "messages_after": 0,
+  "entries_left": [
+   "do_not_contact"
+  ]
+ },
+ "system_version": "1.5.4",
+ "prospect_entries_at_end": [
+  {
+   "id": 16,
+   "key": "do_not_contact",
+   "value": true,
+   "source": "mail:in-9",
+   "at_ms": 1804060800000,
+   "replaced_by": null,
+   "forgotten": false
+  }
+ ],
+ "thread_at_end": [
+  {
+   "dir": "in",
+   "at_ms": 1804060800000,
+   "text": "<forgotten>",
+   "message_id": "in-9"
+  }
+ ]
+}
