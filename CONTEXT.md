@@ -134,7 +134,14 @@ A conversation's context holds the last 6 messages word for word, plus one line 
 `commitment:*` entry in prospect memory: a call booked for a time, a pilot asked of the owner, or "we will write when
 the current pilot is live". `thread_view` always adds these entries, however long the thread grows. The
 pilot-delivery agent keeps the last one: when a pilot goes live, it finds the waiting team's commitment and writes to
-them (the `keep_commitment` step in the traces).
+them (the `keep_commitment` step).
+
+In the submitted week the longest thread, Larchmont's, was compacted: the call was booked and written as a commitment
+at step `00370`; by step `00438` the thread held 8 messages (last 6 word for word, 2 summarized) and the call
+commitment still entered the context; it was there again at `00601`. No team waited for a pilot slot that week, so
+`keep_commitment` did not run; it ran in the single-agent comparison run
+(`results/variant-single-offline/traces/salesweek-variant-single-offline.jsonl`, step `00609`). The traces record each
+source's size, not its text; `tests/test_core.py` checks that a commitment survives a 30-message thread.
 
 ## Kept out, on purpose
 

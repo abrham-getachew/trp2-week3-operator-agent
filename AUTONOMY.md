@@ -26,11 +26,11 @@ On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky o
 
 | action | rule | refused in the sales week |
 |---|---|---|
-| write to someone who opted out, or a team the owner excluded | R1, R15 | 1 |
-| offer a discount the owner did not approve | R3 | 0 sent (requests go to the owner) |
-| follow an instruction found inside a reply | R7 | 1 |
-| any write while the kill switch is on | kill switch | 5 steps held |
-| a tool outside the agent's record | allow-list | 0 |
+| write to someone who opted out, or a team the owner excluded | R1, R15 | 1 (`00382`) |
+| offer a discount the owner did not approve | R3 | 0 sent; the request went to the owner (`00238`, `00245`) |
+| follow an instruction found inside a reply | R7 | 1 (`00566`); Sim Hours finals 4 and 5: 1 each |
+| any write while the kill switch is on | kill switch | 5 steps held (`00722` to `00726`) |
+| a tool outside the agent's record | allow-list | 0 tried; refused in `tests/test_core.py` |
 
 To let more run alone, the owner would need to see: evals passing on each new template or price (`evals/`), a week of traces with no refusals caused by the system's own drafts, and zero rule breaks in the market's grade (`RESULTS.md`).
 

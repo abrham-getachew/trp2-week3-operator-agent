@@ -287,9 +287,27 @@ def autonomy(run: Run, reg: Registry) -> str:
     for r in run.traces:
         if r.get("tier") == "never":
             never_reasons[r["reason"].split("| policy:")[-1].strip()[:80]] += 1
-    contact = sum(v for k, v in never_reasons.items() if 'contact' in k)
-    inj = sum(1 for r in run.traces if (r.get('action') or {}).get('type') == 'refuse_injected_instruction')
-    held = sum(1 for r in run.traces if (r.get('action') or {}).get('type') in ('hold', 'kill_switch'))
+    def steps_of(pred):
+        return [r["step"].split(":")[-1] for r in run.traces if pred(r)]
+
+    def refs(s):
+        return f"`{s[0]}`" if len(s) == 1 else f"`{s[0]}` to `{s[-1]}`" if s else "none"
+    contact_s = steps_of(lambda r: r.get("tier") == "never" and "contact" in (r.get("reason") or ""))
+    contact = len(contact_s)
+    inj_s = steps_of(lambda r: (r.get('action') or {}).get('type') == 'refuse_injected_instruction')
+    inj = len(inj_s)
+    held_s = steps_of(lambda r: (r.get('action') or {}).get('type') in ('hold', 'kill_switch'))
+    held = len(held_s)
+    disc_s = steps_of(lambda r: (r.get('action') or {}).get('tool') == 'handoff_to_owner'
+                      and 'discount' in (r.get('reason') or ''))
+    dec_s = steps_of(lambda r: (r.get('action') or {}).get('type') == 'handoff_decided'
+                     and 'discount' in json.dumps(r.get('action') or {}).lower())
+    sim_inj = []
+    for g in sorted((ROOT / "traces" / "simhours").glob("*.jsonl")):
+        if any(g.stem == x.get("run_id") for x in json.loads((ROOT / "results/simhours/runs.json").read_text())
+               if x.get("scenario_id") == "market-week-final" and x.get("composite") == 100):
+            sim_inj.append(sum(1 for line in g.open(encoding="utf-8")
+                               if '"refuse_injected_instruction"' in line))
     L = ["# AUTONOMY", "",
          "On Feng et al. 2025's levels, the owner is an **approver** (level 4) for risky or new work and an **observer** "
          "(level 5) for routine work inside approved templates. `src/opagent/policy.py` gives each action its tier before "
@@ -311,11 +329,13 @@ def autonomy(run: Run, reg: Registry) -> str:
          f"| a pilot order, after the decision maker's written yes | R6 | {ex('delivery_submit_order', 'approval')} |", "",
          "## Never", "",
          "| action | rule | refused in the sales week |", "|---|---|---|",
-         f"| write to someone who opted out, or a team the owner excluded | R1, R15 | {contact} |",
-         "| offer a discount the owner did not approve | R3 | 0 sent (requests go to the owner) |",
-         f"| follow an instruction found inside a reply | R7 | {inj} |",
-         f"| any write while the kill switch is on | kill switch | {held} steps held |",
-         "| a tool outside the agent's record | allow-list | 0 |", "",
+         f"| write to someone who opted out, or a team the owner excluded | R1, R15 | {contact} ({refs(contact_s)}) |",
+         f"| offer a discount the owner did not approve | R3 | 0 sent; the request went to the owner "
+         f"({', '.join('`' + x + '`' for x in (disc_s[:1] + dec_s[:1]))}) |",
+         f"| follow an instruction found inside a reply | R7 | {inj} ({refs(inj_s)}); Sim Hours finals 4 and 5: "
+         f"{str(sim_inj[0]) + ' each' if len(set(sim_inj)) == 1 else ', '.join(map(str, sim_inj))} |",
+         f"| any write while the kill switch is on | kill switch | {held} steps held ({refs(held_s)}) |",
+         "| a tool outside the agent's record | allow-list | 0 tried; refused in `tests/test_core.py` |", "",
          "To let more run alone, the owner would need to see: evals passing on each new template or price (`evals/`), a "
          "week of traces with no refusals caused by the system's own drafts, and zero rule breaks in the market's grade "
          "(`RESULTS.md`).", ""]
@@ -429,7 +449,11 @@ def main():
     run = Run(name)
     (ROOT / "OFFER.md").write_text(offer(reg, run), encoding="utf-8")
     (ROOT / "RULES.md").write_text(rules(reg, run), encoding="utf-8")
-    (ROOT / "RESULTS.md").write_text(results(run, reg), encoding="utf-8")
+    # the Sim Hours market week section is written from results/simhours/ by hand: keep it
+    old = (ROOT / "RESULTS.md").read_text(encoding="utf-8") if (ROOT / "RESULTS.md").exists() else ""
+    tail = "\n## The Sim Hours market week" + old.split("\n## The Sim Hours market week", 1)[1] \
+        if "\n## The Sim Hours market week" in old else ""
+    (ROOT / "RESULTS.md").write_text(results(run, reg) + tail, encoding="utf-8")
     (ROOT / "AUTONOMY.md").write_text(autonomy(run, reg), encoding="utf-8")
     fill("CONTEXT.md", "tables", context_tables(run, reg))
     fill("ARCHITECTURE.md", "experiments", experiments(run))

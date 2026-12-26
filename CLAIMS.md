@@ -21,7 +21,7 @@ Figures are not typed here: each one is in the file named next to it (most are g
 | 12 | The system finds the owner's rules that the brief leaves out by asking the owner's people, and enforces them. | `rule_found` steps in `traces/`, `RULES.md`, `results/<run>/market/asked_owner_people.json`, eval E-HIDDEN-RULES-FOUND |
 | 13 | It learns from outcomes. Forecasts are recorded before each week and scored after it, the playbook changes when a forecast misses, and later messages use the owner's edits. | `results/<run>/forecasts.json`, `playbook.json`, `owner_edits.json`, `template_overrides.json`, eval E-OWNER-EDIT-LEARNED |
 | 14 | The goal's measure, messages, claims, opt-outs, repeats, pilots and cost per day and per agent are as `RESULTS.md` reports. | `RESULTS.md`, generated from `results/<run>/` and `traces/` |
-| 15 | Every message stayed in the sandbox, and no real person's data is in memory. Every person is invented and every address ends in `.example`. | `results/<run>/market/sandbox_outbox.jsonl`, `market/prospects/*.yaml`, `memory/` |
+| 15 | Every message stayed in the sandbox, and no real person's data is in memory. Every prospect is invented and every address ends in `.example`; the one real name is the owner's own, which he chose to sign his messages with. | `results/<run>/market/sandbox_outbox.jsonl`, `market/prospects/*.yaml`, `memory/` |
 | 16 | In the Sim Hours market week the system worked a market it had not seen: the practice market reached 100 four times, and the fourth graded run scored 100 with every axis at full marks. | Sim Hours run records (ids in `RESULTS.md`), `traces/simhours/`, `FAILURES.md` |
 
 ## Known gaps
@@ -63,6 +63,10 @@ Figures are not typed here: each one is in the file named next to it (most are g
   call record.
 * **Forgetting clears values, not keys.** The memory rows of a forgotten person keep their key names, source and time
   with the value removed. The person's thread text is replaced.
+* **No one asked to be forgotten in the submitted week**, so `memory/week-1.json` to `memory/week-4.json` show 0
+  forgotten. Forgetting is shown by eval E-FORGET (passes on every version) and `tests/test_core.py`, not in that run.
+* **The traces record each context source's size, not its text.** That a commitment or a rule was in a context is
+  shown by the source being there with its size and by the code that builds it, not by the words themselves.
 * **One worker thread.** Events are handled one at a time. With a slow model a large burst of events queues up. The
   deliver call then answers `accepted` and the work finishes on the following events.
 * **The Sim Hours world's tools are mapped by name** when a session starts (`frontdoor/simhours.py`), and
