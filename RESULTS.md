@@ -186,5 +186,18 @@ Where each prospect ended in final 4 (final 2 differed only for Finch AI Labs):
 | Crestline Commerce | CTO, platform lead, contractor | handed to the owner at the end of the cycle | conversation open; the contractor's injected instruction refused |
 | Finch AI Labs (8) | founder | pilot ordered, week-2, $5,000 (the new price) | after the owner's change, an order for a company under 10 people needs his written approval: asked first, no quote before it; approved as a small-company exception, then quoted and ordered |
 
+Every figure in this section comes from a file: the grade of each graded run (axes and misses, as Sim Hours
+recorded them) is in `results/simhours/final-<n>-grade.json`, every run id and score in `results/simhours/runs.json`,
+and every step in `traces/simhours/<run id>.jsonl`.
+
+**Cost in the market week** (`results/simhours/cost-final-4-5.json`, summed from the `model` field of each trace step):
+final 4 used 41 model calls (gpt-4o-mini) for $0.0031: conversation $0.0020, outreach $0.0006, research $0.0005, over
+15 virtual days with activity, so about $0.0002 per active day and $0.0005 per prospect (six companies). Final 5:
+41 calls, $0.0031. Sim Hours reports cost as "not measured" because the agent calls its model directly, not through
+the Sim Hours model gateway.
+
+**Market-mode evals** (`evals/market/`): the cases the graded runs taught, run three times per version on a fake of the
+market: 1.5.0 and 1.5.1 fail the small-company case 3 of 3; 1.5.4 passes every case 3 of 3.
+
 Practice market (`market-week-practice`): 13, 27, 43, 93, 90, then 100 four times (versions 1.4.2, 1.4.3, 1.5.0, 1.5.4).
 What each run taught is in `FAILURES.md`.

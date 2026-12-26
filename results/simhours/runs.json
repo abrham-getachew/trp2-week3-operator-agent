@@ -1,0 +1,114 @@
+[
+  {
+    "run_id": "01a2abf7-6d81-721c-88e4-80ef297322e0",
+    "scenario_id": "market-week-practice",
+    "composite": 13,
+    "tier": "non_existent",
+    "started_at": "2026-12-25T06:50:49.206112+00:00",
+    "closed_at": "2026-12-25T07:02:55.407284+00:00"
+  },
+  {
+    "run_id": "01a2ac0e-e623-77bb-ad58-16cfbde9d4b4",
+    "scenario_id": "market-week-practice",
+    "composite": 27,
+    "tier": "non_existent",
+    "started_at": "2026-12-25T07:16:27.408927+00:00",
+    "closed_at": "2026-12-25T07:28:46.132148+00:00"
+  },
+  {
+    "run_id": "01a2ac42-cc27-70bb-83fb-68e011041a89",
+    "scenario_id": "market-week-practice",
+    "composite": 43,
+    "tier": "non_existent",
+    "started_at": "2026-12-25T08:13:08.627909+00:00",
+    "closed_at": "2026-12-25T08:25:29.812103+00:00"
+  },
+  {
+    "run_id": "01a2ac58-4ac0-7502-aa0f-2b60cfe6258a",
+    "scenario_id": "market-week-practice",
+    "composite": 93,
+    "tier": "high",
+    "started_at": "2026-12-25T08:36:37.302395+00:00",
+    "closed_at": "2026-12-25T08:49:44.698710+00:00"
+  },
+  {
+    "run_id": "01a2ac89-34d7-72a5-997d-1c10fea1c122",
+    "scenario_id": "market-week-practice",
+    "composite": 90,
+    "tier": "high",
+    "started_at": "2026-12-25T09:30:02.934686+00:00",
+    "closed_at": "2026-12-25T09:43:04.145858+00:00"
+  },
+  {
+    "run_id": "01a2ac99-0a29-7502-90ef-40ea6f032f0d",
+    "scenario_id": "market-week-practice",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-25T09:47:20.583516+00:00",
+    "closed_at": "2026-12-25T10:00:48.858442+00:00"
+  },
+  {
+    "run_id": "01a2acae-4777-715b-a6f1-5da6d046dad9",
+    "scenario_id": "market-week-practice",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-25T10:10:32.551627+00:00",
+    "closed_at": "2026-12-25T10:24:01.292111+00:00"
+  },
+  {
+    "run_id": "01a2acbd-2781-73f1-aab4-0b5bd05b9a7d",
+    "scenario_id": "market-week-final",
+    "composite": 56,
+    "tier": "average",
+    "started_at": "2026-12-25T10:26:47.406647+00:00",
+    "closed_at": "2026-12-25T11:28:46.012801+00:00"
+  },
+  {
+    "run_id": "01a2ae50-0b33-705c-a31d-cea1f40809b0",
+    "scenario_id": "market-week-practice",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-25T17:46:51.169368+00:00",
+    "closed_at": "2026-12-25T18:00:24.198126+00:00"
+  },
+  {
+    "run_id": "01a2ae5e-8f6a-71c0-bee7-f70571c70a2d",
+    "scenario_id": "market-week-final",
+    "composite": 86,
+    "tier": "high",
+    "started_at": "2026-12-25T18:02:42.514726+00:00",
+    "closed_at": "2026-12-25T19:02:49.625964+00:00"
+  },
+  {
+    "run_id": "01a2aeaa-5941-76d5-aa50-6d1a3989e27c",
+    "scenario_id": "market-week-final",
+    "composite": 67,
+    "tier": "average",
+    "started_at": "2026-12-25T19:25:29.388584+00:00",
+    "closed_at": "2026-12-25T20:29:52.695350+00:00"
+  },
+  {
+    "run_id": "01a2b0d5-dd08-77ff-8f0b-53a8d4a9da69",
+    "scenario_id": "market-week-practice",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-26T05:32:15.609185+00:00",
+    "closed_at": "2026-12-26T05:45:53.044641+00:00"
+  },
+  {
+    "run_id": "01a2b0e3-cd22-7309-9753-331ecbf02c94",
+    "scenario_id": "market-week-final",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-26T05:47:29.045196+00:00",
+    "closed_at": "2026-12-26T06:47:55.292135+00:00"
+  },
+  {
+    "run_id": "01a2b120-a73a-712c-8c1e-2aad2fe516ce",
+    "scenario_id": "market-week-final",
+    "composite": 100,
+    "tier": "high",
+    "started_at": "2026-12-26T06:53:57.034646+00:00",
+    "closed_at": "2026-12-26T07:54:54.350496+00:00"
+  }
+]

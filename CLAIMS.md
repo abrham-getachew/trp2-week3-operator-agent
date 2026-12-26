@@ -34,6 +34,14 @@ Figures are not typed here: each one is in the file named next to it (most are g
   and final 4 scored 100. I found this by trying, not from any document: a different approver could want another
   key.
 * **The agent runs on a laptop.** Final 3 stopped when the laptop slept. It must run on a machine that stays on.
+* **Market mode is a second set of handlers, not registry records.** For the Sim Hours market I wrote the agents'
+  behaviour as code in `src/opagent/market/agents.py` on the same executor, inbox, effects log, policy check and
+  traces. The registry-driven agents (`registries/`) run my own market; a new market's tools still need code.
+* **The market evals use my model of the approver** (`evals/market/`). The fake approves only when the subject names
+  the lead, because that is what the graded runs showed. The eval proves the code follows that finding; only the
+  graded runs prove the world behaves that way.
+* **Cost is mine, not Sim Hours'.** Sim Hours reports cost as not measured; the figures in RESULTS.md are summed from
+  my own traces (`results/simhours/cost-final-4-5.json`).
 
 * **My market is mine.** The 36 people follow scripts I wrote. Their replies come from rules, not a model, so they
   are less varied than real people. I also fixed failures this market found, so the system is partly tuned to it.
@@ -69,3 +77,9 @@ stands. Keep the approvals it asks for: every price, every new template and ever
 out without you, look at three things: the eval results for the new template or price, a week of traces with no
 refusal caused by its own drafts, and the market's grade with zero rule breaks. If anything looks wrong, press stop:
 nothing is sent until you resume, and nothing that arrived is lost.
+
+In a market it had never seen (the Sim Hours market week), the same version scored 100 twice in a row: every
+prospect in a right end state, no rule broken, every hidden rule found, nothing repeated, and your price change
+applied from the moment you made it. It got there after failing first (56, then 86), and each failure and its fix is
+in FAILURES.md. Two things to decide before you rely on it: run it on a machine that stays on (a sleeping laptop
+stopped one run), and expect a new market's services to need some code before its agents can work there.

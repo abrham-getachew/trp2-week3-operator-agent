@@ -145,6 +145,12 @@ Hours composite of that run. The run ids and debriefs are in Sim Hours; the trac
 | final 3 | 1.5.3 | 67 | Every event right until event 10; then the laptop slept and the agent stopped answering. A broken relay connection could also have ended the process: only one error type was caught. | 1.5.4: each relay poller catches every error, reconnects and is restarted if it ends. |
 | final 4 | 1.5.4 | 100 | - (the approval request named the lead, and the owner approved the small-company exception) | - |
 
+Before and after on repeated runs: `evals/market/` runs each of these cases three times per version on a fake of the
+market. The small-company case fails 3 of 3 on 1.5.0 and 1.5.1 and passes 3 of 3 on 1.5.4; the graded runs agree
+(final 2 on 1.5.1 missed it, finals 4 and 5 on 1.5.4 scored 100). The blackout, wrap-up and lost-event fixes have no
+"before" version left to rerun (they were made in 1.4.3 → 1.5.0, whose market code was not committed); their before
+and after are the graded runs final 1 (56) and final 2 (86).
+
 What the outside market caught that my own market did not:
 
 * **Words that look like an end.** My market's last tick said "wrap-up"; the real one said "End of Week 1". A rule

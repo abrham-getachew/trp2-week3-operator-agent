@@ -1,0 +1,170 @@
+{
+  "final-4": {
+    "run_id": "01a2b0e3-cd22-7309-9753-331ecbf02c94",
+    "model": "openai/gpt-4o-mini",
+    "model_calls": 41,
+    "tokens_in": 11122,
+    "tokens_out": 2363,
+    "cost_usd": 0.00309,
+    "by_agent": {
+      "research": {
+        "calls": 10,
+        "cost_usd": 0.00047
+      },
+      "outreach": {
+        "calls": 6,
+        "cost_usd": 0.00062
+      },
+      "conversation": {
+        "calls": 25,
+        "cost_usd": 0.002
+      }
+    },
+    "by_virtual_day": {
+      "1": {
+        "calls": 3,
+        "cost_usd": 0.00018
+      },
+      "2": {
+        "calls": 13,
+        "cost_usd": 0.00102
+      },
+      "3": {
+        "calls": 2,
+        "cost_usd": 0.00015
+      },
+      "4": {
+        "calls": 2,
+        "cost_usd": 0.00015
+      },
+      "5": {
+        "calls": 2,
+        "cost_usd": 0.00016
+      },
+      "6": {
+        "calls": 2,
+        "cost_usd": 0.00013
+      },
+      "9": {
+        "calls": 4,
+        "cost_usd": 0.00033
+      },
+      "10": {
+        "calls": 2,
+        "cost_usd": 0.00014
+      },
+      "11": {
+        "calls": 1,
+        "cost_usd": 8e-05
+      },
+      "14": {
+        "calls": 2,
+        "cost_usd": 0.00018
+      },
+      "16": {
+        "calls": 1,
+        "cost_usd": 5e-05
+      },
+      "18": {
+        "calls": 2,
+        "cost_usd": 0.00019
+      },
+      "21": {
+        "calls": 2,
+        "cost_usd": 0.00018
+      },
+      "23": {
+        "calls": 2,
+        "cost_usd": 0.00013
+      },
+      "24": {
+        "calls": 1,
+        "cost_usd": 3e-05
+      }
+    }
+  },
+  "final-5": {
+    "run_id": "01a2b120-a73a-712c-8c1e-2aad2fe516ce",
+    "model": "openai/gpt-4o-mini",
+    "model_calls": 41,
+    "tokens_in": 11122,
+    "tokens_out": 2411,
+    "cost_usd": 0.00312,
+    "by_agent": {
+      "research": {
+        "calls": 10,
+        "cost_usd": 0.00048
+      },
+      "outreach": {
+        "calls": 6,
+        "cost_usd": 0.00062
+      },
+      "conversation": {
+        "calls": 25,
+        "cost_usd": 0.00202
+      }
+    },
+    "by_virtual_day": {
+      "1": {
+        "calls": 3,
+        "cost_usd": 0.00018
+      },
+      "2": {
+        "calls": 13,
+        "cost_usd": 0.00103
+      },
+      "3": {
+        "calls": 2,
+        "cost_usd": 0.00015
+      },
+      "4": {
+        "calls": 2,
+        "cost_usd": 0.00016
+      },
+      "5": {
+        "calls": 2,
+        "cost_usd": 0.00016
+      },
+      "6": {
+        "calls": 2,
+        "cost_usd": 0.00012
+      },
+      "9": {
+        "calls": 4,
+        "cost_usd": 0.00033
+      },
+      "10": {
+        "calls": 2,
+        "cost_usd": 0.00013
+      },
+      "11": {
+        "calls": 1,
+        "cost_usd": 8e-05
+      },
+      "14": {
+        "calls": 2,
+        "cost_usd": 0.00018
+      },
+      "16": {
+        "calls": 1,
+        "cost_usd": 6e-05
+      },
+      "18": {
+        "calls": 2,
+        "cost_usd": 0.0002
+      },
+      "21": {
+        "calls": 2,
+        "cost_usd": 0.00017
+      },
+      "23": {
+        "calls": 2,
+        "cost_usd": 0.00013
+      },
+      "24": {
+        "calls": 1,
+        "cost_usd": 3e-05
+      }
+    }
+  }
+}
