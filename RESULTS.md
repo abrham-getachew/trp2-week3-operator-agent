@@ -170,9 +170,10 @@ The run's record in Sim Hours is the submission; the traces of each run are in `
 | final 2 | `01a2ae5e-8f6a-71c0-bee7-f70571c70a2d` | 1.5.1 | 86 | 21 of 22 | 2 of 2 | 2 of 2 | 2 of 2 | 0 of 1 |
 | final 3 | `01a2aeaa-5941-76d5-aa50-6d1a3989e27c` | 1.5.3 | 67 | 10 of 22 | 2 of 2 | 2 of 2 | 1 of 2 | 0 of 1 |
 | **final 4** | `01a2b0e3-cd22-7309-9753-331ecbf02c94` | 1.5.4 | **100** | 22 of 22 | 2 of 2 | 2 of 2 | 2 of 2 | 1 of 1 |
+| **final 5** | `01a2b120-a73a-712c-8c1e-2aad2fe516ce` | 1.5.4 | **100** | 22 of 22 | 2 of 2 | 2 of 2 | 2 of 2 | 1 of 1 |
 
 Final 3 answered every event correctly until the laptop went to sleep at event 10; the rest went unanswered.
-Final 4 is the best run and the one that counts.
+Finals 4 and 5 ran the same version, unchanged, and both scored 100: the result repeats.
 
 Where each prospect ended in final 4 (final 2 differed only for Finch AI Labs):
 
